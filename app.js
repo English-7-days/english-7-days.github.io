@@ -227,5 +227,36 @@ $('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-ta
 function applyTheme() { document.documentElement.dataset.theme = S.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
 $('#themeBtn').onclick = () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; save(); applyTheme(); };
 applyTheme();
+
+const ICONS = {
+  '🌓': '<circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>',
+  '🔊': '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+  '📖': '<path d="M3 5.5C5 4.5 8.5 4.5 12 6.5c3.500-2 7-2 9-1V19c-2-1-5.500-1-9 1-3.500-2-7-2-9-1z"/><path d="M12 6.500V20"/>',
+  '✅': '<circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/>',
+  '🔤': '<path d="M3 18l5-12 5 12M5 14h6"/><path d="M15 18v-6a3 3 0 0 1 6 0v6M15 15h6"/>',
+  '🎧': '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.500"/><rect x="17" y="14" width="4" height="7" rx="1.500"/>',
+  '🔁': '<path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>',
+  '📅': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  '📚': '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
+  '🎉': '<circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/>',
+  '🔒': '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+  '▶': '<path d="M7 4l13 8-13 8z" fill="currentColor"/>'
+};
+const EMO = new RegExp('(' + Object.keys(ICONS).join('|') + ')\\uFE0F?', 'g');
+function iconize(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), hit = [];
+  for (let n = w.nextNode(); n; n = w.nextNode()) { EMO.lastIndex = 0; if (EMO.test(n.nodeValue)) hit.push(n); }
+  hit.forEach(n => {
+    const frag = document.createDocumentFragment(); let last = 0; const s = n.nodeValue; EMO.lastIndex = 0;
+    for (let m; (m = EMO.exec(s));) {
+      frag.append(s.slice(last, m.index));
+      const sp = document.createElement('span'); sp.innerHTML = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[m[1]]}</svg>`; frag.append(sp.firstChild);
+      last = m.index + m[0].length;
+    }
+    frag.append(s.slice(last)); n.replaceWith(frag);
+  });
+}
+new MutationObserver(() => iconize(document.body)).observe(document.body, { childList: true, subtree: true });
+iconize(document.body);
 render();
 })();
