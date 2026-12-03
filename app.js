@@ -64,8 +64,10 @@ function voiceScore(x) {
   if (/natural|neural|online/i.test(n)) s += 60;
   if (/Sonia|Libby/i.test(n)) s += 25;
   if (/Google/i.test(n)) s += 25;
-  if (FEMALE.test(n)) s += 45;
-  if (MALE.test(n) && !FEMALE.test(n)) s -= 45;
+  if (/Liam/i.test(n)) s += 200;
+  if (MALE.test(n) && !FEMALE.test(n)) s += 45;
+  if (FEMALE.test(n)) s -= 45;
+  if (/^en-CA$/i.test(l)) s += 60;
   if (/GB|UK|British/i.test(n)) s += 15;
   if (/eSpeak|compact/i.test(n)) s -= 50;
   return s;
@@ -77,7 +79,7 @@ function speak(text) {
   if (idx >= 0) {
     if (speak.a) { speak.a.pause(); speak.a = null; }
     if ('speechSynthesis' in window) speechSynthesis.cancel();
-    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=2');
+    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=3');
     speak.a = a;
     a.onerror = () => { if (speak.a === a) { speak.a = null; speakTts(text); } };
     a.play().catch(() => { if (speak.a === a) { speak.a = null; speakTts(text); } });
@@ -109,7 +111,7 @@ function parseLv(raw, code) {
     const a = l.split('|').map(s => s.trim());
     if (!cur || a.length < 3 || !a[0] || !a[1]) return;
     const j = cur.items.length;
-    cur.items.push({ id: cur.key + '-' + String(j + 1).padStart(2, '0'), en: a[0], uk: a[1], pr: a[2], audio: 'audio/l/' + code + '/' + String(cur.n).padStart(2, '0') + '_' + String(j + 1).padStart(2, '0') + '.mp3?v=1' });
+    cur.items.push({ id: cur.key + '-' + String(j + 1).padStart(2, '0'), en: a[0], uk: a[1], pr: a[2], audio: 'audio/l/' + code + '/' + String(cur.n).padStart(2, '0') + '_' + String(j + 1).padStart(2, '0') + '.mp3?v=2' });
   });
   return out;
 }
@@ -204,7 +206,7 @@ function render() {
 }
 
 let openDay = 0;
-function dlgAudio(d, j) { return 'audio/d/' + String(d.n).padStart(3, '0') + '_' + j + '.mp3?v=4'; }
+function dlgAudio(d, j) { return 'audio/d/' + String(d.n).padStart(3, '0') + '_' + j + '.mp3?v=5'; }
 function stopAudio() { if (speak.a) { speak.a.onended = speak.a.onerror = null; speak.a.pause(); speak.a = null; } if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 function playLines(d, j, one) {
   stopAudio();
