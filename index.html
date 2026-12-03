@@ -5,22 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English 7 Days</title>
 <meta name="description" content="1000 найкорисніших розмовних речень з перекладом і вимовою українськими літерами.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header class="top">
   <div class="brand">English <b>7 Days</b></div>
   <button id="themeBtn" class="icon" aria-label="Змінити тему">🌓</button>
 </header>
+<div class="sw" id="sw"><div class="set"><button class="seg on" data-sec="L">Уроки</button><button class="seg" data-sec="C">Складання речень</button></div></div>
+<div id="wrap" data-sec="L" data-page="u">
+<section id="secL">
+<h1 class="sec-t">Уроки</h1>
 <div class="stats" id="stats"></div>
 <main id="view"></main>
+
+</section>
+<section id="secC"><h1 class="sec-t">Складання речень</h1><div class="stats" id="cstats"></div><main id="cview"></main></section>
+</div>
 <nav class="tabs" id="tabs">
   <button data-tab="study">📖<span>Вчити</span></button>
   <button data-tab="learned">✅<span>Вивчені</span></button>
-  <button data-tab="tr">🔤<span>Переклад</span></button>
-  <button data-tab="listen">🎧<span>Аудіо</span></button>
-  <button data-tab="rep">🔁<span>Повтор</span></button>
-  <button data-tab="dlg">📅<span>Уроки</span></button>
+  <button data-tab="lv">📚<span>Уроки</span></button>
 </nav>
 <div id="toast" class="toast" role="status"></div>
 <script src="data/s1.js"></script>
@@ -34,6 +39,7 @@
 <script src="data/e4.js"></script>
 <script src="data/e5.js"></script>
 <script src="data/e6.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=10"></script>
+<script src="compose.js?v=10"></script>
 </body>
 </html>

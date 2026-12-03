@@ -64,3 +64,43 @@ main{max-width:760px;margin:0 auto;padding:8px 16px}
 .lesson.lock{opacity:.5}
 @media(min-width:700px){.opts{grid-template-columns:1fr 1fr}}
 .ic{width:1em;height:1em;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sw{display:none;max-width:760px;margin:0 auto;padding:0 16px 8px}
+.sw .set{width:100%}.sw .seg{flex:1}
+.sec-t{display:none;margin:0;padding:6px 16px 0;font-size:1.1rem;color:var(--accent);max-width:760px;margin-inline:auto}
+#secC{display:none}
+#wrap[data-sec=C] #secL{display:none}
+#wrap[data-sec=C] #secC{display:block}
+.lvbar{justify-content:flex-start;margin-top:6px;min-height:0}
+.lvbar .chip{min-width:56px}
+.hint{color:var(--muted);margin:8px 0}
+.pr-row{margin-bottom:10px}
+.task-uk{font-size:1.5rem;font-weight:700;text-align:center;margin:16px 0 4px;line-height:1.3}
+.slot.ok{border-style:solid;border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+.slot.bad{border-style:solid;border-color:var(--muted)}
+.slot .chip{cursor:pointer}
+.ans-in{width:100%;margin-top:12px;min-height:50px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.ans-in:focus{outline:2px solid var(--accent);outline-offset:1px}
+.fix{margin-top:10px;text-align:center;color:var(--muted)}
+.fix b{color:var(--text)}
+.sayrow{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}
+.scorebig{font-size:2.6rem;font-weight:800;color:var(--accent);text-align:center;margin:14px 0}
+.chip.done{border-color:var(--ok)}
+@media(max-width:899px){
+body:has(#wrap[data-page=u]) .sw{display:block}
+#wrap[data-page=o] #secC{display:none}
+#wrap[data-page=o][data-sec=C] #secL{display:block}
+}
+.tabs{max-width:none}
+.tabs button{min-height:56px;justify-content:center}
+@media(min-width:900px){
+body{padding-bottom:0;overflow:hidden}
+#wrap{display:grid;grid-template-columns:1fr 1fr;height:calc(100vh - 72px - 68px);max-width:1500px;margin:0 auto}
+#wrap>section{overflow-y:auto;min-width:0;padding-bottom:16px}
+#secL{border-right:1px solid var(--line)}
+#secC,#wrap[data-sec=C] #secL{display:block}
+#wrap[data-page=o]{grid-template-columns:minmax(0,760px);justify-content:center}
+#wrap[data-page=o] #secC{display:none}
+#wrap[data-page=o] #secL{border-right:0}
+#wrap[data-page=u] .sec-t{display:block}
+.toast{bottom:84px}
+}

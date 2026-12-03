@@ -40,7 +40,8 @@ function todayNo() {
 }
 
 const KEY = 'english7days.sentences.v1';
-let S = { known: {}, les: {}, start: null, theme: null };
+let S = { known: {}, les: {}, start: null, theme: null, lk: {}, cp: {}, sec: 'L' };
+function topScroll() { window.scrollTo(0, 0); const a = $('#secL'); if (a) a.scrollTop = 0; }
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Не вдалося зберегти прогрес'); } };
 
@@ -49,7 +50,7 @@ const known = () => ALL.filter(i => S.known[i.id]);
 const byId = id => ALL.find(i => i.id === id);
 const pickRandom = (l, not) => { const c = l.length > 1 ? l.filter(i => i.id !== not) : l; return c[Math.floor(Math.random() * c.length)]; };
 
-let tab = 'study', shown = 20, learnedShown = 20;
+let tab = 'lv', shown = 20, learnedShown = 20;
 
 function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2200); }
 
@@ -97,7 +98,85 @@ function speakTts(text) {
 function markKnown(id) { S.known[id] = Date.now(); save(); }
 function unmark(id) { delete S.known[id]; save(); }
 
+const LVL = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'Native'];
+const LVN = { A0: 'з нуля', A1: 'початковий', A2: 'базовий', B1: 'середній', B2: 'вище середнього', C1: 'просунутий', C2: 'майстерність', Native: 'як носії' };
+const LC = {};
+function parseLv(raw, code) {
+  const out = []; let cur = null;
+  String(raw || '').split('\n').forEach(l => {
+    l = l.trim(); if (!l) return;
+    if (l.startsWith('## ')) { const m = l.slice(3).split('|'); const n = parseInt(m[0], 10); cur = { n, key: code + '-' + String(n).padStart(2, '0'), title: (m[1] || '').trim(), items: [] }; out.push(cur); return; }
+    const a = l.split('|').map(s => s.trim());
+    if (!cur || a.length < 3 || !a[0] || !a[1]) return;
+    const j = cur.items.length;
+    cur.items.push({ id: cur.key + '-' + String(j + 1).padStart(2, '0'), en: a[0], uk: a[1], pr: a[2], audio: 'audio/l/' + code + '/' + String(cur.n).padStart(2, '0') + '_' + String(j + 1).padStart(2, '0') + '.mp3?v=1' });
+  });
+  return out;
+}
+const LP = {};
+function getLevel(code, cb) {
+  if (LC[code]) return cb(LC[code]);
+  if (LP[code]) return LP[code].push(cb);
+  LP[code] = [cb];
+  window.LV = window.LV || {};
+  const fin = v => { LC[code] = v; LP[code].splice(0).forEach(f => f(v)); };
+  const done = () => fin(parseLv(window.LV[code], code));
+  if (window.LV[code]) return done();
+  const s = document.createElement('script'); s.src = 'data/lv/' + code + '.js?v=1'; s.onload = done;
+  s.onerror = () => fin(null);
+  document.head.appendChild(s);
+}
+function playUrl(url, text) {
+  stopAudio();
+  const a = new Audio(url); speak.a = a;
+  const fb = () => { if (speak.a === a) { speak.a = null; speakTts(text); } };
+  a.onerror = fb; a.play().catch(fb);
+}
+let ALLL = null, allBusy = false, lvOpen = 0, lvShowKnown = false;
+function getAll(cb) {
+  if (ALLL) return cb(ALLL);
+  let left = LVL.length, fail = false;
+  LVL.forEach(c => getLevel(c, ls => {
+    if (!ls) fail = true;
+    if (--left) return;
+    if (fail) return cb(null);
+    ALLL = [];
+    LVL.forEach((cc, ci) => LC[cc].forEach(l => { l.g = ci * 50 + l.n; ALLL.push(l); }));
+    cb(ALLL);
+  }));
+}
+const lvKnownCount = ls => ls.reduce((s, l) => s + l.items.filter(i => S.lk[i.id]).length, 0);
+function lvCard(i, learned) {
+  return `<div class="row sent" data-id="${esc(i.id)}"><button class="sq" data-act="lvSay" aria-label="Озвучити">🔊</button>
+  <div class="info"><div class="en big-en">${esc(i.en)}</div><div class="pr">[${esc(i.pr)}]</div><div class="uk">${esc(i.uk)}</div></div>
+  ${learned ? '<button class="btn alt" data-act="lvBack">Вчити знову</button>' : '<button class="sq ok" data-act="lvKnow" aria-label="Вже знаю" title="Вже знаю">✓</button>'}</div>`;
+}
+function lvItem(id) { for (const l of ALLL || []) for (const i of l.items) if (i.id === id) return i; return null; }
+function vLv() {
+  if (!ALLL) { $('#view').innerHTML = empty(ALLL === null && !allBusy ? 'Не вдалося завантажити уроки. Перевір інтернет.' : 'Завантаження…'); return; }
+  if (lvOpen) {
+    const l = ALLL.find(x => x.g === lvOpen); if (!l) { lvOpen = 0; return vLv(); }
+    const rest = l.items.filter(i => !S.lk[i.id]), kn = l.items.filter(i => S.lk[i.id]);
+    const nxt = ALLL.find(x => x.g === l.g + 1);
+    let h = `<button class="btn alt" data-act="lvList">← Усі уроки</button><h2 class="grp">Урок ${l.g}: ${esc(l.title)}</h2>`;
+    h += rest.length ? rest.map(i => lvCard(i)).join('') : empty('🎉 Урок вивчено!') + (nxt ? `<button class="btn ok more" data-act="lvOpen" data-n="${nxt.g}">Наступний урок →</button>` : '');
+    if (kn.length) h += `<button class="btn alt more" data-act="lvToggle">${lvShowKnown ? 'Сховати' : 'Показати'} вивчені (${kn.length})</button>` + (lvShowKnown ? kn.map(i => lvCard(i, true)).join('') : '');
+    $('#view').innerHTML = h; return;
+  }
+  $('#view').innerHTML = ALLL.map(l => {
+    const k = l.items.filter(i => S.lk[i.id]).length, fin = k === l.items.length;
+    return `<div class="row lesson"><div class="info"><div class="en big-en">Урок ${l.g}</div><div class="uk">${esc(l.title)}</div><div class="pr">${k} / ${l.items.length}</div></div>
+    <button class="btn ${fin ? 'alt' : 'ok'}" data-act="lvOpen" data-n="${l.g}">${fin ? '✅ Повторити' : '▶ Вчити'}</button></div>`;
+  }).join('');
+}
+function lvStats() {
+  const ls = ALLL || [], t = ls.reduce((s, l) => s + l.items.length, 0), k = lvKnownCount(ls);
+  $('#stats').innerHTML = `<span>✅ Вивчено: <b>${k}</b></span><span>📚 Залишилось: <b>${t - k}</b></span><span>Всього: <b>${t}</b></span><span><b>${t ? Math.round(k / t * 100) : 0}%</b></span><div class="bar"><i style="width:${t ? k / t * 100 : 0}%"></i></div>`;
+}
+window.E7 = { S: () => S, save: () => save(), toast: t => toast(t), esc, getAll, playUrl, stopAudio: () => stopAudio() };
+
 function stats() {
+  if (tab === 'lv') return lvStats();
   if (tab === 'dlg') {
     const t = DAYS.length, k = DAYS.filter(n => S.les[n]).length;
     $('#stats').innerHTML = `<span>✅ Уроків пройдено: <b>${k}</b></span><span>📅 Відкрито до дня <b>${todayNo()}</b></span><span>Всього: <b>${t}</b></span><div class="bar"><i style="width:${t ? k / t * 100 : 0}%"></i></div>`;
@@ -117,9 +196,11 @@ function cardHtml(i, learned) {
 }
 
 function render() {
-  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  document.querySelectorAll('#tabs button').forEach(b =>   b.classList.toggle('on', b.dataset.tab === tab || (b.dataset.tab === 'lv' && tab === 'dlg')));
+    $('#wrap').dataset.page = tab === 'lv' || tab === 'dlg' ? 'u' : 'o';
   stats();
-  ({ study: vStudy, learned: vLearned, tr: vTr, listen: vListen, rep: vRep, dlg: vDlg })[tab]();
+  if (tab === 'lv' && !ALLL && !allBusy) { lvShowKnown = false; allBusy = true; getAll(() => { allBusy = false; if (tab === 'lv') render(); }); }
+  ({ study: vStudy, learned: vLearned, tr: vTr, listen: vListen, rep: vRep, dlg: vDlg, lv: vLv })[tab]();
 }
 
 let openDay = 0;
@@ -205,12 +286,18 @@ $('#view').addEventListener('click', e => {
   const a = el.dataset.act, row = el.closest('.row'), id = row && row.dataset.id, p = P[tab];
   const dd = el.dataset.d !== undefined ? DLG.find(x => x.n === +el.dataset.d) : null;
   switch (a) {
-    case 'dOpen': if (+el.dataset.day > todayNo()) return; openDay = +el.dataset.day; window.scrollTo(0, 0); break;
-    case 'dBackList': openDay = 0; stopAudio(); window.scrollTo(0, 0); break;
+    case 'dOpen': if (+el.dataset.day > todayNo()) return; openDay = +el.dataset.day; topScroll(); break;
+    case 'dBackList': openDay = 0; stopAudio(); topScroll(); break;
     case 'dSay': playLines(dd, +el.dataset.l, true); return;
     case 'dPlay': playLines(dd, 0, false); return;
-    case 'dFinish': S.les[+el.dataset.day] = Date.now(); save(); stopAudio(); openDay = 0; window.scrollTo(0, 0); toast('Урок пройдено! Наступний відкрито'); break;
+    case 'dFinish': S.les[+el.dataset.day] = Date.now(); save(); stopAudio(); openDay = 0; topScroll(); toast('Урок пройдено! Наступний відкрито'); break;
     case 'dUndo': delete S.les[+el.dataset.day]; save(); break;
+        case 'lvOpen': lvOpen = +el.dataset.n; lvShowKnown = false; topScroll(); break;
+    case 'lvList': lvOpen = 0; stopAudio(); topScroll(); break;
+    case 'lvToggle': lvShowKnown = !lvShowKnown; break;
+    case 'lvSay': { const i = lvItem(id); if (i) playUrl(i.audio, i.en); return; }
+    case 'lvKnow': S.lk[id] = Date.now(); save(); row.remove(); if (document.querySelectorAll('.row.sent').length) { lvStats(); return; } break;
+    case 'lvBack': delete S.lk[id]; save(); break;
     case 'say': speak(byId(id).en); return;
     case 'know': markKnown(id); row.remove(); if (document.querySelectorAll('.row').length < Math.min(shown, unknown().length)) render(); else { stats(); document.querySelectorAll('.grp').forEach(h => { if (!h.nextElementSibling || h.nextElementSibling.classList.contains('grp')) h.remove(); }); } return;
     case 'back': unmark(id); row.remove(); stats(); if (!document.querySelector('.row')) render(); return;
@@ -223,7 +310,7 @@ $('#view').addEventListener('click', e => {
   }
   render();
 });
-$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; tab = b.dataset.tab; shown = learnedShown = 20; P.tr.rev = P.listen.rev = P.rep.rev = false; if (speak.a) { speak.a.pause(); speak.a = null; } if ('speechSynthesis' in window) speechSynthesis.cancel(); window.scrollTo(0, 0); render(); });
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; tab = b.dataset.tab; lvOpen = 0; shown = learnedShown = 20; P.tr.rev = P.listen.rev = P.rep.rev = false; if (speak.a) { speak.a.pause(); speak.a = null; } if ('speechSynthesis' in window) speechSynthesis.cancel(); topScroll(); render(); });
 function applyTheme() { document.documentElement.dataset.theme = S.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
 $('#themeBtn').onclick = () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; save(); applyTheme(); };
 applyTheme();
