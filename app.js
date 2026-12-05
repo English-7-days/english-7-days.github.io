@@ -79,7 +79,7 @@ function speak(text) {
   if (idx >= 0) {
     if (speak.a) { speak.a.pause(); speak.a = null; }
     if ('speechSynthesis' in window) speechSynthesis.cancel();
-    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=3');
+    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=4');
     speak.a = a;
     a.onerror = () => { if (speak.a === a) { speak.a = null; speakTts(text); } };
     a.play().catch(() => { if (speak.a === a) { speak.a = null; speakTts(text); } });
