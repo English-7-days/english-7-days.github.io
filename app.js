@@ -10,7 +10,7 @@ function parse(raw) {
     const a = l.split('|').map(s => s.trim());
     const k = a[0].toLowerCase();
     if (a.length < 3 || !a[0] || !a[1] || seen.has(k)) return;
-    seen.add(k); out.push({ id: k, en: a[0], uk: a[1], pr: a[2], g: group });
+    seen.add(k); out.push({ id: k, en: a[0], uk: a[1], pr: a[2], g: group, ex: a[3] || '', exu: a[4] || '' });
   });
   return out;
 }
@@ -50,7 +50,7 @@ const known = () => ALL.filter(i => S.known[i.id]);
 const byId = id => ALL.find(i => i.id === id);
 const pickRandom = (l, not) => { const c = l.length > 1 ? l.filter(i => i.id !== not) : l; return c[Math.floor(Math.random() * c.length)]; };
 
-let tab = 'lv', shown = 20, learnedShown = 20;
+let tab = 'study', shown = 20, learnedShown = 20;
 
 function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2200); }
 
@@ -79,7 +79,7 @@ function speak(text) {
   if (idx >= 0) {
     if (speak.a) { speak.a.pause(); speak.a = null; }
     if ('speechSynthesis' in window) speechSynthesis.cancel();
-    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=4');
+    const a = new Audio('audio/' + String(idx).padStart(4, '0') + '.mp3?v=6');
     speak.a = a;
     a.onerror = () => { if (speak.a === a) { speak.a = null; speakTts(text); } };
     a.play().catch(() => { if (speak.a === a) { speak.a = null; speakTts(text); } });
@@ -193,7 +193,7 @@ const done = () => empty('🎉 Усі речення вивчено! Повер�
 
 function cardHtml(i, learned) {
   return `<div class="row sent" data-id="${esc(i.id)}"><button class="sq" data-act="say" aria-label="Озвучити">🔊</button>
-  <div class="info"><div class="en big-en">${esc(i.en)}</div><div class="pr">[${esc(i.pr)}]</div><div class="uk">${esc(i.uk)}</div></div>
+  <div class="info"><div class="en big-en">${esc(i.en)}</div><div class="pr">[${esc(i.pr)}]</div><div class="uk">${esc(i.uk)}</div>${i.ex ? `<div class="pr">${esc(i.ex)} — ${esc(i.exu)}</div>` : ''}</div>
   ${learned ? '<button class="btn alt" data-act="back">Вчити знову</button>' : '<button class="sq ok" data-act="know" aria-label="Вже знаю" title="Вже знаю">✓</button>'}</div>`;
 }
 

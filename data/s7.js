@@ -1,1512 +1,806 @@
-window.RAW_SENT = (window.RAW_SENT || '') + `
-The kids came running in, shouting with excitement.|Діти вбігли, кричачи від збудження.|зе кідз кейм ранін ін шаутін віз іксайтмент
-Having been treated so rudely, he demanded to see the manager.|Із ним повелися так грубо, що він зажадав побачити керівника.|хевін бін трітід соу рудлі гі дімандід ту сі зе менеджер
-Anyone wanting a refund must bring the original receipt.|Усім, хто хоче повернення коштів, потрібно принести оригінал чека.|ені уан вонтін е ріфанд маст брінґ зі оріджинл рісіт
-Not wanting to make a scene, she quietly left the restaurant.|Не бажаючи влаштовувати сцену, вона тихо вийшла з ресторану.|нот вонтін ту мейк е сін ші квайетлі лефт зе рестронт
-Thinking it over, I realise I was a bit unfair to him.|Обміркувавши все, я розумію, що був до нього трохи несправедливий.|сінкін іт оувер ай ріалайз ай воз е бит анфеа ту хім
-Having heard nothing back for weeks, I wrote them a formal complaint.|Не почувши нічого кілька тижнів, я написав їм офіційну скаргу.|хевін херд насінґ бек фор вікс ай роут зем е формл комплейнт
-Taking everything into account, I'd say the service was poor.|З огляду на все, я б сказав, що обслуговування було погане.|тейкін еврісінґ інту екаунт айд сей зе сервіс воз пор
-Having just moved here, we don't know many people yet.|Ми щойно переїхали, тому ще мало кого знаємо.|хевін джаст мувд хір ві доунт ноу мені піпл єт
-Not having heard from them, I assumed the order was cancelled.|Не отримавши від них вістей, я вважав замовлення скасованим.|нот хевін херд фром зем ай есьюмд зі одер воз кенселд
-## Група: Дієприкметникові звороти з -ed / -en
-Written in a hurry, the email was full of mistakes.|Написаний нашвидкуруч, лист був повний помилок.|ритн ін е харрі зі імейл воз фул оф містейкс
-The parcel left at the neighbours' turned out to be mine.|Посилка, залишена в сусідів, виявилась моєю.|зе парсл лефт ет зе нейборз тернд аут ту бі майн
-Dressed in traditional costumes, the children sang folk songs.|Одягнені в народні костюми, діти співали народні пісні.|дрест ін традішенл костюмз зе чілдрен сенґ фоук сонґз
-Born and raised in Kyiv, she still dreams in Ukrainian.|Народилась і виросла в Києві, вона й досі бачить сни українською.|борн енд рейзд ін кіїв ші стіл дрімз ін юкрейніан
-The meals served at that café are always cold.|Страви, які подають у тому кафе, завжди холодні.|зе мілз сервд ет зет кафей а олвейз коулд
-Worried about her exam, she hardly ate anything.|Хвилюючись через іспит, вона майже нічого не їла.|варід абаут хер іґзем ші хардлі ейт енісінґ
-Brought up by his grandparents, he has strong family values.|Вихований бабусею й дідусем, він має міцні сімейні цінності.|брот ап бай хіз ґрендпеарентс гі хез строн фемілі велюз
-Embarrassed by his mistake, he blushed and looked away.|Збентежений своєю помилкою, він почервонів і відвів погляд.|імберест бай хіз містейк гі блашт енд лукт евей
-Frustrated by the lack of progress, he threatened to cancel.|Розчарований відсутністю прогресу, він погрожував скасувати контракт.|фрастрейтід бай зе лек оф проґрес гі сретенд ту кенсл
-The decorations hung on the tree are over a hundred years old.|Прикраси, що висять на ялинці, мають понад сто років.|зе декорейшнз хан он зе трі а оувер е хандред йірз оулд
-Accused of lying, he lost his temper completely.|Звинувачений у брехні, він повністю втратив самовладання.|екьюзд оф лайін гі лост хіз темпер комплітлі
-Having been told twice that it was fixed, I stayed sceptical.|Мені двічі сказали, що все полагоджено, і я лишився скептичним.|хевін бін тоулд твайс зет іт воз фікст ай стейд скептікл
-Convinced she was right, she refused to back down.|Переконана у своїй правоті, вона відмовилась поступитися.|конвінст ші воз райт ші рифьюзд ту бек даун
-## Група: I'd rather / I'd prefer — вираження переваги
-I'd prefer to speak to a real person, not a chatbot.|Я б волів поговорити з живою людиною, а не з чат-ботом.|айд пріфер ту спік ту е ріл персн нот е чатбот
-Would you prefer a refund or an exchange?|Ви б віддали перевагу поверненню коштів чи обміну?|вуд ю пріфер е ріфанд ор ен іксчейндж
-I'd much rather you told me the truth.|Я б значно краще хотів, щоб ти сказав мені правду.|айд мач разер ю тоулд мі зе труф
-I'd rather you didn't talk to the children about money.|Я б хотів, щоб ви не розмовляли з дітьми про гроші.|айд разер ю дідент ток ту зе чілдрен абаут мані
-I'd prefer it if you could email me the details.|Я б вважав за краще, щоб ви надіслали мені подробиці електронною поштою.|айд пріфер іт іф ю куд імейл мі зе дітейлз
-I'd rather have a quiet birthday than a big party.|Я б краще мав тихий день народження, ніж велику вечірку.|айд разер хев е квайет бьордей зен е біґ паті
-We'd prefer to settle this without involving a lawyer.|Ми б воліли владнати це без залучення юриста.|від пріфер ту сетл зіс візаут інволвін е лойер
-I'd have preferred a window seat, but this is fine.|Я б віддав перевагу місцю біля вікна, але й це підійде.|айд хев пріферд е віндоу сіт бат зіс із файн
-I'd rather deal with it myself than wait for the landlord.|Я краще сам займуся цим, ніж чекатиму на орендодавця.|айд разер діл віз іт майселф зен вейт фор зе лендлод
-I'd prefer a written confirmation rather than a verbal promise.|Я б віддав перевагу письмовому підтвердженню, а не усній обіцянці.|айд пріфер е ритн конфермейшн разер зен е вербл проміс
-I'd rather spend Sinterklaas at home than travelling abroad.|Я б краще провів Синтерклас удома, ніж подорожував за кордон.|айд разер спенд сінтерклас ет хоум зен тревлін еброд
-Which would you rather do: complain online or in person?|Що ти волів би: поскаржитися онлайн чи особисто?|віч вуд ю разер ду комплейн онлайн ор ін персн
-Frankly, I'd prefer to be paid in full upfront.|Відверто кажучи, я б вважав за краще отримати повну оплату наперед.|френклі айд пріфер ту бі пейд ін фул апфронт
-## Група: I wish / If only — жаль за теперішнім і минулим
-I wish I had more time to spend with my kids.|Шкода, що в мене немає більше часу проводити з дітьми.|ай віш ай хед мор тайм ту спенд віз май кідз
-If only they would answer their phone for once.|Якби ж вони хоч раз відповіли на дзвінок.|іф оунлі зей вуд ансер зеа фоун фор ванс
-I wish my mother lived closer so she could help out.|Хотів би, щоб мама жила ближче й могла допомагати.|ай віш май мазер лівд клоузер соу ші куд хелп аут
-If only I had listened to my grandfather's advice.|Якби ж я послухав пораду діда.|іф оунлі ай хед лісенд ту май ґрендфазерз едвайс
-I wish they'd told us about the extra charges earlier.|Шкода, що вони не повідомили нас про додаткові збори раніше.|ай віш зейд тоулд ас абаут зі екстра чарджез ерліер
-I wish I didn't feel so nervous before every meeting.|Шкода, що я так нервую перед кожною нарадою.|ай віш ай діднт філ соу нервес біфор еврі мітін
-I wish we'd booked the tickets for the concert sooner.|Шкода, що ми не забронювали квитки на концерт раніше.|ай віш від букт зе тікітс фор зе консерт сунер
-I wish I'd never signed that contract without reading it.|Шкода, що я підписав той договір, не прочитавши його.|ай віш айд невер сайнд зет контракт візаут рідін іт
-I wish I'd been there to see her face.|Шкода, що мене не було там, щоб побачити її обличчя.|ай віш айд бін зеа ту сі хер фейс
-I wish I'd asked for a written quote before they started.|Шкода, що я не попросив письмовий кошторис перед початком робіт.|ай віш айд аскт фор е ритн квоут біфор зей стартід
-I wish she'd stop comparing me to her friends' kids.|Хотіла б, щоб вона перестала порівнювати мене з дітьми своїх подруг.|ай віш шід стоп компеарін мі ту хер френдз кідз
-I wish I'd learned to swim when I was little.|Шкода, що я не навчився плавати в дитинстві.|ай віш айд лернд ту свім вен ай воз літл
-If only my parents could see me now, they'd be so proud.|Якби ж мої батьки могли побачити мене зараз, вони б дуже пишалися.|іф оунлі май пеарентс куд сі мі нау зейд бі соу прауд
-If only I hadn't said anything, none of this would have happened.|Якби ж я нічого не казав, нічого цього не сталося б.|іф оунлі ай хедент сед енісінґ нан оф зіс вуд хев хепненд
-## Група: should have / shouldn't have — докір і жаль
-You shouldn't have paid in advance without a guarantee.|Тобі не слід було платити наперед без гарантії.|ю шуднт хев пейд ін едванс візаут е ґеранті
-I shouldn't have snapped at her; she was only trying to help.|Мені не слід було на неї огризатись; вона лише хотіла допомогти.|ай шуднт хев снепт ет хер ші воз оунлі трайін ту хелп
-He shouldn't have promised something he couldn't deliver.|Йому не слід було обіцяти те, що він не міг виконати.|гі шуднт хев промісд самсінґ гі кудент деліверд
-She shouldn't have had to wait so long for an answer.|Їй не повинні були змушувати так довго чекати на відповідь.|ші шуднт хев хед ту вейт соу лонґ фор ен ансер
-I ought to have apologised straight away.|Мені слід було вибачитись одразу.|ай от ту хев еполоджайзд стрейт евей
-He should have known better than to argue with his mother-in-law.|Йому слід було знати, що не варто сперечатися з тещею.|гі шуд хев ноун бетер зен ту аргью віз хіз мазер ін ло
-The company should have apologised instead of making excuses.|Компанія мала б вибачитися, а не вигадувати виправдання.|зе кампані шуд хев еполоджайзд інстед оф мейкін ікскьюзіз
-I should have trusted my instincts and walked away.|Мені слід було довіритися інтуїції й піти.|ай шуд хев трастід май інстінктс енд вокт евей
-I should have taken my umbrella; it's pouring outside.|Мені слід було взяти парасольку; надворі ллє як з відра.|ай шуд хев тейкен май амбрела іц порін аутсайд
-She should have been told about the changes much earlier.|Їй слід було розповісти про зміни набагато раніше.|ші шуд хев бін тоулд абаут зе чейнджіз мач ерліер
-We should have asked the landlord before painting the walls.|Нам слід було спитати орендодавця, перш ніж фарбувати стіни.|ві шуд хев аскт зе лендлод біфор пейнтін зе волз
-It should have arrived on Monday; what on earth happened?|Воно мало прийти в понеділок; що ж, на біса, сталося?|іт шуд хев аррайвд он мандей вот он ерс хепнд
-If you had read the small print, you wouldn't have been surprised.|Якби ти прочитав дрібний шрифт, ти б не здивувався.|іф ю хед ред зе смол принт ю вудент хев бін серпрайзд
-They'd have been much happier if they'd stayed in their village.|Вони були б набагато щасливіші, якби лишилися у своєму селі.|зейд хев бін мач хепіер іф зейд стейд ін зеа віліж
-## Група: Hedging — обережні, пом'якшені висловлювання
-It seems to me that the instructions are a little unclear.|Мені здається, що інструкції трохи незрозумілі.|іт сімз ту мі зет зі інстракшнз а е літл анклір
-It's sort of hard to explain how I'm feeling right now.|Мені якось важко пояснити, що я зараз відчуваю.|іц сорт оф хард ту іксплейн хау айм філін райт нау
-Perhaps we could look at it from a slightly different angle.|Можливо, ми могли б поглянути на це під трохи іншим кутом.|перхепс ві куд лук ет іт фром е слайтлі діфрент енґл
-If I'm not mistaken, the deadline was moved to Friday.|Якщо я не помиляюся, кінцевий термін перенесли на п'ятницю.|іф айм нот містейкен зе дедлайн воз мувд ту фрайдей
-I don't mean to be rude, but could you lower your voice?|Не хочу бути грубим, але чи не могли б ви говорити тихіше?|ай доунт мін ту бі руд бат куд ю лоуер йор войс
-I'm not sure, but I believe the shop closes around five.|Я не певен, але вважаю, що магазин зачиняється близько п'ятої.|айм нот шуа бат ай білів зе шоп клоузіз еравнд файв
-Correct me if I'm wrong, but didn't we already pay for this?|Виправте мене, якщо я помиляюсь, але хіба ми вже за це не заплатили?|корект мі іф айм рон бат дідент ві олреді пей фор зіс
-As far as I can tell, the problem lies with the software.|Наскільки я можу судити, проблема в програмному забезпеченні.|ез фар ез ай кен тел зе проблем лайз віз зе софтвеа
-That's not quite what I had in mind, to be honest.|Чесно кажучи, це не зовсім те, що я мав на увазі.|зетс нот квайт вот ай хед ін майнд ту бі онест
-I couldn't help feeling that something was off.|Я не міг позбутися відчуття, що щось не так.|ай кудент хелп філін зет самсінґ воз оф
-It does appear that we were charged for an extra night.|Здається, нам нарахували плату за зайву ніч.|іт дез еппір зет ві вер чарджд фор ен екстра найт
-Some people might find this tradition a bit strange.|Дехто може вважати цю традицію трохи дивною.|сам піпл майт файнд зіс традішн е бит стрейндж
-I suppose we could try again next week, if that suits you.|Гадаю, ми могли б спробувати ще раз наступного тижня, якщо вам підходить.|ай сепоуз ві куд трай еґен некст вік іф зет сутс ю
-## Група: Колокації: скарги й обслуговування
-I've been on hold for twenty minutes now.|Я вже двадцять хвилин чекаю на лінії.|айв бін он хоулд фор твенті мінітс нау
-The item arrived damaged, so I'm requesting a replacement.|Річ прийшла пошкодженою, тож я прошу заміну.|зі айтем аррайвд демеджд соу айм ріквестін е ріплейсмент
-I'm calling to follow up on my earlier complaint.|Я телефоную, щоб дізнатися про перебіг моєї попередньої скарги.|айм колін ту фолоу ап он май ерліер комплейнт
-Could I speak to someone in charge, please?|Чи можу я поговорити з кимось із керівництва, будь ласка?|куд ай спік ту самуан ін чардж піз
-The tracking number doesn't seem to be working.|Схоже, номер відстеження не працює.|зе трекін намбер дазнт сім ту бі воркін
-The customer service was appalling from start to finish.|Обслуговування клієнтів було жахливим від початку до кінця.|зе кастомер сервіс воз еполлін фром старт ту фініш
-We take your feedback very seriously and will act on it.|Ми дуже серйозно ставимося до вашого відгуку й відреагуємо на нього.|ві тейк йор фідбек вері сіріеслі енд віл ект он іт
-Unfortunately, the item you've ordered is no longer available.|На жаль, товару, який ви замовили, більше немає в наявності.|анфорчунетлі зі айтем юв одерд із ноу лонґер евейлабл
-The delivery was supposed to arrive three days ago.|Доставка мала прийти три дні тому.|зе делівері воз сепоузд ту аррайв срі дейз еґоу
-There must have been a mix-up with my booking.|Мабуть, сталася плутанина з моїм бронюванням.|зер маст хев бін е мікс ап віз май букін
-I want to cancel my subscription with immediate effect.|Я хочу скасувати передплату з негайним ефектом.|ай вонт ту кенсл май сабскріпшн віз імідіет іфект
-The shop refused to take it back without the original packaging.|Магазин відмовився прийняти це назад без оригінального пакування.|зе шоп рифьюзд ту тейк іт бек візаут зі оріджинл пекіджін
-To make matters worse, they hung up on me.|Що ще гірше, вони поклали слухавку.|ту мейк матерз ворс зей хан ап он мі
-## Група: Колокації: емоції
-I'm under a lot of pressure at work at the moment.|Зараз на роботі я під великим тиском.|айм андер е лот оф прешер ет ворк ет зе моумент
-I felt a wave of relief when the test came back negative.|Я відчув хвилю полегшення, коли результат тесту виявився негативним.|ай фелт е вейв оф рілііф вен зе тест кейм бек неґетів
-It really got on my nerves when he kept tapping his pen.|Мене дуже дратувало, коли він постійно стукав ручкою.|іт ріклі ґот он май нервз вен гі кепт тепін хіз пен
-I'm still coming to terms with everything that happened.|Я досі змиряюся з усім, що сталося.|айм стіл камін ту термз віз еврісінґ зет хепнд
-He couldn't hide his disappointment when he saw the bill.|Він не зміг приховати розчарування, побачивши рахунок.|гі кудент хайд хіз дісепойнтмент вен гі со зе біл
-Don't worry, you're not the only one who feels homesick.|Не хвилюйся, ти не єдиний, хто сумує за домом.|доунт варі юр нот зі оунлі ван ху філз хоумсік
-I've been feeling rather low since the move.|Після переїзду я почуваюся досить пригніченим.|айв бін філін разер лоу сінс зе мув
-He was on edge all day waiting for the results.|Він увесь день був як на голках, чекаючи результатів.|гі воз он едж ол дей вейтін фор зе ризалтс
-The whole experience left me feeling drained and bitter.|Увесь цей досвід залишив мене виснаженим і озлобленим.|зе хоул ікспіріенс лефт мі філін дрейнд енд бітер
-I can't shake off this sense of guilt.|Я ніяк не можу позбутися цього почуття провини.|ай кант шейк оф зіс сенс оф ґілт
-He's been bottling up his feelings for far too long.|Він занадто довго тримав свої почуття в собі.|гіз бін ботлін ап хіз філінґз фор фар ту лонґ
-I felt completely out of place at the party.|Я почувався зовсім не на своєму місці на тій вечірці.|ай фелт комплітлі аут оф плейс ет зе паті
-I'm so relieved that everything turned out all right in the end.|Я такий радий, що зрештою все склалося добре.|айм соу рілівд зет еврісінґ тернд аут ол райт ін зі енд
-After weeks of stress, I finally felt a weight lift off my shoulders.|Після кількох тижнів стресу я нарешті відчув, що камінь з душі впав.|афтер вікс оф стрес ай файнеллі фелт е вейт ліфт оф май шолдерз
-## Група: Колокації: родина й виховання
-We try to bring up our children to be kind and independent.|Ми намагаємося виховати дітей добрими й самостійними.|ві трай ту брінґ ап ауер чілдрен ту бі кайнд енд індіпендент
-Our daughter is going through a difficult phase right now.|Наша донька зараз переживає складний період.|ауер дотер із ґоїн сру е діфікалт фейз райт нау
-We're very close; we talk on the phone almost every day.|Ми дуже близькі; майже щодня розмовляємо по телефону.|віа вері клоус ві ток он зе фоун олмоуст еврі дей
-My mum is always nagging me to wear a warmer jacket.|Мама постійно докоряє мені, щоб я одягав тепліше куртку.|май мам із олвейз неґін мі ту веа е вормер джекет
-We make a point of eating dinner together as a family.|Ми принципово вечеряємо разом усією родиною.|ві мейк е поінт оф ітін дінер тугезер ез е фемілі
-I'm in charge of the kids while my husband is away.|Я відповідаю за дітей, поки чоловіка немає вдома.|айм ін чардж оф зе кідз вайл май хазбенд із евей
-My parents have been married for over forty years.|Мої батьки одружені вже понад сорок років.|май пеарентс хев бін мерід фор оувер форті йірз
-She had a very sheltered upbringing in a small village.|Вона мала дуже захищене дитинство в маленькому селі.|ші хед е вері шелтерд апбрінґін ін е смол віліж
-We had a heart-to-heart talk about her future plans.|Ми щиро поговорили про її плани на майбутнє.|ві хед е харт ту харт ток абаут хер фючер плєнз
-Whenever I'm unwell, my mother insists on looking after me.|Щоразу, коли я хворію, мама наполягає на тому, щоб доглядати мене.|веневер айм анвел май мазер інсістс он лукін афтер мі
-Grandma still insists on cooking for the entire family.|Бабуся досі наполягає на тому, щоб готувати для всієї родини.|ґренма стіл інсістс он кукін фор зі ентайр фемілі
-He was brought up to respect his elders.|Його виховали шанувати старших.|гі воз браут ап ту ріспект хіз елдерз
-Being a stay-at-home dad is a full-time job in itself.|Бути татом, що сидить удома з дітьми, — це вже повноцінна робота.|біїн е стей ет хоум дед із е фул тайм джоб ін іцелф
-There's no manual for parenting; you just learn as you go.|Підручника з виховання немає; ти вчишся по ходу справи.|зерз ноу меньюал фор пеарентін ю джаст лерн ез ю ґоу
-## Група: Колокації: культура й традиції
-Every region has its own customs and local dialect.|Кожен регіон має свої звичаї та місцевий діалект.|еврі ріджн хез іц оун кастомз енд лоукл дайелект
-In my country, it's customary to bring a gift when visiting someone.|У моїй країні прийнято приносити подарунок, коли йдеш у гості.|ін май кантрі іц кастомері ту брінґ е ґіфт вен візітін самуан
-This recipe has been handed down from generation to generation.|Цей рецепт передається з покоління в покоління.|зіс ресіпі хез бін хендід даун фром дженерейшн ту дженерейшн
-It's considered rude to refuse food when you're a guest.|Вважається грубим відмовлятися від їжі, коли ти в гостях.|іц консідерд руд ту рифьюз фуд вен юр е ґест
-They keep the old folk traditions alive by teaching them to their kids.|Вони зберігають давні народні традиції живими, передаючи їх своїм дітям.|зей кіп зі оулд фоук традішнз елайв бай тічін зем ту зеа кідз
-Eating herring with raw onions is a typical Dutch custom.|Їсти оселедець із сирою цибулею — типовий нідерландський звичай.|ітін херін віз ро аніонз із е типікл дач кастом
-Holidays are the time when families really come together.|Свята — це час, коли родини справді збираються разом.|холідейз а зе тайм вен фемілізреклі кам тугезер
-It was a real culture shock when I first arrived here.|Коли я вперше сюди приїхав, це був справжній культурний шок.|іт воз е ріл калчер шок вен ай ферст аррайвд хір
-Skating on the frozen canals is a cherished winter pastime.|Катання на ковзанах по замерзлих каналах — улюблена зимова розвага.|скейтін он зе фроузн каналз із е черішт вінтер пастайм
-You're expected to shake hands with everyone at a Dutch birthday.|На нідерландському дні народження прийнято вітатися за руку з усіма.|юр ікспектід ту шейк хендз віз евріван ет е дач бьордей
-The wedding went on until dawn, with live music and dancing.|Весілля тривало до світанку, з живою музикою й танцями.|зе веддін вент он антіл дон віз лайв мюзік енд дансін
-Her grandmother taught her how to make traditional borscht from scratch.|Бабуся навчила її готувати традиційний борщ з нуля.|хер ґрендмазер тот хер хау ту мейк традішенл борш фром скретч
-It's bad luck to say happy birthday before the actual day.|Вважається поганою прикметою вітати з днем народження заздалегідь.|іц бед лак ту сей хепі бьордей біфор зі екчуал дей
-## Група: Непряма мова — накази й прохання (told / asked + to)
-The assistant told me to take a number and wait my turn.|Помічник сказав мені взяти номерок і чекати своєї черги.|зі ассістент тоулд мі ту тейк е намбер енд вейт май терн
-She asked the waiter not to put ice in her drink.|Вона попросила офіціанта не класти лід у її напій.|ші аскт зе вейтер нот ту пут айс ін хер дрінк
-My mother kept telling me to wrap up warm.|Мама постійно казала мені тепло вдягатися.|май мазер кепт телін мі ту реп ап ворм
-The officer ordered everyone to leave the building immediately.|Працівник наказав усім негайно покинути будівлю.|зі офісер одерд евріван ту лів зе білдін імідіетлі
-I told the kids not to open the presents before dinner.|Я сказав дітям не розпаковувати подарунки до вечері.|ай тоулд зе кідз нот ту оупен зе презентс біфор дінер
-She reminded me to bring my OV-chipkaart.|Вона нагадала мені взяти OV-чипкарту.|ші рімайндід мі ту брінґ май оу ві чіпкарт
-The bank asked me to confirm my identity over the phone.|Банк попросив мене підтвердити особу по телефону.|зе бенк аскт мі ту конфьорм май айдентіті оувер зе фоун
-The guide told us not to touch anything in the old church.|Гід сказав нам нічого не торкатися в старій церкві.|зе ґайд тоулд ас нот ту таш енісінґ ін зі оулд черч
-They advised me not to sign anything until I'd spoken to a lawyer.|Мені порадили нічого не підписувати, доки я не поговорю з юристом.|зей едвайзд мі нот ту сайн енісінґ антіл айд споукен ту е лойер
-My husband told me to stop worrying so much.|Чоловік сказав мені перестати так сильно хвилюватися.|май хазбенд тоулд мі ту стоп варін соу мач
-I advised my friend to think twice before quitting her job.|Я порадив подрузі добре подумати, перш ніж звільнятися з роботи.|ай едвайзд май френд ту сінк твайс біфор квітін хер джоб
-The gemeente told me to bring proof of address and my ID.|У ґемеенте мені сказали принести підтвердження адреси й посвідчення особи.|зе хемейнте тоулд мі ту брінґ пруф оф едрес енд май ай ді
-The staff were instructed to apologise to every unhappy customer.|Працівникам наказали вибачатися перед кожним незадоволеним клієнтом.|зе стаф вер інстрактід ту еполоджайз ту еврі анхепі кастомер
-I was told that I'd be contacted within forty-eight hours.|Мені сказали, що зі мною зв'яжуться протягом сорока восьми годин.|ай воз тоулд зет айд бі контактід візін форті ейт ауерз
-## Група: Дієслова непрямої мови — suggested, insisted, denied, admitted
-The driver denied having ignored the red light.|Водій заперечував, що проїхав на червоне світло.|зе драйвер дінайд хевін ігноурд зе ред лайт
-They accused the company of ignoring every single complaint they'd sent.|Вони звинуватили компанію в ігноруванні кожної надісланої ними скарги.|зей екьюзд зе кампані оф іґноурін еврі сінґл комплейнт зейд сент
-He blamed himself for not noticing how unhappy she was.|Він звинувачував себе в тому, що не помітив, яка вона нещасна.|гі блеймд хімселф фор нот ноутісін хау анхепі ші воз
-My parents warned me that living abroad wouldn't always be easy.|Батьки застерігали мене, що життя за кордоном не завжди буде легким.|май пеарентс вонд мі зет лівін еброд вудент олвейз бі ізі
-They agreed to refund the full amount after a long discussion.|Після довгої розмови вони погодилися повернути всю суму.|зей еґріід ту рифанд зе фул емаунт афтер е лонґ дискашн
-She confessed that she had never actually liked the tradition.|Вона зізналася, що ця традиція їй насправді ніколи не подобалась.|ші конфест зет ші хед невер ектчуалі лайкт зе традішн
-The waitress apologised and offered us a free dessert to make up for it.|Офіціантка вибачилась і запропонувала нам безкоштовний десерт як компенсацію.|зе вейтрес еполоджайзд енд офферд ас е фрі дізерт ту мейк ап фор іт
-She announced that the whole family would be coming for Christmas.|Вона оголосила, що на Різдво приїде вся родина.|ші енаунст зет зе хоул фемілі вуд бі камін фор крісмас
-## Група: If I were… I would… — другий умовний (нереальна ситуація зараз)
-If we moved the meeting to ten, more people would actually be able to come.|Якби ми перенесли нараду на десяту, прийти зміг би насправді більший гурт людей.|іф ві мувд зе мітінґ ту тен мор піпл вуд екчуалі бі ейбл ту кам
-If our manager were here, she would probably approve this budget without any fuss.|Якби наша керівниця була тут, вона, мабуть, схвалила б цей бюджет без жодної метушні.|іф ауер менеджер вер хір ші вуд пробеблі еппрув зіс баджит візаут ені фас
-If you could choose any city in the Netherlands, where would you want to live?|Якби ти міг обрати будь-яке місто в Нідерландах, де б ти хотів жити?|іф ю куд чуз ені сіті ін зе незерлендз вер вуд ю вонт ту лів
-We wouldn't be stuck in traffic if we had taken the train instead of driving.|Ми б не стояли в заторі, якби поїхали потягом, а не машиною.|ві вуднт бі сток ін трефік іф ві хед тейкен зе трейн інстед оф драйвінґ
-If I didn't have to commute every day, I would honestly be a lot happier.|Якби мені не треба було щодня добиратися на роботу, я був би, чесно кажучи, набагато щасливішим.|іф ай дідент хев ту комʼют еврі дей ай вуд онестлі бі е лот хепіер
-She would pick up the phone more often if she weren't so worried about calls.|Вона частіше брала б слухавку, якби так не хвилювалася через дзвінки.|ші вуд пік ап зе фоун мор офен іф ші вернт соу вурід абаут колз
-If you went to bed earlier, you would probably feel much less tired in the mornings.|Якби ти лягав раніше, то, мабуть, почувався б зранку значно менш втомленим.|іф ю вент ту бед ерліер ю вуд пробеблі філ мач лес тайрд ін зе морнінґз
-If I had known how hard it was, I would never have agreed. Just kidding!|Якби я знав, як це важко, я б ніколи не погодився. Жартую!|іф ай хед ноун хау хард іт воз ай вуд невер хев еґрід джаст кідінґ
-If cats could talk, mine would definitely ask me why I'm always at work.|Якби коти вміли говорити, мій точно питав би мене, чому я постійно на роботі.|іф кетс кудток майн вуд дефінітлі аск мі вай айм олвейз ет верк
-If we skipped the long presentation, we could actually finish this meeting on time.|Якби ми пропустили довгу презентацію, то справді змогли б закінчити цю нараду вчасно.|іф ві скіпт зе лонґ презентейшн ві куд екчуалі фініш зіс мітінґ он тайм
-It would be great if you could confirm the new date by email today.|Було б чудово, якби ви могли сьогодні підтвердити нову дату електронною поштою.|іт вуд бі ґрейт іф ю куд конферм зе нью дейт бай імейл тудей
-If the supermarket were closer, I wouldn't have to plan my shopping so carefully.|Якби супермаркет був ближче, мені не доводилося б так ретельно планувати покупки.|іф зе супермаркіт вер клоусер ай вуднт хев ту плен май шопінґ соу керфулі
-## Група: If I had… I would have… — третій умовний (минуле, шкодування)
-If we had left ten minutes earlier, we would have caught the train.|Якби ми вийшли на десять хвилин раніше, ми встигли б на потяг.|іф ві хед лефт тен мінітс ерліер ві вуд хев котт зе трейн
-I wouldn't have come to the meeting if I had known it was cancelled.|Я б не приходив на нараду, якби знав, що її скасували.|ай вуднт хев кам ту зе мітінґ іф ай хед ноун іт воз кенселд
-If they had asked me, I would have been happy to give a short talk.|Якби вони мене попросили, я б із задоволенням виступив із коротким докладом.|іф дей хед аскт мі ай вуд хев бін хепі ту ґів е шорт ток
-If we had planned better, we wouldn't be working all weekend right now.|Якби ми краще спланували, ми б зараз не працювали все вихідні.|іф ві хед пленд бетер ві вуднт бі веркінґ ол вікенд райт нау
-If I had gone to the doctor earlier, I might have recovered much faster.|Якби я раніше пішов до лікаря, то міг би одужати значно швидше.|іф ай хед ґон ту зе доктор ерліер ай майт хев рікаверд мач фастер
-If it hadn't rained, we would have had the barbecue in the garden.|Якби не дощ, ми влаштували б барбекю в саду.|іф іт хедент рейнд ві вуд хев хед зе барбекю ін зе ґарден
-We could have avoided this whole mess if somebody had just read the contract.|Ми могли б уникнути всього цього безладу, якби хтось просто прочитав договір.|ві куд хев евойдід зіс хоул мес іф самбоді хед джаст рід зе контрект
-What would you have done if the interview had gone badly?|Що б ти зробив, якби співбесіда пройшла погано?|вот вуд ю хев дан іф зі інтерв'ю хед ґон бедлі
-If I had known you were coming, I would have tidied up a little.|Якби я знав, що ти прийдеш, я б трохи прибрав.|іф ай хед ноун ю вер камінґ ай вуд хев тайдід ап е літл
-I would have replied sooner if your message hadn't ended up in my spam folder.|Я б відповів раніше, якби твоє повідомлення не потрапило в мою папку зі спамом.|ай вуд хев ріплайд сунер іф йор месідж хедент ендід ап ін май спем фолдер
-If we hadn't argued so long about the colour, the logo would be finished.|Якби ми так довго не сперечалися про колір, логотип уже був би готовий.|іф ві хедент ардьюд соу лонґ абаут зе калер зе лоґо вуд бі фінішт
-If I had trained properly, I wouldn't be so sore after yesterday's run.|Якби я нормально потренувався, у мене б не боліло все тіло після вчорашнього бігу.|іф ай хед трейнд пропері ай вуднт бі соу сор афтер честердейз ран
-## Група: Mixed conditionals / If it weren't for… — змішані умовні та «якби не…»
-If she weren't so organised, the project would have collapsed months ago.|Якби вона не була така організована, проєкт розвалився б ще кілька місяців тому.|іф ші вернт соу органайзд зе проджект вуд хев колепсд мансс еґоу
-If it hadn't been for the meeting notes, nobody would remember what we agreed.|Якби не нотатки з наради, ніхто б не пам'ятав, про що ми домовились.|іф іт хедент бін фор зе мітінґ ноутс ноубоді вуд рімембер вот ві еґрід
-If he hadn't moved here, he wouldn't speak Dutch so well by now.|Якби він сюди не переїхав, він би зараз не розмовляв нідерландською так добре.|іф гі хедент мувд хір гі вуднт спік дач соу вел бай нау
-Were it not for the deadline, I would take a proper lunch break today.|Якби не дедлайн, я б сьогодні нормально зробив обідню перерву.|вер іт нот фор зе дедлайн ай вуд тейк е пропер ланч брейк тудей
-If I had a better memory, I wouldn't need so many sticky notes everywhere.|Якби в мене була краща пам'ять, мені не знадобилося б стільки стікерів скрізь.|іф ай хед е бетер мемері ай вуднт нід соу мені стікі ноутс еврівер
-If my phone were working properly, I would have sent you the photos already.|Якби мій телефон працював нормально, я б уже надіслав тобі ті фото.|іф май фоун вер веркінґ пропері ай вуд хев сент ю зе фоутоуз олреді
-If it weren't so early, I would invite you in for a proper coffee.|Якби не так рано, я б запросив тебе всередину на справжню каву.|іф іт вернт соу ерлі ай вуд інвайт ю ін фор е пропер коффі
-If she hadn't gone vegetarian, she wouldn't be so picky about restaurants now.|Якби вона не стала вегетаріанкою, вона б тепер не була така перебірлива щодо ресторанів.|іф ші хедент ґон веджітеріан ші вуднт бі соу пікі абаут рестронтс нау
-Without your advice, I would have made a terrible decision last week.|Без твоєї поради я б минулого тижня ухвалив жахливе рішення.|візаут йор едвайс ай вуд хев мейд е теребл дісіжн ласт вік
-If my sister were here, she would have laughed at that joke already.|Якби моя сестра була тут, вона вже посміялася б із цього жарту.|іф май сістер вер хір ші вуд хев лафт ет зет джоук олреді
-If the budget hadn't been cut, we would be hiring two new people now.|Якби бюджет не скоротили, ми б зараз наймали двох нових працівників.|іф зе баджит хедент бін кат ві вуд бі хайрінґ ту нью піпл нау
-If it weren't for this app, I would never find my way around Utrecht.|Якби не цей застосунок, я б ніколи не знайшов дороги в Утрехті.|іф іт вернт фор зіс еп ай вуд невер файнд май вей раунд ютрект
-## Група: unless / as long as / provided that / in case — умови й застереження
-We'll sign the contract provided that the landlord fixes the leak first.|Ми підпишемо договір за умови, що орендодавець спершу полагодить протікання.|віл сайн зе контрект провайдід зет зе лендлорд фікс зе лік ферст
-Unless you hear from me by noon, assume the meeting is still on.|Якщо ви не отримаєте від мене звістки до полудня, вважайте, що нарада в силі.|анлес ю хір фром мі бай нун есьюм зе мітінґ із стіл он
-Provided that everyone sends their input by Friday, we'll finish the report on time.|Якщо всі надішлють свої зауваження до п'ятниці, ми завершимо звіт вчасно.|провайдід зет еврівон сендз зер інпут бай фрайдей віл фініш зе ріпорт он тайм
-Unless you've got a better idea, let's just book the cheaper hotel.|Якщо в тебе немає кращої ідеї, давай просто забронюємо дешевший готель.|анлес юв ґот е бетер айдіа летс джаст бук зе чіпер хоутел
-Unless it's an emergency, please don't call me during my lunch break.|Якщо це не терміновий випадок, будь ласка, не телефонуйте мені під час обідньої перерви.|анлес іц ен імерджнсі пліз доунт кол мі дьюрінґ май ланч брейк
-Let's stay flexible, so that we can change the plan if anything comes up.|Залишаймося гнучкими, щоб ми могли змінити план, якщо щось трапиться.|летс стей флексібл соу зет ві кен чейндж зе плен іф енісінґ камз ап
-Unless I'm mistaken, the deadline for this form was actually last Friday.|Якщо я не помиляюся, кінцевий термін для цієї форми був насправді минулої п'ятниці.|анлес айм містейкен зе дедлайн фор зіс форм воз екчуалі ласт фрайдей
-I'm happy to host the party provided that nobody expects me to cook.|Я із задоволенням проведу вечірку в себе за умови, що від мене ніхто не чекатиме куховарства.|айм хепі ту хоуст зе парті провайдід зет ноубоді іксспектс мі ту кук
-Send me the link in case I forget to open the calendar invite.|Надішли мені посилання на випадок, якщо я забуду відкрити запрошення в календарі.|сенд мі зе лінк ін кейс ай форґет ту оупен зе календар інвайт
-We can postpone the trip provided that the airline gives us a full refund.|Ми можемо відкласти поїздку, якщо авіакомпанія поверне нам повну суму.|ві кен постпоун зе тріп провайдід зет зі ерлайн ґівз ас е фул рифанд
-I'll stay quiet during the meeting as long as nobody asks me directly.|Я мовчатиму під час наради, поки мене ніхто не спитає напряму.|айл стей квайєт дьюрінґ зе мітінґ ез лонґ ез ноубоді аскс мі дайректлі
-Unless somebody laughs at my jokes, I honestly can't keep going.|Якщо ніхто не сміятиметься з моїх жартів, я чесно не можу продовжувати.|анлес самбоді лафс ет май джоукс ай онестлі кент кіп ґоуїнґ
-## Група: I wish + Past Simple — бажання змінити теперішнє
-I wish I lived a bit closer to the office, to be completely honest.|Я б хотів жити трохи ближче до офісу, якщо чесно.|ай віш ай лівд е біт клоусер ту зі офіс ту бі комплітлі онест
-I wish my landlord would reply to my messages a bit faster.|Хотів би я, щоб мій орендодавець відповідав на повідомлення трохи швидше.|ай віш май лендлорд вуд ріплай ту май месіджіз е біт фастер
-She wishes she knew how to say no to extra work.|Вона б хотіла вміти казати «ні» додатковій роботі.|ші вішіз ші ню хау ту сей ноу ту екстра верк
-I wish you were here, you'd find this whole situation hilarious.|Шкода, що тебе тут немає, ти б вважав усю цю ситуацію неймовірно смішною.|ай віш ю вер хір юд файнд зіс хоул сітьюейшн хіларіес
-I wish the doctor's receptionist wasn't so strict about booking appointments.|Шкода, що адміністраторка лікаря така сувора щодо запису на прийом.|ай віш зе доктерз ресепшоніст возент соу стрікт абаут букінґ еппойнтментс
-I wish people would stop sending me emails marked as urgent.|Хотів би я, щоб люди перестали надсилати мені листи з позначкою «терміново».|ай віш піпл вуд стоп сендінґ мі імейлз маркт ез ерджент
-I wish I knew a good dentist around here who speaks English.|Хотів би я знати тут поблизу хорошого стоматолога, який говорить англійською.|ай віш ай ню е ґуд дентіст раунд хір ху спікс інґліш
-He wishes he didn't snore so loudly, his flatmate keeps complaining.|Він би хотів не хропіти так голосно, його сусід по квартирі постійно скаржиться.|гі вішіз гі дідент сноор соу лаудлі хіз флетмейт кіпс комплейнінґ
-I wish I were taller, then I could reach the top shelf without a chair.|Хотів би я бути вищим, тоді діставав би верхню полицю без стільця.|ай віш ай вер толлер зен ай куд річ зе топ шелф візаут е чер
-It's high time we found a better way to share files in this team.|Давно пора нам знайти кращий спосіб обмінюватися файлами в цій команді.|іц хай тайм ві фаунд е бетер вей ту шер файлз ін зіс тім
-If only I knew what the manager actually wants from this project.|Якби ж я тільки знав, чого керівник насправді хоче від цього проєкту.|іф оунлі ай ню вот зе менеджер екчуалі вонтс фром зіс проджект
-I wish my neighbours knew what "quiet hours" actually means in this building.|Шкода, що мої сусіди не знають, що насправді означає «година тиші» в цьому будинку.|ай віш май нейберз ню вот квайєт аурз екчуалі мінз ін зіс білдінґ
-## Група: I wish… would / had + V3 / If only — докори й жаль про минуле
-I wish my colleague would stop eating smelly food at his desk.|Я б хотів, щоб мій колега перестав їсти на своєму столі їжу з різким запахом.|ай віш май колііґ вуд стоп ітінґ смелі фуд ет хіз деск
-I wish they would let us know earlier when the train is cancelled.|Хотів би я, щоб вони попереджали нас раніше, коли потяг скасовують.|ай віш дей вуд лет ас ноу ерліер вен зе трейн із кенселд
-I wish I had asked more questions before I signed that rental contract.|Шкода, що я не поставив більше запитань, перш ніж підписав той договір оренди.|ай віш ай хед аскт мор квесченз бифор ай сайнд зет рентл контрект
-I wish we had started the project earlier, we're running out of time now.|Шкода, що ми не почали проєкт раніше, тепер нам бракує часу.|ай віш ві хед стартід зе проджект ерліер вір ранінґ аут оф тайм нау
-I wish I had never told him my password, that was really silly of me.|Шкода, що я колись сказав йому свій пароль, це було дуже безглуздо з мого боку.|ай віш ай хед невер толд хім май пасворд зет воз ріеллі сіллі оф мі
-If only I had checked the schedule, I wouldn't be standing on the wrong platform.|Якби ж я тільки перевірив розклад, я б не стояв зараз не на тій платформі.|іф оунлі ай хед чект зе шеджул ай вуднт бі стендінґ он зе рон платформ
-If only it were as easy as the website makes it sound.|Якби ж це було так просто, як звучить на сайті.|іф оунлі іт вер ез ізі ез зе вебсайт мейкс іт саунд
-If only I could remember where I parked my bike this morning.|Якби ж я тільки міг згадати, де сьогодні вранці залишив велосипед.|іф оунлі ай куд рімембер вер ай паркт май байк зіс морнінґ
-I wish he hadn't told that joke at the funeral, everybody went silent.|Шкода, що він розказав той жарт на похороні, усі мовчки завмерли.|ай віш гі хедент толд зет джоук ет зе ф'юнерал еврібоді вент сайлент
-We wish we had booked a table, the restaurant is completely full tonight.|Шкода, що ми не забронювали столик, ресторан сьогодні ввечері повністю заповнений.|ві віш ві хед букт е тейбл зе рестронт із комплітлі фул тунайт
-I wish you wouldn't leave your dirty dishes in the sink every night.|Я б хотів, щоб ти не залишав щовечора брудний посуд у раковині.|ай віш ю вудент лів йор дерті дішіз ін зе синк еврі найт
-## Група: I hope / I'm hoping / Let's hope — надія й сподівання
-I'm hoping we can wrap up this meeting before everyone's lunch break begins.|Я сподіваюся, ми зможемо закінчити нараду, поки ще не почалася обідня перерва.|айм хоупінґ ві кен реп ап зіс мітінґ бифор еврівенз ланч брейк биґінз
-I hope everything goes smoothly with your move to the new flat next weekend.|Сподіваюся, що з вашим переїздом у нову квартиру наступних вихідних усе пройде гладко.|ай хоуп еврісінґ ґоуз смутлі віз йор мув ту зе нью флет некст вікенд
-We're hoping to launch the new website before the summer holidays start.|Ми сподіваємося запустити новий сайт до початку літніх канікул.|вір хоупінґ ту лонч зе нью вебсайт бифор зе самер холідейз старт
-I just hope the landlord doesn't increase the rent again this year.|Я лише сподіваюся, що орендодавець не підніме оренду знову цього року.|ай джаст хоуп зе лендлорд дазент інкріс зе рент еґен зіс йір
-I hope you'll feel better soon, and please don't worry about the deadline.|Сподіваюся, ти скоро одужаєш, і, будь ласка, не хвилюйся через дедлайн.|ай хоуп юл філ бетер сун енд пліз доунт вері абаут зе дедлайн
-I hope you've had a chance to look at the figures I sent over.|Сподіваюся, ви встигли глянути на цифри, які я надіслав.|ай хоуп юв хед е ченс ту лук ет зе фіґерз ай сент оувер
-"Will the strike affect the trains tomorrow?" "I hope not, I have an important meeting."|«Страйк вплине на завтрашні потяги?» «Сподіваюся, що ні, у мене важлива нарада».|віл зе страйк афект зе трейнз тумороу ай хоуп нот ай хев ен імпортент мітінґ
-I hope I'm not interrupting anything, do you have a minute to talk?|Сподіваюся, я нічого не перериваю, у вас є хвилинка поговорити?|ай хоуп айм нот інтерраптінґ енісінґ ду ю хев е мінут ту ток
-I hope they remember to bring the cake, otherwise the party will be a disaster.|Сподіваюся, вони не забудуть принести торт, інакше вечірка буде катастрофою.|ай хоуп дей рімембер ту брінґ зе кейк азервайз зе парті віл бі е дизастер
-I hope you don't take this the wrong way, but your tie is hilarious.|Сподіваюся, ти не сприймеш це не так, але твоя краватка просто кумедна.|ай хоуп ю доунт тейк зіс зе рон вей бат йор тай із хіларіес
-## Група: X is said / believed / reported to… — пасивні вирази «кажуть, що…»
-This restaurant is said to have the best fish and chips in the whole city.|Кажуть, що в цьому ресторані найкраща риба з картоплею фрі в усьому місті.|зіс рестронт із сед ту хев зе бест фіш енд чіпс ін зе хоул сіті
-Dutch winters are said to be getting milder, but it still feels freezing to me.|Кажуть, що нідерландські зими стають м'якшими, але мені все одно здається, що страшенно холодно.|дач вінтерз ар сед ту бі ґетінґ майлдер бат іт стіл філз фрізінґ ту мі
-The company is believed to be planning a big restructuring early next year.|Вважають, що компанія планує велику реструктуризацію на початку наступного року.|зе компані із білівд ту бі пленінґ е біґ рістрактчерінґ ерлі нект йір
-Green tea is thought to help with digestion, although I'm not really convinced.|Вважається, що зелений чай допомагає травленню, хоча я не те щоб переконаний.|ґрін ті із сот ту хелп віз дайджесчн олзоу айм нот ріеллі конвінст
-The suspect is believed to have fled the country shortly after the robbery.|Вважають, що підозрюваний залишив країну невдовзі після пограбування.|зе саспект із білівд ту хев флед зе кантрі шортлі афтер зе роббері
-Laughter is said to be the best medicine, but I'd still take antibiotics.|Кажуть, що сміх найкращі ліки, але я б усе одно взяв антибіотики.|лафтер із сед ту бі зе бест медсін бат айд стіл тейк антибайотікс
-The CEO is reported to be considering a four-day working week for everyone.|Повідомляють, що генеральний директор розглядає чотириденний робочий тиждень для всіх.|зе сі і оу із ріпортід ту бі консидерінґ е фор дей веркінґ вік фор еврівон
-The tram line is said to be closed for repairs until the end of March.|Кажуть, що трамвайну лінію закрили на ремонт аж до кінця березня.|зе трем лайн із сед ту бі клоузд фор ріпеарз антіл зі енд оф марч
-The virus is believed to spread easily in crowded offices with poor ventilation.|Вважається, що вірус легко поширюється в переповнених офісах із поганою вентиляцією.|зе вайрес із білівд ту спред ізілі ін краудід офісіз віз пур вентілейшн
-Those two are said to be dating, although neither of them admits it.|Кажуть, що ці двоє зустрічаються, хоча жоден із них цього не визнає.|зоуз ту ар сед ту бі дейтінґ олзоу найзер оф зем едмітс іт
-This bakery is known to sell out of bread by ten in the morning.|Відомо, що ця пекарня розпродує весь хліб уже до десятої ранку.|зіс бейкері із ноун ту сел аут оф бред бай тен ін зе морнінґ
-## Група: It is said that… / has been reported to have… — безособові й перфектні форми
-It is believed that regular exercise can slow down the ageing process.|Вважається, що регулярні фізичні вправи можуть уповільнити старіння.|іт із білівд зет регьюлар ексерсайз кен слоу даун зі ейджінґ проусес
-It is widely thought that working from home increases productivity for many people.|Широко вважається, що робота вдома підвищує продуктивність багатьох людей.|іт із вайдлі сот зет веркінґ фром хоум інкрісіз продактівіті фор мені піпл
-He is thought to have forgotten about the meeting completely, as usual.|Вважають, що він, як завжди, зовсім забув про нараду.|гі із сот ту хев форґоттен абаут зе мітінґ комплітлі ез южуел
-The thief is believed to have broken in through the kitchen window.|Вважають, що злодій проник у будинок через кухонне вікно.|зе сіф із білівд ту хев броукен ін сру зе кітчн віндоу
-It is estimated that around half of all employees will work remotely by 2030.|За оцінками, приблизно половина всіх працівників працюватиме віддалено до 2030 року.|іт із естімейтід зет раунд хаф оф ол емплойіз віл верк рімоутлі бай твенті сьорті
-It is often said that you can't teach an old dog new tricks.|Часто кажуть, що старого собаку нових трюків не навчиш.|іт із офен сед зет ю кент тіч ен олд доґ нью тріскс
-My landlord is said to own half the buildings on this street.|Кажуть, що мій орендодавець володіє половиною будинків на цій вулиці.|май лендлорд із сед ту оун хаф зе білдінґз он зіс стріт
-This medicine is known to cause drowsiness, so please don't drive afterwards.|Відомо, що ці ліки викликають сонливість, тож, будь ласка, не сідайте потім за кермо.|зіс медсін із ноун ту коз драузінес соу пліз доунт драйв афтервердз
-It's rumoured that the canteen is going to introduce a proper vegetarian menu.|Ходять чутки, що в їдальні запровадять нормальне вегетаріанське меню.|іц румерд зет зе кантін із ґоуїнґ ту інтродьюс е пропер веджітеріан меню
-It is thought that stress is behind most of my headaches lately.|Вважають, що стрес стоїть за більшістю моїх головних болів останнім часом.|іт із сот зет стрес із біхайнд моуст оф май хедейкс лейтлі
-It is said that laughing for ten minutes a day can lower your blood pressure.|Кажуть, що десять хвилин сміху щодня можуть знизити артеріальний тиск.|іт із сед зет лафінґ фор тен мінітс е дей кен лоуер йор блад прешер
-## Група: even though / although / despite / in spite of — поступка
-Even though I was tired, I stayed until the end of the meeting.|Хоч я й був утомлений, я залишився до кінця наради.|івен зоу ай воз тайрд ай стейд антіл зі енд оф зе мітінґ
-Even though he's new here, he already knows everyone's name in the office.|Хоч він тут новенький, він уже знає імена всіх в офісі.|івен зоу гіз нью хір гі олреді ноуз еврівенз нейм ін зі офіс
-Although I eat healthily, I still feel tired most afternoons around three.|Хоча я харчуюся здорово, мене все одно хилить на сон більшість днів десь о третій.|олзоу ай іт хелсілі ай стіл філ тайрд моуст афтернунз раунд срі
-Despite living here for five years, I still get confused by the bus zones.|Хоча я живу тут п'ять років, мене досі плутають автобусні зони.|діспайт лівінґ хір фор файв йірз ай стіл ґет конф'юзд бай зе бас зоунз
-Even though we disagree, I really respect how you handled the discussion today.|Хоч ми не згодні, я дуже поважаю, як ти провів сьогоднішнє обговорення.|івен зоу ві дисеґрі ай ріеллі рісспект хау ю хендлд зе діскашн тудей
-Even though I've heard that joke a hundred times, it still makes me laugh.|Хоч я чув цей жарт сотню разів, він мене все одно смішить.|івен зоу айв херд зет джоук е хандред таймз іт стіл мейкс мі лаф
-Although it's only a small flat, it's perfectly located near the station.|Хоч це лише невелика квартира, вона ідеально розташована поруч зі станцією.|олзоу іц оунлі е смол флет іц перфектлі лоукейтід ніер зе стейшн
-Even though he has a good salary, he's always short of money.|Хоч у нього непогана зарплата, грошей йому завжди бракує.|івен зоу гі хез е ґуд селері гізз олвейз шорт оф мані
-Much as I like the idea, I don't think we can afford it right now.|Хоч як мені подобається ця ідея, не думаю, що ми можемо дозволити її собі зараз.|мач ез ай лайк зі айдіа ай доунт сінк ві кен афорд іт райт нау
-Even though everybody warned him, he still stayed up all night watching videos.|Хоч усі його попереджали, він усе одно не спав цілу ніч, дивлячись відео.|івен зоу еврібоді вонд хім гі стіл стейд ап ол найт вочінґ відіоуз
-Although she was joking, there was a little truth in what she said.|Хоч вона й жартувала, у її словах була частка правди.|олзоу ші воз джоукінґ зер воз е літл труф ін вот ші сед
-## Група: no matter how/what/who/where — «хоч би як / що б не»
-No matter what the weather is like, the Dutch somehow always cycle to work.|Яка б не була погода, нідерландці чомусь завжди їздять на роботу велосипедами.|ноу матер вот зе везер із лайк зе дач самхау олвейз сайкл ту верк
-Whatever you decide, I'll support you, as long as you're honest with the team.|Що б ти не вирішив, я тебе підтримаю, поки ти чесний із командою.|воте'вер ю дисайд айл сепорт ю ез лонґ ез юр онест віз зе тім
-However late it gets, I'll wait for your call before I go to sleep.|Як би пізно не було, я дочекаюся твого дзвінка, перш ніж піти спати.|хауевер лейт іт ґетс айл вейт фор йор кол бифор ай ґоу ту сліп
-Whatever happens at the meeting tomorrow, let's stay calm and keep it professional.|Що б не сталося завтра на нараді, давайте залишимося спокійними й професійними.|воте'вер хепенз ет зе мітінґ тумороу летс стей калм енд кіп іт професенл
-Wherever you go in this city, you'll find a café on every corner.|Куди б ти не пішов у цьому місті, на кожному розі знайдеш кафе.|вереве'р ю ґоу ін зіс сіті юл файнд е кафей он еврі корнер
-No matter how funny it was, you shouldn't have laughed in the middle of his speech.|Хоч би яким кумедним це було, не слід було сміятися посеред його промови.|ноу матер хау фані іт воз ю шуднт хев лафт ін зе мідл оф хіз спіч
-Whatever the doctor recommends, I'll try to follow it, even if it's boring.|Що б не порадив лікар, я спробую це виконувати, навіть якщо це нудно.|воте'вер зе доктер рекомендз айл трай ту фолоу іт івен іф іц борінґ
-However you look at it, this schedule is simply not realistic for two people.|Як на це не глянь, цей графік просто нереалістичний для двох людей.|хауевер ю лук ет іт зіс шеджул із симплі нот ріелістік фор ту піпл
-No matter what I say, he always finds a way to turn it into a joke.|Що б я не казав, він завжди знаходить спосіб перетворити це на жарт.|ноу матер вот ай сей гі олвейз файндз е вей ту терн іт інту е джоук
-No matter how cheap the flight is, I'm not travelling at five in the morning.|Хоч би який дешевий був переліт, я не поїду о п'ятій ранку.|ноу матер хау чіп зе флайт із айм нот трейвлінґ ет файв ін зе морнінґ
-## Група: Emphatic do/did, What I need is…, It was… that… — виділення головного
-I do think we should discuss the budget before we make any further decisions.|Я справді вважаю, що нам слід обговорити бюджет, перш ніж ухвалювати подальші рішення.|ай ду сінк ві шуд діскас зе баджит бифор ві мейк ені фертер дісіжнз
-She does have a point, even though I hate to admit it.|У неї таки є слушна думка, хоч мені й не хочеться цього визнавати.|ші даз хев е пойнт івен зоу ай хейт ту едміт іт
-What worries me most is that nobody has actually read the contract.|Найбільше мене непокоїть те, що договір насправді ніхто не читав.|вот вуріз мі моуст із зет ноубоді хез екчуалі рід зе контрект
-What annoys me is when people schedule meetings without checking my calendar.|Мене дратує, коли люди призначають наради, не глянувши в мій календар.|вот енойз мі із вен піпл скеджул мітінґз візаут чекінґ май календар
-It's the little things that make an office feel like a good place to work.|Саме дрібниці створюють відчуття, що офіс — гарне місце для роботи.|іц зе літл сінґз зет мейк ен офіс філ лайк е ґуд плейс ту верк
-It's your attitude that really bothers me, not the mistake itself.|Мене турбує саме твоє ставлення, а не сама помилка.|іц йор етитьюд зет ріеллі бодерз мі нот зе містейк іцелф
-The reason I'm calling is that I'd like to change my appointment.|Причина, чому я телефоную, — я б хотів змінити свій запис на прийом.|зе різн айм колінґ із зет айд лайк ту чейндж май еппойнтмент
-The thing is, I simply don't have the time to take on another project.|Річ у тім, що я просто не маю часу братися за ще один проєкт.|зе сінґ із ай симплі доунт хев зе тайм ту тейк он енозер проджект
-Where I come from, nobody would dream of arriving at a meeting late.|Там, звідки я родом, нікому б і на думку не спало запізнитися на нараду.|вер ай кам фром ноубоді вуд дрім оф еррайвінґ ет е мітінґ лейт
-Believe me, I do understand how frustrating the whole situation must be for you.|Повір, я справді розумію, наскільки засмучуючою для тебе має бути вся ця ситуація.|білів мі ай ду андерстенд хау фрастрейтінґ зе хоул сітьюейшн маст бі фор ю
-I did tell you the train was late, but you didn't believe me.|Я ж казав тобі, що потяг запізнюється, але ти мені не повірив.|ай дід тел ю зе трейн воз лейт бат ю дідент білів мі
-What you said in the meeting really made me think about my own role.|Те, що ти сказав на нараді, справді змусило мене замислитися про власну роль.|вот ю сед ін зе мітінґ ріеллі мейд мі сінк абаут май оун роуль
-## Група: so / such / absolutely / not only… — підсилення та інверсія
-I'm absolutely exhausted, so I'm skipping the gym tonight and going straight to bed.|Я абсолютно виснажений, тож пропускаю сьогодні спортзал і одразу лягаю спати.|айм абсолютлі іґзостід соу айм скіпінґ зе джим тунайт енд ґоуїнґ стрейт ту бед
-Not only did he forget the documents, but he also lost his phone.|Він не тільки забув документи, а ще й загубив телефон.|нот оунлі дід гі форґет зе докьюментс бат гі олзоу лост хіз фоун
-Never in my life have I seen such a complicated tax form.|Ніколи в житті я не бачив такої складної податкової форми.|невер ін май лайф хев ай сін сач е компліккейтід текс форм
-Only after I had spoken to the manager did I realise the mistake.|Лише після розмови з керівником я усвідомив помилку.|оунлі афтер ай хед споукен ту зе менеджер дід ай ріелайз зе містейк
-Little did I know that the job interview would last four hours.|Я й гадки не мав, що співбесіда триватиме чотири години.|літл дід ай ноу зет зе джоб інтервью вуд ласт фор аурз
-I'm so glad you could make it, I was starting to think you'd forgotten.|Я такий радий, що ти зміг прийти, я вже починав думати, що ти забув.|айм соу ґлед ю куд мейк іт ай воз стартінґ ту сінк юд форґоттен
-It's an absolute nightmare trying to find a parking space in the city centre.|Знайти місце для паркування в центрі міста — це справжній кошмар.|іц ен абсолют найтмер трайінґ ту файнд е паркінґ спейс ін зе сіті сентер
-Not for one second did I think she would actually say yes.|Ані на секунду я не подумав, що вона насправді скаже «так».|нот фор ван секенд дід ай сінк ші вуд екчуалі сей єс
-No sooner had I sat down than my boss asked for a quick update.|Щойно я сів, як начальник попросив коротко доповісти про стан справ.|ноу сунер хед ай сет даун зен май бос аскт фор е квік апдейт
-Such was the confusion that nobody knew who was supposed to lead the meeting.|Плутанина була такою, що ніхто не знав, хто має вести нараду.|сач воз зе конф'южн зет ноубоді ню ху воз сепоузд ту лід зе мітінґ
-## Група: Discourse markers 1 — to be honest, frankly, anyway, by the way
-To be honest, I'm not sure this plan is going to work in practice.|Якщо чесно, я не впевнений, що цей план спрацює на практиці.|ту бі онест айм нот шур зіс плен із ґоуїнґ ту верк ін практіс
-Anyway, as I was saying, we need to finalise the budget by Friday.|У будь-якому разі, як я й казав, нам треба затвердити бюджет до п'ятниці.|енівей ез ай воз сейінґ ві нід ту файналайз зе баджит бай фрайдей
-Right, shall we get started, or are we still waiting for somebody?|Що ж, починаймо чи ми ще на когось чекаємо?|райт шел ві ґет стартід ор ар ві стіл вейтінґ фор самбоді
-To tell you the truth, I've never really liked working in an open office.|Правду кажучи, мені ніколи по-справжньому не подобалося працювати у відкритому офісі.|ту тел ю зе труф айв невер ріеллі лайкт веркінґ ін ен оупен офіс
-Mind you, he's not a bad boss, he just talks a lot.|Але, мушу сказати, він непоганий начальник, він просто багато говорить.|майнд ю гі'з нот е бед бос гі джаст токс е лот
-Look, I understand your concerns, but we really have to make a decision today.|Слухай, я розумію твої сумніви, але нам справді треба ухвалити рішення сьогодні.|лук ай андерстенд йор консернз бат ві ріеллі хев ту мейк е дісіжн тудей
-Sorry to interrupt, but I think we've run out of time for this item.|Вибачте, що перебиваю, але, мені здається, час на цей пункт закінчився.|сорі ту інтеррапт бат ай сінк вів ран аут оф тайм фор зіс айтем
-As a matter of fact, I used to work for the same company.|Власне кажучи, я колись працював у тій самій компанії.|ез е матер оф фект ай юст ту верк фор зе сейм компані
-Okay, so, where were we? I think we were talking about the new logo.|Гаразд, то на чому ми зупинилися? Здається, ми говорили про новий логотип.|оукей соу вер вер ві ай сінк ві вер токінґ абаут зе нью лоґо
-Honestly speaking, I'd rather work late than sit through another pointless meeting.|Чесно кажучи, я краще працюватиму допізна, ніж сидітиму ще на одній безглуздій нараді.|онестлі спікінґ айд разер верк лейт зен сіт сру енозер пойнтлес мітінґ
-Then again, it's only a joke, so maybe I'm taking it too seriously.|З іншого боку, це лише жарт, тож, може, я сприймаю його надто серйозно.|зен еґен іц оунлі е джоук соу мейбі айм тейкінґ іт ту сіріеслі
-## Група: Discourse markers 2 — on the other hand, that said, in other words
-That said, I still believe we should give the new software a fair chance.|Утім, я все одно вважаю, що нам варто дати новій програмі чесний шанс.|зет сед ай стіл білів ві шуд ґів зе нью софтвер е фер ченс
-All things considered, I think moving to a smaller flat was the right decision.|Якщо все зважити, я думаю, що переїзд у меншу квартиру був правильним рішенням.|ол сінґз консидерд ай сінк мувінґ ту е смолер флет воз зе райт дісіжн
-Nevertheless, I'd like to thank everyone for their hard work on this proposal.|Проте я хотів би подякувати всім за наполегливу працю над цією пропозицією.|невезелес айд лайк ту сенк еврівон фор зер хард верк он зіс препоузл
-To sum up, we need more time, more money and fewer meetings.|Підсумовуючи, нам потрібно більше часу, більше грошей і менше нарад.|ту сам ап ві нід мор тайм мор мані енд ф'юер мітінґз
-As far as I'm concerned, the matter is closed, unless someone has new information.|Щодо мене, питання закрите, якщо тільки в когось немає нової інформації.|ез фар ез айм консернд зе матер із клоузд анлес самван хез нью інформейшн
-Apart from the price, there's really nothing wrong with this apartment.|Крім ціни, у цій квартирі насправді нічого поганого немає.|епарт фром зе прайс зерз ріеллі насінґ рон віз зіс апартмент
-Instead of arguing, let's just ask the customer what they actually prefer.|Замість того щоб сперечатися, просто спитаймо клієнта, чому він насправді надає перевагу.|інстед оф ардьюїнґ летс джаст аск зе кастомер вот дей екчуалі пріфер
-Granted, it's not perfect, but it's certainly better than what we had before.|Звісно, воно не ідеальне, але точно краще за те, що було раніше.|ґрентід іц нот перфект бат іц сертенлі бетер зен вот ві хед бифор
-Meanwhile, the rest of the team was still waiting outside in the rain.|Тим часом решта команди все ще чекала надворі під дощем.|мінвайл зе рест оф зе тім воз стіл вейтінґ аутсайд ін зе рейн
-Mind you, I've only been here a few months, so I might be wrong.|Утім, я тут лише кілька місяців, тож можу помилятися.|майнд ю айв оунлі бін хір е ф'ю мансс соу ай майт бі рон
-Overall, the new system is a big improvement, despite a few small problems.|Загалом, нова система — суттєве покращення, попри кілька дрібних проблем.|оувероол зе нью систем із е біґ імпрувмент діспайт е ф'ю смол проблемз
-## Група: Phrasal verbs — наради та листування (bring up, follow up, go over…)
-I'll follow up with the client on Monday and let you know what they say.|Я зв'яжуся з клієнтом у понеділок для уточнення й повідомлю тебе, що він скаже.|айл фолоу ап віз зе клайент он мандей енд лет ю ноу вот дей сей
-We need to sign off on the design by Thursday, or we'll fall behind.|Нам треба остаточно затвердити дизайн до четверга, інакше ми відстанемо від графіка.|ві нід ту сайн оф он зе дизайн бай терздей ор віл фол бихайнд
-Sorry, I must have missed your email, it probably got lost among all the others.|Вибач, я, мабуть, пропустив твій лист, він, імовірно, загубився серед усіх інших.|сорі ай маст хев мист йор імейл іт пробеблі ґот лост емонґ ол зі азерз
-Let's not get sidetracked, we still have three items to get through today.|Не відволікаймося, нам сьогодні ще треба розглянути три пункти.|летс нот ґет сайдтрект ві стіл хев срі айтемз ту ґет сру тудей
-We're running out of time, so let's move on to the next item.|У нас закінчується час, тож переходьмо до наступного пункту.|вір ранінґ аут оф тайм соу летс мув он ту зе некст айтем
-I'll pass your message on to the manager as soon as she's back.|Я передам твоє повідомлення керівниці, щойно вона повернеться.|айл пас йор месідж он ту зе менеджер ез сун ез ші'з бек
-Could you bear with me for a second while I share my screen?|Чи не могли б ви трохи зачекати, поки я відкрию доступ до свого екрана?|куд ю бер віз мі фор е секенд вайл ай шер май скрін
-He kept putting off the difficult phone call until it was almost too late.|Він постійно відкладав складний дзвінок, доки не стало майже запізно.|гі кепт путінґ оф зе дифікелт фоун кол антіл іт воз олмоуст ту лейт
-Please read through the contract carefully before you sign anything at the gemeente.|Будь ласка, уважно прочитайте договір, перш ніж що-небудь підписувати в ґемейнте.|пліз рід сру зе контрект керфулі бифор ю сайн енісінґ ет зе хемейнте
-I'll be tied up until about four, so can we talk after that?|Я буду зайнятий десь до четвертої, тож можемо поговорити після цього?|айл бі тайд ап антіл ебаут фор соу кен ві ток афтер зет
-## Група: Phrasal verbs — планування й рішення (put off, come up with, fall through…)
-We keep putting off the decision, but sooner or later we have to choose.|Ми постійно відкладаємо рішення, але рано чи пізно нам доведеться вибрати.|ві кіп путінґ оф зе дісіжн бат сунер ор лейтер ві хев ту чуз
-Our holiday plans fell through when the airline cancelled the flight.|Наші плани на відпустку зірвалися, коли авіакомпанія скасувала рейс.|ауер холідей пленз фел сру вен зі ерлайн кенселд зе флайт
-We should sit down this weekend and map out the next six months.|Нам варто сісти цими вихідними й накреслити план на наступні півроку.|ві шуд сіт даун зіс вікенд енд мап аут зе некст сікс мансс
-I haven't made up my mind yet, so please don't rush me.|Я ще не визначився, тож, будь ласка, не поспішай мене.|ай хевент мейд ап май майнд єт соу пліз доунт раш мі
-Let's rule out the first option, because it's simply too expensive for us.|Виключімо перший варіант, бо він просто надто дорогий для нас.|летс рул аут зе ферст опшн бикоз іц симплі ту експенсів фор ас
-Don't count on the weather, we should have a backup plan for Saturday.|Не покладайся на погоду, нам потрібен запасний план на суботу.|доунт каунт он зе везер ві шуд хев е бекап плен фор сатедей
-The final decision is up to you, we'll back you up either way.|Остаточне рішення за тобою, ми підтримаємо тебе в будь-якому разі.|зе файнл дісіжн із ап ту ю віл бек ю ап айзер вей
-Let's talk it over tonight and make a final decision tomorrow morning.|Обговорімо це сьогодні ввечері й ухвалімо остаточне рішення завтра вранці.|летс ток іт оувер тунайт енд мейк е файнл дісіжн тумороу морнінґ
-We ran into a few problems, but we managed to sort them out.|Ми зіткнулися з кількома проблемами, але зуміли їх владнати.|ві ран інту е ф'ю проблемз бат ві менеджд ту сорт зем аут
-I'd rather stick to the original plan than start changing things now.|Я б краще дотримувався початкового плану, ніж почав щось змінювати зараз.|айд разер стік ту зі оріджінл плен зен старт чейнджінґ сінґз нау
-Everything is lined up for the launch, so all we can do now is wait.|Усе підготовлено до запуску, тож залишається лише чекати.|еврісінґ із лайнд ап фор зе лонч соу ол ві кен ду нау із вейт
-## Група: Phrasal verbs — здоров'я та спосіб життя (cut down on, come down with…)
-I'm trying to cut down on sugar, but the office is full of biscuits.|Я намагаюся їсти менше цукру, але офіс повен печива.|айм трайінґ ту кат даун он шуґар бат зі офіс із фул оф бискітс
-It took me a whole week to get over that terrible cold.|Мені знадобився цілий тиждень, щоб оговтатися від тієї жахливої застуди.|іт тук мі е хоул вік ту ґет оувер зет терібл коулд
-The painkillers have worn off, and now my back really hurts again.|Знеболювальне перестало діяти, і тепер спина знову дуже болить.|зе пейнкілерз хев ворн оф енд нау май бек ріеллі хертс еґен
-Take it easy for a few days, and don't push yourself too hard.|Не напружуйся кілька днів і не перевантажуй себе.|тейк іт ізі фор е ф'ю дейз енд доунт пуш йорселф ту хард
-The doctor told me to build up my strength slowly after the operation.|Лікар сказав мені повільно відновлювати сили після операції.|зе доктер толд мі ту білд ап май стренґс слоуі афтер зі оперейшн
-My flatmate keeps eating junk food and then complaining about feeling sluggish.|Мій сусід по квартирі постійно їсть шкідливу їжу, а потім скаржиться на млявість.|май флетмейт кіпс ітінґ джанк фуд енд зен комплейнінґ абаут філінґ слаґіш
-If the pain doesn't go away, you should get it checked out.|Якщо біль не мине, тобі слід показатися лікареві.|іф зе пейн дазент ґоу евей ю шуд ґет іт чект аут
-You shouldn't skip meals, because it just makes you eat more later.|Не слід пропускати прийоми їжі, бо потім ти просто з'їси більше.|ю шудент скіп мілз бикоз іт джаст мейкс ю іт мор лейтер
-I stayed up way too late last night, and now I'm paying for it.|Я вчора засидівся занадто допізна, і тепер за це розплачуюсь.|ай стейд ап вей ту лейт ласт найт енд нау айм пейінґ фор іт
-Try to wind down an hour before bed, away from your phone.|Спробуй розслабитися за годину до сну, подалі від телефона.|трай ту вайнд даун ен ауер бифор бед еуей фром йор фоун
-She's recovering well, but she still has to take things slowly.|Вона добре одужує, але їй усе ще треба все робити неквапливо.|шіз рикаверінґ вел бат ші стіл хез ту тейк сінґз слоуі
-## Група: Humor, sarcasm and idioms — жарти та влучні вислови
-Don't quit your day job, but that was a pretty good joke.|Не кидай свою основну роботу, але жарт був досить непоганий.|доунт квіт йор дей джоб бат зет воз е прітті ґуд джоук
-This meeting could have been an email, and honestly, it could have been shorter.|Ця нарада могла б бути листом, і, чесно кажучи, навіть коротшим.|зіс мітінґ куд хев бін ен імейл енд онестлі іт куд хев бін шортер
-Apparently, in the Netherlands, rain is just a type of free bike wash.|Мабуть, у Нідерландах дощ — це просто різновид безкоштовної мийки для велосипеда.|епарентлі ін зе незерлендз рейн із джаст е тайп оф фрі байк вош
-He's so honest that he even tells the cashier when she gives too much change.|Він такий чесний, що навіть каже касирці, коли вона дає завелику решту.|гіз соу онест зет гі івен телз зе кеш'єр вен ші ґівз ту мач чейндж
-Sure, I'd love to work late again, said no one ever.|Звісно, я б залюбки знову попрацював допізна, — ніколи ніхто так не казав.|шур айд лав ту верк лейт еґен сед ноу ван евер
-That's the third time he's said he'll fix it, so I'm not holding my breath.|Це вже втретє він каже, що полагодить, тож я не затамовую подих.|зетс зе серд тайм гіз сед гіл фікс іт соу айм нот хоулдінґ май брет
-Honestly, I would rather eat a whole lemon than fill in another form.|Чесно, я б краще з'їв цілий лимон, ніж заповнював ще одну форму.|онестлі ай вуд разер іт е хоул лемон зен філ ін енозер форм
-Time flies when you're having fun, but it crawls during Monday meetings.|Час летить, коли весело, але повзе на понеділкових нарадах.|тайм флайз вен юр хевінґ фан бат іт кролз дьюрінґ мандей мітінґз
-She laughed so hard at the joke that she nearly spilled her coffee.|Вона так сміялася з жарту, що мало не розлила каву.|ші лафт соу хард ет зе джоук зет ші нірлі спілд хер коффі
-I used to think I was funny, but then I met my colleagues.|Я раніше думав, що я смішний, але потім познайомився зі своїми колегами.|ай юст ту сінк ай воз фані бат зен ай мет май колігз
-He's got a great sense of humour, but only when the joke is on someone else.|У нього чудове почуття гумору, але лише тоді, коли жартують із когось іншого.|гіз ґот е ґрейт сенс оф х'юмер бат оунлі вен зе джоук із он самван елс
-## Група: Formal inversion & polite business English — ввічливі формули для листів
-Were you to need any further information, I would be glad to provide it.|Якщо вам знадобиться додаткова інформація, я буду радий її надати.|вер ю ту нід ені фертер інформейшн ай вуд бі ґлед ту провайд іт
-I'm writing to follow up on our conversation from last Thursday afternoon.|Пишу, щоб продовжити розмову, яку ми мали минулого четверга по обіді.|айм райтінґ ту фолоу ап он ауер конверсейшн фром ласт терздей афтернун
-Please find attached the updated version of the contract for your review.|У вкладенні ви знайдете оновлену версію договору для ознайомлення.|пліз файнд еттечт зі апдейтід верджн оф зе контрект фор йор рів'ю
-We regret to inform you that your application was not successful this time.|З жалем повідомляємо, що цього разу вашу заявку не було схвалено.|ві ріґрет ту інформ ю зет йор еплікейшн воз нот сексесфул зіс тайм
-Under the terms of the agreement, the rent can only be raised once a year.|За умовами договору орендну плату можна підвищувати лише раз на рік.|андер зе термз оф зі еґрімент зе рент кен оунлі бі рейзд ванс е йір
-Might I suggest that we reschedule the meeting for a time that suits everyone?|Чи можу я запропонувати перенести нараду на час, який влаштує всіх?|майт ай седжест зет ві рискеджул зе мітінґ фор е тайм зет сьютс еврівон
-I'm afraid I'll have to decline, as my schedule is completely full until March.|Боюся, мені доведеться відмовитись, бо мій графік повністю заповнений до березня.|айм афрейд айл хев ту дикляйн ез май шеджул із комплітлі фул антіл марч
-Please be advised that the office will be closed over the Christmas holidays.|Просимо врахувати, що офіс буде зачинений на різдвяні свята.|пліз бі едвайзд зет зі офіс віл бі клоузд оувер зе крісмас холідейз
-Thank you for your patience while we look into this matter for you.|Дякуємо за терпіння, поки ми розбираємося у цьому питанні для вас.|сенк ю фор йор пейшнс вайл ві лук інту зіс матер фор ю
-Should the situation change, we will notify all participants as soon as possible.|Якщо ситуація зміниться, ми якнайшвидше повідомимо всіх учасників.|шуд зе сітьюейшн чейндж ві віл ноутіфай ол партісіпентс ез сун ез посібл
-Please let me know if the proposed time works for you and your team.|Будь ласка, повідомте мені, чи запропонований час підходить вам і вашій команді.|пліз лет мі ноу іф зе препоузд тайм верґс фор ю енд йор тім
-## Група: Not only did… but also… — інверсія «не лише… а ще й…»
-Not only is the new app slow, but it also drains my battery.|Новий застосунок не лише повільний, а ще й швидко розряджає мою батарею.|нот онлі із зе нью еп слоу бат іт олсоу дрейнз май бетері
-Not only has the government raised taxes, but it has also cut public services.|Уряд не лише підвищив податки, а ще й скоротив державні послуги.|нот онлі хез зе ґавернмент рейзд тексіз бат іт хез олсоу кат паблік сервісіз
-Not only do I cycle to work every day, but I also volunteer at weekends.|Я не лише щодня їжджу на роботу велосипедом, а ще й волонтерю у вихідні.|нот онлі ду ай сайкл ту ворк еврі дей бат ай олсоу волентір ет вікендз
-Not only is remote work cheaper for us, but it also makes people happier.|Дистанційна робота не лише дешевша для нас, а ще й робить людей щасливішими.|нот онлі із рімоут ворк чіпер фор ас бат іт олсоу мейкс піпл хепіер
-Not only will this deal save us money, but it will also open new markets.|Ця угода не лише заощадить нам гроші, а ще й відкриє нові ринки.|нот онлі віл зіс діл сейв ас мані бат іт віл олсоу оупен нью маркітс
-Not only are rents rising in Amsterdam, but the waiting lists are also getting longer.|В Амстердамі не лише зростає орендна плата, а ще й черги на житло дедалі довшають.|нот онлі а рентс райзінґ ін амстердем бат зе вейтінґ лістс а олсоу ґетінґ лонґер
-Not only does the proposal ignore our concerns, but it also puts the whole team at risk.|Пропозиція не лише ігнорує наші побоювання, а ще й наражає на ризик усю команду.|нот онлі даз зе пропоузел ігнор ауер консернз бат іт олсоу путс зе хоул тім ет ріск
-Not only is the train late again, but the OV-chipkaart gates are also down.|Потяг не лише знову спізнюється, а ще й турнікети для OV-chipkaart не працюють.|нот онлі із зе трейн лейт еґен бат зі оу-ві-чіпкарт ґейтс а олсоу даун
-Not only can the software translate speech, but it can also summarise entire conversations.|Ця програма не лише перекладає мовлення, а ще й може підсумовувати цілі розмови.|нот онлі кен зе софтвер транслейт спіч бат іт кен олсоу самераїз ентайер конверсейшнз
-Not only did the municipality lose my application, but nobody could explain what had happened.|Муніципалітет не лише загубив мою заяву, а ще й ніхто не зміг пояснити, що сталося.|нот онлі дід зе мюнісіпелеті луз май еплікейшн бат ноубоді куд іксплейн вот хед хепенд
-Not only is she brilliant at her job, but she is also remarkably easy to work with.|Вона не лише блискуче працює, а ще й напрочуд приємна у спілкуванні.|нот онлі із ші брильєнт ет хер джоб бат ші із олсоу рімаркебли ізі ту ворк віз
-## Група: Never have I… / Rarely do… — інверсія після заперечних прислівників
-Rarely do negotiations end with both sides getting everything they originally wanted.|Переговори рідко закінчуються тим, що обидві сторони отримують усе, чого спершу хотіли.|реарлі ду ніґоушіейшнз енд віз боус сайдз ґетінґ еврісінґ зей еріджинелі вонтід
-Never before has the housing market been so difficult for first-time buyers.|Ще ніколи ринок житла не був таким складним для тих, хто купує вперше.|невер біфор хез зе хаузінґ маркіт бін соу діфікелт фор ферст тайм байєрз
-Under no circumstances should you share your DigiD login with anyone else.|Ні за яких обставин не варто ділитися своїм входом у DigiD з будь-ким.|андер ноу серкемстенсіз шуд ю шер йор діджід логін віз енівен елс
-Rarely have I met someone who listens as carefully as your sister does.|Я рідко зустрічав людину, яка слухає так уважно, як твоя сестра.|реарлі хев ай мет самван ху лісенз ез кеафулі ез йор сістер даз
-On no account will we accept a deal that puts our staff at risk.|Ми ні в якому разі не погодимося на угоду, яка ставить під загрозу наших працівників.|он ноу екаунт віл ві ексепт е діл зет путс ауер стаф ет ріск
-Never again will I trust a vendor who promises everything and delivers nothing.|Більше ніколи я не довірятиму постачальнику, який усе обіцяє, а нічого не виконує.|невер еґен віл ай траст е вендор ху промісіз еврісінґ енд делівез насінґ
-Rarely does the news focus on the quiet progress that is being made.|Новини рідко зосереджуються на тихому прогресі, який відбувається.|реарлі даз зе ньюз фоукес он зе квайєт проґрес зет із бінґ мейд
-Seldom have I felt so out of place as I did at that first meeting.|Я рідко почувався так не на місці, як на тій першій зустрічі.|селдом хев ай фелт соу аут ов плейс ез ай дід ет зет ферст мітінґ
-Rarely does a week go by without some new scandal hitting the headlines.|Рідко минає тиждень, щоб якийсь новий скандал не потрапив у заголовки.|реарлі даз е вік ґоу бай візаут сам нью скендл хітінґ зе хедлайнз
-By no means is this a final offer, so let's keep talking.|Це аж ніяк не остаточна пропозиція, тож давайте продовжимо розмову.|бай ноу мінз із зіс е файнел офер соу летс кіп токінґ
-Scarcely a day passes without another company announcing job cuts because of automation.|Майже щодня якась компанія оголошує скорочення через автоматизацію.|скерслі е дей пасіз візаут ензер кампені енаунсінґ джоб катс бікоз ов отомейшн
-## Група: Only after / Only when… did… — інверсія з «only»
-Only when I checked the settings did I realise the notifications were switched off.|Лише коли я перевірив налаштування, я зрозумів, що сповіщення вимкнені.|оунлі вен ай чект зе сетінґз дід ай ріелайз зе ноутифікейшнз вер свічт оф
-Only then did she understand how serious the misunderstanding between the two teams had become.|Лише тоді вона зрозуміла, наскільки серйозним став непорозуміння між двома командами.|оунлі зен дід ші андерстенд хау сіріес зе місандерстендінґ бітвін зе ту тімз хед бікам
-Only after the second reminder did the municipality reply to my letter.|Лише після другого нагадування муніципалітет відповів на мій лист.|оунлі афтер зе секенд рімайндер дід зе мюнісіпелеті ріплай ту май летер
-Only in recent years have people started to take digital privacy seriously.|Лише останніми роками люди почали серйозно ставитися до цифрової приватності.|оунлі ін рісент ієрз хев піпл стартід ту тейк діджител праівесі сіріеслі
-Only after I'd complained twice did the landlord send someone to look at the leak.|Лише після двох моїх скарг орендодавець прислав когось подивитися на протікання.|оунлі афтер айд комплейнд тувайс дід зе лендлорд сенд самван ту лук ет зе лік
-Only by being completely transparent can a company regain its customers' trust.|Лише повною відкритістю компанія може повернути довіру своїх клієнтів.|оунлі бай біїнґ комплітлі транспеарент кен е кампені рігейн іц кастомез траст
-Only through compromise will the two parties ever find common ground.|Лише через компроміс обидві сторони колись знайдуть спільну мову.|оунлі сру компромайз віл зе ту пателіз евер файнд комен ґраунд
-Only when we sat down face to face did the tension finally ease.|Лише коли ми сіли віч-на-віч, напруга нарешті спала.|оунлі вен ві сет даун фейс ту фейс дід зе теншн файнелі із
-Only after a long argument did they agree to split the costs equally.|Лише після довгої суперечки вони погодилися розділити витрати порівну.|оунлі афтер е лонґ аргюмент дід зей егрі ту сплит зе костс ікуелі
-Only by speaking up early can you stop a small problem from growing.|Лише висловившись вчасно, можна не дати маленькій проблемі вирости.|оунлі бай спікінґ ап ерлі кен ю стоп е смол проблем фром ґроуїнґ
-Only with strong public support will the government be able to push through these reforms.|Лише за сильної громадської підтримки уряд зможе провести ці реформи.|оунлі віз стронґ паблік септорт віл зе ґаверемент бі ейбл ту пуш сру зіз реформз
-## Група: No sooner… than / Hardly… when — «щойно… як»
-No sooner had we signed the contract than they started asking for changes.|Щойно ми підписали договір, як вони почали просити змін.|ноу сунер хед ві сайнд зе контракт зен зей стартід аскінґ фор чейнджіз
-Scarcely had the meeting started when the projector stopped working.|Ледве почалася зустріч, як проєктор перестав працювати.|скерслі хед зе мітінґ стартід вен зе проджектор стопт воркінґ
-Hardly had we begun negotiating when the other side threatened to leave.|Ледве ми почали переговори, як інша сторона пригрозила піти.|хардлі хед ві біґан ніґоушіейтінґ вен зі азер сайд сретенд ту лів
-Hardly had the new law been announced when thousands took to the streets.|Щойно оголосили новий закон, як тисячі людей вийшли на вулиці.|хардлі хед зе нью лоу бін енаунст вен саузендз тук ту зе стрітс
-Scarcely had we reached an agreement when someone raised a new objection.|Ледве ми дійшли згоди, як хтось висунув нове заперечення.|скерслі хед ві річт ен егрімент вен самван рейзд е нью обджекшн
-No sooner had I mentioned my salary than the conversation became awkward.|Щойно я згадав про свою зарплату, як розмова стала ніяковою.|ноу сунер хед ай менкшнд май селері зен зе конверсейшн бікейм окверд
-No sooner had I bought the bike than someone tried to steal it.|Щойно я купив велосипед, як хтось спробував його вкрасти.|ноу сунер хед ай бот зе байк зен самван траїд ту стіл іт
-Hardly had the price been agreed when the buyer began having second thoughts.|Щойно погодили ціну, як у покупця з'явилися сумніви.|хардлі хед зе прайс бін егрід вен зе байєр біґан хевінґ секенд соутс
-Hardly had she raised the issue when everyone started talking over each other.|Щойно вона підняла це питання, як усі почали перебивати одне одного.|хардлі хед ші рейзд зі ішу вен евріван стартід токінґ оувер іч азер
-No sooner had I reported the problem than they promised to look into it.|Щойно я повідомив про проблему, як вони пообіцяли розібратися.|ноу сунер хед ай ріпортід зе проблем зен зей промісд ту лук інту іт
-No sooner had I cancelled my subscription than they offered me half price.|Щойно я скасував підписку, як мені запропонували півціни.|ноу сунер хед ай кенселд май сабскрипшн зен зей оферд мі хаф прайс
-## Група: Had I… / Should you… / Were it not for… — умовна інверсія
-Had I known about the change, I would have raised it at the meeting.|Якби я знав про цю зміну, я підняв би це питання на зустрічі.|хед ай ноун ебаут зе чейндж ай вуд хев рейзд іт ет зе мітінґ
-Were it not for her patience, the negotiations would have collapsed weeks ago.|Якби не її терпіння, переговори розвалилися б ще кілька тижнів тому.|вер іт нот фор хер пейшенс зе ніґоушіейшнз вуд хев колепст віікс еґоу
-Were we to accept this offer, we'd be losing money within a year.|Якби ми прийняли цю пропозицію, то за рік уже втрачали б гроші.|вер ві ту ексепт зіс офер від бі лузінґ мані візін е ієр
-Should anything go wrong with the installation, just give me a call.|Якщо під час встановлення щось піде не так, просто зателефонуй мені.|шуд енісінґ ґоу ронґ віз зі інстолейшн джаст ґів мі е кол
-Had the manager spoken up earlier, the conflict could easily have been avoided.|Якби керівник висловився раніше, конфлікту легко можна було б уникнути.|хед зе менеджер споукен ап ерліер зе конфлікт куд ізілі хев бін евойдід
-Were it not for the subsidy, very few people could afford solar panels.|Якби не субсидія, дуже мало хто міг би дозволити собі сонячні панелі.|вер іт нот фор зе сабсіді вері фью піпл куд афорд соулер пенелз
-Were they to lower the price slightly, I think we could make this work.|Якби вони трохи знизили ціну, думаю, ми могли б це влаштувати.|вер зей ту лоуер зе прайс слайтлі ай сінк ві куд мейк зіс ворк
-Should the system go offline again, please let the IT team know immediately.|Якщо система знову відключиться, будь ласка, негайно повідомте ІТ-відділ.|шуд зе сістем ґоу офлайн еґен пліз лет зі ай-ті тім ноу імідіетлі
-Had we known the risks, we would never have agreed to those terms.|Якби ми знали про ризики, ми б ніколи не погодилися на ці умови.|хед ві ноун зе ріскс ві вуд невер хев егрід ту зоуз термз
-Were the proposal to pass, thousands of workers would see their pensions change.|Якби пропозицію ухвалили, у тисяч працівників змінилися б пенсії.|вер зе пропоузел ту пас саузендз ов воркез вуд сі зер пеншенз чейндж
-Were it up to me, we'd drop the whole project and start over.|Якби це залежало від мене, ми кинули б увесь проєкт і почали спочатку.|вер іт ап ту мі від дроп зе хоул проджект енд старт оувер
-## Група: What I mean is… — розщеплене речення «Що я маю на увазі…»
-What I mean is, we can't afford to lose another client this quarter.|Я маю на увазі, що ми не можемо дозволити собі втратити ще одного клієнта цього кварталу.|вот ай мін із ві кант афорд ту луз енавер клайєнт зіс кворте
-What I mean is that the deadline isn't realistic with the current team.|Я маю на увазі, що цей термін нереалістичний для нинішньої команди.|вот ай мін із зет зе дедлайн ізент ріелістік віз зе карент тім
-What I meant to say was that the price is negotiable, within reason.|Я хотів сказати, що ціна обговорювана, у розумних межах.|вот ай мент ту сей воз зет зе прайс із ніґоушіебл візін різн
-What I mean is, it's not about the money, it's about respect.|Я хочу сказати, що йдеться не про гроші, а про повагу.|вот ай мін із іц нот ебаут зе мані іц ебаут ріспект
-What worries me is that nobody seems to know who's in charge.|Мене турбує те, що, здається, ніхто не знає, хто за все відповідає.|вот верііз мі із зет ноубоді сімз ту ноу хуз ін чардж
-What bothers me isn't the workload, it's the lack of communication.|Мене непокоїть не навантаження, а брак комунікації.|вот бозерз мі ізент зе воркоуд іц зе лек ов комюнікейшн
-What I'd like to see is a clear plan with realistic milestones.|Я хотів би побачити чіткий план із реалістичними етапами.|вот айд лайк ту сі із е клієр плен віз ріелістік майлстоунз
-What's frustrating is that the same bug keeps coming back after every update.|Дратує те, що та сама помилка повертається після кожного оновлення.|вотс фрастрейтінґ із зет зе сейм баґ кепс камінґ бек афтер еврі апдейт
-What surprised me most was how quickly the whole discussion turned personal.|Найбільше мене здивувало, як швидко все обговорення стало особистим.|вот серпрайзд мі моуст воз хау квіклі зе хоул діскашн тернд персонел
-What I can't stand is when people send long emails instead of just calling.|Терпіти не можу, коли люди надсилають довгі листи замість того, щоб просто зателефонувати.|вот ай кант стенд із вен піпл сенд лонґ імейлз інстед ов джаст колінґ
-What makes this offer attractive is the flexibility, not the headline price.|Цю пропозицію приваблюють гнучкість, а не гучна ціна.|вот мейкс зіс офер етрактів із зе флексибіліті нот зе хедлайн прайс
-## Група: The thing is… / The point is… — «Річ у тім, що…»
-The thing is, I've already promised the client we'd deliver by Friday.|Річ у тім, що я вже пообіцяв клієнтові, що ми доставимо до п'ятниці.|зе сінґ із айв олреді промісд зе клайєнт від делівер бай фрайдей
-The trouble is that nobody wants to take responsibility when things go wrong.|Біда в тому, що ніхто не хоче брати відповідальність, коли щось іде не так.|зе траблл із зет ноубоді вонтс ту тейк риспонсибіліті вен сінґз ґоу ронґ
-The whole point of this negotiation is to find a solution that works for everyone.|Уся суть цих переговорів у тому, щоб знайти рішення, яке влаштує всіх.|зе хоул пойнт ов зіс ніґоушіейшн із ту файнд е солюшн зет воркс фор евріван
-The main issue here is that the contract doesn't specify who pays for maintenance.|Головна проблема в тому, що в договорі не вказано, хто платить за обслуговування.|зе мейн ішу хір із зет зе контракт дазент спесіфай ху пейз фор мейнтенанс
-The fact is that most people don't change their passwords until it's too late.|Факт у тому, що більшість людей міняє паролі, лише коли вже пізно.|зе факт із зет моуст піпл доунт чейндж зер пасвордз антіл іц ту лейт
-The biggest risk is that we agree to terms we can't actually meet.|Найбільший ризик у тому, що ми погодимося на умови, які не зможемо виконати.|зе біґест ріск із зет ві егрі ту термз ві кант екчуелі мійт
-The best thing about working from home is not having to commute in the rain.|Найкраще в роботі з дому те, що не треба їхати на роботу під дощем.|зе бест сінґ ебаут воркінґ фром хоум із нот хевінґ ту комют ін зе рейн
-The reason why so many people distrust the news is that it feels one-sided.|Багато хто не довіряє новинам, бо вони здаються однобокими.|зе різн вай соу мені піпл дистраст зе ньюз із зет іт філз ван-сайдід
-The one thing they won't budge on is the payment schedule.|Єдине, у чому вони не поступляться, це графік оплати.|зе ван сінґ зей воунт бадж он із зе пеймент скеджул
-The part I'm not comfortable with is the exclusivity clause in section four.|Мене не влаштовує пункт про ексклюзивність у четвертому розділі.|зе парт айм нот камфтебл віз із зі ексклюсівіті клоз ін секшн фор
-The next step would be to run a pilot with a small group of users.|Наступним кроком було б запустити пілотний проєкт із невеликою групою користувачів.|зе некст степ вуд бі ту ран е пайлот віз е смол груп ов юзез
-The thing is, I don't think she realises how her comments come across.|Річ у тім, що, мабуть, вона не усвідомлює, як сприймаються її коментарі.|зе сінґ із ай доунт сінк ші ріелайзіз хау хер коментс кам екрос
-## Група: It was… that… — виділення через розщеплене речення
-It was only after we'd signed that I read the small print.|Лише після підписання я прочитав дрібний шрифт.|іт воз оунлі афтер від сайнд зет ай ред зе смол принт
-It was in the second meeting that things really started to fall apart.|Саме на другій зустрічі все по-справжньому почало руйнуватися.|іт воз ін зе секенд мітінґ зет сінґз ріелі стартід ту фол еапарт
-It isn't the technology itself that's the problem, it's how companies use it.|Проблема не в самій технології, а в тому, як її використовують компанії.|іт ізент зе текнолоджі іцелф зетс зе проблем іц хау кампенійз юз іт
-It was Jan from finance who pointed out that the numbers didn't add up.|Саме Ян із фінансового відділу вказав, що цифри не сходяться.|іт воз ян фром файненс ху пойнтід аут зет зе намберз діднт ед ап
-It wasn't until I raised my voice that anyone paid attention.|Лише коли я підвищив голос, хтось звернув увагу.|іт возент антіл ай рейзд май войс зет енівен пейд атеншн
-It's usually the small details that make or break a negotiation.|Саме дрібні деталі зазвичай вирішують успіх чи провал переговорів.|іц южуелі зе смол дітейлз зет мейк ор брейк е ніґоушіейшн
-It's not the machines we should fear, but how decisions about them are made.|Боятися слід не машин, а того, як ухвалюють рішення щодо них.|іц нот зе мешінз ві шуд фіер бат хау дисіжнз ебаут зем а мейд
-It was only when the price dropped that they started showing any interest.|Лише коли ціна впала, вони почали виявляти якийсь інтерес.|іт воз оунлі вен зе прайс дропт зет зей стартід шоуїнґ ені інтрест
-It was the tone of the email that upset her, not what it actually said.|Її засмутив тон листа, а не те, що в ньому було написано.|іт воз зе тоун ов зі імейл зет апсет хер нот вот іт екчуелі сед
-It was a single weak password that let the hackers into the entire network.|Хакерів у всю мережу впустив єдиний слабкий пароль.|іт воз е сінґл вік пасворд зет лет зе хекез інту зі ентайер нетворк
-It's not that I disagree with you, it's that I need more evidence.|Річ не в тому, що я з вами не згоден, а в тому, що мені потрібно більше доказів.|іц нот зет ай дісеґрі віз ю іц зет ай нід мор евіденс
-## Група: All I'm saying is… / All I want is… — «Усе, що я…»
-All I'm saying is that we should look at the alternatives first.|Я лише кажу, що спершу нам слід розглянути альтернативи.|ол айм сейїнґ із зет ві шуд лук ет зі олтернетівз ферст
-All she wanted was some recognition for the extra hours she'd put in.|Усе, чого вона хотіла, це визнання за додаткові години, які вона відпрацювала.|ол ші вонтід воз сам рекогнішн фор зі екстра ауез шід пут ін
-All you have to do is sign here and we can get started.|Вам потрібно лише підписати тут, і ми можемо починати.|ол ю хев ту ду із сайн хір енд ві кен ґет стартід
-All the landlord has to do is fix the leak, but he keeps stalling.|Орендодавцю лише треба полагодити протікання, але він постійно зволікає.|ол зе лендлорд хез ту ду із фікс зе лік бат гі кіпс столінґ
-All it takes is one careless click for malware to spread across the network.|Досить одного необережного кліку, щоб шкідлива програма поширилася мережею.|ол іт тейкс із ван кеарлес клік фор малвер ту спред екрос зе нетворк
-All we're proposing is a small change to how the invoices are handled.|Ми пропонуємо лише невелику зміну в тому, як опрацьовуються рахунки.|ол віер пропоузінґ із е смол чейндж ту хау зі інвойсіз а хендлд
-All the voters really want is straight answers from the people they elected.|Виборці насправді хочуть лише прямих відповідей від людей, яких обрали.|ол зе воутез ріелі вонт із стрейт ансез фром зе піпл зей ілектід
-All we're asking for is a bit more transparency about how decisions get made.|Ми просимо лише трохи більше прозорості щодо того, як ухвалюються рішення.|ол віер аскінґ фор із е біт мор транспеарензі ебаут хау дисіжнз ґет мейд
-All it would take is one phone call to sort this out.|Щоб це владнати, вистачило б одного дзвінка.|ол іт вуд тейк із ван фоун кол ту сорт зіс аут
-All I'm looking for is a reliable provider with decent customer service.|Я шукаю лише надійного провайдера з пристойною службою підтримки.|ол айм лукінґ фор із е рілайебл провайдер віз дісент кастомер сервіс
-All I'm saying is, don't promise something you can't deliver.|Я лише кажу: не обіцяй того, чого не зможеш виконати.|ол айм сейїнґ із доунт проміс самсінґ ю кант делівер
-## Група: Нюансоване пом'якшення (I'd say, It seems, tends to…)
-It seems to me that the real issue is communication, not workload.|Мені здається, що справжня проблема в комунікації, а не в навантаженні.|іт сімз ту мі зет зе ріел ішу із комюнікейшн нот воркоуд
-To some extent, I agree, but I think you're overlooking the costs.|Певною мірою я згоден, але, думаю, ви недооцінюєте витрати.|ту сам ікстент ай егрі бат ай сінк йор оверлукінґ зе костс
-As far as I can tell, the problem started after the last update.|Наскільки я можу судити, проблема почалася після останнього оновлення.|ез фар ез ай кен тел зе проблем стартід афтер зе ласт апдейт
-I might be wrong, but I think they're bluffing about the deadline.|Можливо, я помиляюся, але, думаю, вони блефують щодо терміну.|ай майт бі ронґ бат ай сінк зеєр блафінґ ебаут зе дедлайн
-By and large, people seem to welcome the idea of a four-day week.|Загалом люди, здається, схвалюють ідею чотириденного робочого тижня.|бай енд ларж піпл сім ту велком зі айдіа ов е фор-дей вік
-There seems to be a bit of a misunderstanding about who approves the budget.|Схоже, є певне непорозуміння щодо того, хто затверджує бюджет.|зер сімз ту бі е біт ов е місандерстендінґ ебаут ху епрувз зе баджет
-It would appear that the server was down for most of the morning.|Схоже, сервер не працював майже всю першу половину дня.|іт вуд епіер зет зе сервер воз даун фор моуст ов зе морнінґ
-Generally speaking, the Dutch are quite direct, so don't take it personally.|Загалом нідерландці досить прямолінійні, тож не сприймайте це особисто.|дженерелі спікінґ зе дач а кваєт дайрект соу доунт тейк іт персенелі
-It's somewhat difficult to justify that price given what the competitors are offering.|Дещо важко обґрунтувати цю ціну, зважаючи на те, що пропонують конкуренти.|іц самвот діфікелт ту джастіфай зет прайс ґівен вот зе компетіторз а оферінґ
-Strictly speaking, that's not my department, but I'll see what I can do.|Власне кажучи, це не мій відділ, але я подивлюся, що можна зробити.|стріктлі спікінґ зетс нот май дипартмент бат айл сі вот ай кен ду
-It's fair to say the discussion didn't go quite as planned.|Можна сказати, що обговорення пройшло не зовсім за планом.|іц фер ту сей зе діскашн діднт ґоу кваєт ез пленд
-## Група: Формальний vs неформальний регістр — те саме різними словами
-We regret to inform you that your application has been unsuccessful.|З жалем повідомляємо, що вашу заявку не було схвалено.|ві рігрет ту інформ ю зет йор еплікейшн хез бін ансаксесфул
-I am writing to enquire about the status of my residence permit.|Пишу, щоб поцікавитися статусом мого дозволу на проживання.|ай ем райтінґ ту інкваєр ебаут зе стейтес ов май резіденс пермит
-Please find attached the revised proposal for your consideration.|У вкладенні ви знайдете переглянуту пропозицію для вашого розгляду.|пліз файнд етечт зе рівайзд пропоузел фор йор консідерейшн
-Could you sort out the payment within two weeks, please?|Не могли б ви вирішити питання з оплатою протягом двох тижнів?|куд ю сорт аут зе пеймент візін ту віікс пліз
-Sorry, I can't make it on Thursday, something's come up.|Вибач, у четвер я не зможу, щось трапилося.|сорі ай кант мейк іт он турздей самсінґз кам ап
-Following on from what we discussed, here's what I'd change.|Продовжуючи те, що ми обговорювали, ось що я б змінив.|фолоуїнґ он фром вот ві діскаст хірз вот айд чейндж
-We hear you, and we'll sort it out as soon as we can.|Ми вас почули і владнаємо це якнайшвидше.|ві хір ю енд від сорт іт аут ез сун ез ві кен
-It has come to our attention that several employees have been working excessive hours.|До нашого відома дійшло, що кілька працівників працюють надмірно багато годин.|іт хез кам ту ауер етеншн зет севрел імплоїз хев бін воркінґ іксесів ауез
-I was wondering whether it might be possible to extend the deadline slightly.|Я хотів би дізнатися, чи можна було б трохи подовжити термін.|ай воз вандерінґ веґер іт майт бі посибл ту ікстенд зе дедлайн слайтлі
-We kindly request that all visitors register at reception upon arrival.|Просимо всіх відвідувачів реєструватися на рецепції після прибуття.|ві кайндлі рікуест зет ол візіторз реджістер ет рисепшн апон ерайвел
-I look forward to hearing from you at your earliest convenience.|З нетерпінням чекаю на вашу відповідь, коли вам буде зручно.|ай лук форвед ту хіерінґ фром ю ет йор ерліест конвіньєнс
-## Група: Просунуті фразові дієслова — переговори та робота
-We need to iron out a few details before we can sign the contract.|Нам потрібно узгодити кілька деталей, перш ніж ми зможемо підписати договір.|ві нід ту айрн аут е фью дітейлз біфор ві кен сайн зе контракт
-I'm going to push back on that deadline, because it's simply unrealistic.|Я збираюся заперечити проти цього терміну, бо він просто нереальний.|айм ґоуїнґ ту пуш бек он зет дедлайн бікоз іц сімплі анріелістік
-Could you hold off on sending the invoice until I've spoken to the client?|Чи не могли б ви зачекати з надсиланням рахунку, поки я не поговорю з клієнтом?|куд ю хоулд оф он сендінґ зі інвойс антіл айв споукен ту зе клайєнт
-She backed out of the deal when she saw the revised terms.|Вона відмовилася від угоди, коли побачила переглянуті умови.|ші бект аут ов зе діл вен ші со зе рівайзд термз
-I'll follow up with them next week if we haven't heard anything.|Я зв'яжуся з ними наступного тижня, якщо ми нічого не почуємо.|айл фолоу ап віз зем некст вік іф ві хевент херд енісінґ
-Let's not drag this out any longer than we have to.|Не будемо затягувати це довше, ніж потрібно.|летс нот драґ зіс аут ені лонґер зен ві хев ту
-I'd like to run this by my team before I give you a final answer.|Я хотів би обговорити це зі своєю командою, перш ніж дам вам остаточну відповідь.|айд лайк ту ран зіс бай май тім біфор ай ґів ю е файнел ансер
-It took me a while to get my head around the new pricing structure.|Мені знадобилося трохи часу, щоб розібратися в новій структурі цін.|іт тук мі е вайл ту ґет май хед ераунд зе нью прайсінґ страктчер
-I don't want to rock the boat, but something needs to change here.|Я не хочу розхитувати човен, але тут треба щось змінити.|ай доунт вонт ту рок зе боут бат самсінґ нідз ту чейндж хір
-We'll have to cut back on expenses if sales don't pick up soon.|Доведеться скоротити витрати, якщо продажі скоро не зростуть.|від хев ту кат бек он ікспенсіз іф сейлз доунт пік ап сун
-The negotiations dragged on for weeks before anyone budged an inch.|Переговори тяглися тижнями, перш ніж хтось поступився бодай трохи.|зе ніґоушіейшнз дреґд он фор віікс біфор енівен баджд ен інч
-## Група: Просунуті фразові дієслова — технології та суспільство
-Make sure you back up your files before you wipe the laptop.|Обов'язково зроби резервну копію файлів, перш ніж стирати дані з ноутбука.|мейк шур ю бек ап йор файлз біфор ю вайп зе лептоп
-The city is cracking down on illegal parking near the station.|Місто посилює боротьбу з незаконним паркуванням біля вокзалу.|зе сіті із кракінґ даун он ілігел паркінґ ніер зе стейшн
-I'd sign up for the newsletter, but I'm tired of all the spam.|Я б підписався на розсилку, але мене втомив увесь цей спам.|айд сайн ап фор зе ньюзлетер бат айм тайєрд ов ол зе спем
-Can you hook this up to the Wi-Fi? I can't get it to connect.|Можеш підключити це до Wi-Fi? Не виходить його під'єднати.|кен ю хук зіс ап ту зе вайфай ай кант ґет іт ту конект
-If the app crashes again, try uninstalling it and starting from scratch.|Якщо застосунок знову вилетить, спробуй видалити його і почати з нуля.|іф зі еп крешіз еґен трай анінстолінґ іт енд стартінґ фром скрач
-I came across an article about how algorithms shape what we see online.|Мені трапилась стаття про те, як алгоритми формують те, що ми бачимо в інтернеті.|ай кейм екрос ен артікл ебаут хау елґоріземз шейп вот ві сі онлайн
-Our IT department is looking into why the server keeps going down.|Наш ІТ-відділ розбирається, чому сервер постійно падає.|ауер ай-ті дипартмент із лукінґ інту вай зе сервер кіпс ґоуїнґ даун
-The new regulations will kick in at the start of next year.|Нові правила набудуть чинності на початку наступного року.|зе нью регюлейшнз віл кік ін ет зе старт ов некст ієр
-It's hard to keep on top of all the news these days.|Сьогодні важко встигати стежити за всіма новинами.|іц хард ту кіп он топ ов ол зе ньюз зіз дейз
-Public opinion has swung back in favour of nuclear power.|Громадська думка знову схилилася на користь атомної енергетики.|паблік опіньєн хез свунґ бек ін фейвер ов ньюклієр пауер
-More and more people are switching over to electric bikes for their daily commute.|Дедалі більше людей переходять на електровелосипеди для щоденних поїздок на роботу.|мор енд мор піпл а свічінґ оувер ту ілектрік байкс фор зер дейлі комют
-## Група: Колокації — переговори й конфлікти на роботі
-She drives a hard bargain, but she's always fair in the end.|Вона жорстко торгується, але зрештою завжди чесна.|ші драйвз е хард барґін бат шіз олвейз фер ін зі енд
-Both sides will have to make concessions if we want to move forward.|Обидві сторони мають піти на поступки, якщо ми хочемо рухатися вперед.|боус сайдз віл хев ту мейк консешнз іф ві вонт ту мув форвед
-We need to establish a clear framework before we start negotiating.|Нам потрібно визначити чіткі рамки, перш ніж ми почнемо переговори.|ві нід ту істебліш е клієр фреймворк біфор ві старт ніґоушіейтінґ
-Neither party wants to be seen as the one who blinked first.|Жодна зі сторін не хоче виглядати тією, що здалася першою.|найзер паті вонтс ту бі сін ез зе ван ху блінкт ферст
-The union has threatened industrial action if talks break down again.|Профспілка пригрозила страйком, якщо переговори знову зірвуться.|зе юніен хез сретенд індастріел екшн іф токс брейк даун еґен
-She was given a verbal warning after repeatedly missing deadlines.|Їй оголосили усне попередження після того, як вона неодноразово зривала терміни.|ші воз ґівен е вербел воніґ афтер ріпітідлі місінґ дедлайнз
-He has a reputation for taking credit for other people's ideas.|Він відомий тим, що привласнює чужі ідеї.|гі хез е репьютейшн фор тейкінґ кредіт фор азер піплз айдіаз
-Please bear in mind that this is a binding agreement once you sign.|Пам'ятайте, що після підписання це зобов'язальна угода.|пліз бер ін майнд зет зіс із е байндінґ егрімент ванс ю сайн
-There's a lot of tension in the office ever since the layoffs were announced.|В офісі багато напруги відтоді, як оголосили звільнення.|зерз е лот ов теншн ін зі офіс евер сінс зе лейофс вер енаунст
-We'll have to renegotiate the terms if the project scope changes.|Доведеться переглянути умови, якщо обсяг проєкту зміниться.|від хев ту рінеґоушіейт зе термз іф зе проджект скоуп чейнджіз
-Let's agree to disagree on this one and focus on what we can do.|Давай залишимося кожен при своїй думці й зосередимося на тому, що можемо зробити.|летс егрі ту дісеґрі он зіс ван енд фоукес он вот ві кен ду
-## Група: Колокації — суспільство та поточні події
-Climate change remains one of the most pressing issues facing our generation.|Зміна клімату залишається однією з найнагальніших проблем нашого покоління.|клаймет чейндж рімейнз ван ов зе моуст пресінґ ішуз фейсінґ ауер дженерейшн
-The gap between rich and poor has widened considerably over the past decade.|Розрив між багатими та бідними значно збільшився за останнє десятиліття.|зе ґеп бітвін річ енд пур хез вайденд консідерейблі оувер зе паст декейд
-Public trust in institutions has been eroded by a series of scandals.|Довіру суспільства до інституцій підірвала низка скандалів.|паблік траст ін інститюшнз хез бін ірудід бай е сіріз ов скендлз
-Thousands took to the streets to protest against the planned cuts.|Тисячі людей вийшли на вулиці, щоб протестувати проти запланованих скорочень.|саузендз тук ту зе стрітс ту протест егенст зе пленд катс
-Many people feel that their voices are simply not being heard by politicians.|Багато людей вважають, що політики їх просто не чують.|мені піпл філ зет зер войсіз а сімплі нот біїнґ херд бай політішнз
-Local councils are struggling to cope with the sheer number of new arrivals.|Місцеві ради насилу справляються з величезною кількістю новоприбулих.|лоукел каунселз а страґлінґ ту коуп віз зе шіер намбер ов нью ерайвелз
-Experts have called for urgent action to reduce emissions.|Експерти закликали до термінових заходів щодо скорочення викидів.|ікспертс хев колд фор еджент екшн ту рідьюс імішнз
-The mayor has pledged to tackle the shortage of affordable housing.|Мер пообіцяв розв'язати проблему браку доступного житла.|зе меєр хез пледжд ту такл зе шортідж ов афордебл хаузінґ
-Social media has fundamentally changed the way we consume news.|Соціальні мережі докорінно змінили те, як ми споживаємо новини.|соушл мідіа хез фандементелі чейнджд зе вей ві консьюм ньюз
-The survey revealed a striking lack of trust between generations.|Опитування виявило разючий брак довіри між поколіннями.|зе сервей рівілд е страйкінґ лек ов траст бітвін дженерейшнз
-The government has vowed to crack down on tax avoidance by large corporations.|Уряд пообіцяв жорсткіше боротися з ухиленням від сплати податків великими корпораціями.|зе ґавернмент хез вауд ту крек даун он текс евойденс бай ларж корпорейшнз
-## Група: Колокації — технології та безпека
-We're experiencing a major outage, and engineers are working around the clock.|У нас масштабний збій, і інженери працюють цілодобово.|віер ікспіріенсінґ е мейджер аутідж енд інджиніерз а воркінґ ераунд зе клок
-The platform collects vast amounts of personal data without users' explicit consent.|Платформа збирає величезні обсяги особистих даних без чіткої згоди користувачів.|зе платформ келектс васт емаунтс ов персенел дейта візаут юзез іксплісіт консент
-The software has a steep learning curve, but it pays off in the long run.|Ця програма складна для освоєння, але зрештою це окупається.|зе софтвер хез е стіп лернінґ керв бат іт пейз оф ін зе лонґ ран
-Facial recognition raises serious questions about privacy and mass surveillance.|Розпізнавання облич порушує серйозні питання щодо приватності та масового стеження.|фейшел рекогнішн рейзіз сіріес куесченз ебаут праівесі енд мес сервейленс
-The company has invested heavily in cloud infrastructure over the past two years.|Компанія за останні два роки багато інвестувала в хмарну інфраструктуру.|зе кампені хез інвестід хевілі ін клауд інфрастракчер оувер зе паст ту ієрз
-The chatbot can handle routine queries, but complex complaints still need a human.|Чат-бот може обробляти типові запити, але складні скарги все ще потребують людини.|зе чатбот кен хендл рутін куеріз бат комплекс комплейнтс стіл нід е ґьюмен
-The new interface is sleek, but it has made simple tasks unnecessarily complicated.|Новий інтерфейс виглядає стильно, але зробив прості завдання зайво складними.|зе нью інтерфейс із слік бат іт хез мейд сімпл таскс аннесесерілі комплікейтід
-Tech giants are under mounting pressure to be more transparent about their algorithms.|Технологічні гіганти зазнають дедалі більшого тиску щодо прозорості своїх алгоритмів.|тек джайентс а андер маунтінґ прешер ту бі мор транспеарент ебаут зер елґоріземз
-Open-source tools have become a cornerstone of modern software development.|Інструменти з відкритим кодом стали наріжним каменем сучасної розробки програм.|оупен-сорс тулз хев бікам е корнерстоун ов модерн софтвер девелопмент
-Artificial intelligence is advancing at a pace that regulators are struggling to match.|Штучний інтелект розвивається так швидко, що регулятори насилу встигають.|артифішел інтелідженс із едвансінґ ет е пейс зет реґюлейтерз а страґлінґ ту мач
-Remote access is only granted to employees who have completed the security training.|Віддалений доступ надають лише працівникам, які пройшли навчання з безпеки.|рімоут ексес із оунлі ґрантід ту імплоїз ху хев комплітід зе сікбюріті трейнінґ
-## Група: It is said / believed / expected to… — безособові звіти
-The company is said to be preparing a major round of layoffs.|Кажуть, що компанія готує велику хвилю звільнень.|зе кампені із сед ту бі препеерінґ е мейджер раунд ов лейофс
-The talks are reported to have broken down late last night.|Повідомляють, що переговори зірвалися пізно минулої ночі.|зе токс а ріпортід ту хев броукен даун лейт ласт найт
-The system is thought to have been compromised several weeks before anyone noticed.|Вважають, що систему зламали за кілька тижнів до того, як хтось помітив.|зе сістем із сот ту хев бін компромайзд севрел віікс біфор енівен ноутист
-Rents in the city are estimated to have risen by nearly ten percent.|За оцінками, орендна плата в місті зросла майже на десять відсотків.|рентс ін зе сіті а естімейтід ту хев різен бай ніерлі тен персент
-Cyclists are said to outnumber cars in the centre of Amsterdam during rush hour.|Кажуть, що в годину пік у центрі Амстердама велосипедистів більше, ніж автомобілів.|сайклістс а сед ту аутнамбер карз ін зе сентер ов амстердем дюрінґ раш ауер
-Several employees are alleged to have been bullied by their former supervisor.|Кілька працівників нібито зазнавали цькування від свого колишнього керівника.|севрел імплоїз а еледжд ту хев бін бульід бай зер фомер сьюпервайзер
-The deal is understood to be worth around two hundred million euros.|Як відомо, вартість угоди становить близько двохсот мільйонів євро.|зе діл із андерстуд ту бі верс ераунд ту хандред мільєн юроуз
-It was announced that all staff would be working from home until further notice.|Оголосили, що весь персонал працюватиме з дому до подальшого повідомлення.|іт воз енаунст зет ол стаф вуд бі воркінґ фром хоум антіл фертер ноутіс
-The agreement is said to include a clause that protects existing jobs.|Кажуть, що угода містить пункт, який захищає наявні робочі місця.|зі егрімент із сед ту інклюд е клоз зет протектс іґзістінґ джобз
-Housing costs are considered to be the main reason young people stay with their parents.|Вважається, що вартість житла — головна причина, чому молодь залишається з батьками.|хаузінґ костс а консидерд ту бі зе мейн різн янґ піпл стей віз зер перентс
-The strike is expected to cause serious disruption to trains across the country.|Очікується, що страйк серйозно порушить рух потягів по всій країні.|зе страйк із ікспектід ту коз сіріес дисрапшн ту трейнз екрос зе кантрі
-## Група: Much as… / Try as I might… — поступка
-Much as I'd like to help, I simply don't have the budget this quarter.|Хоч як я хотів би допомогти, цього кварталу в мене просто немає бюджету.|мач ез айд лайк ту хелп ай сімплі доунт хев зе баджет зіс кворте
-Hard as it is to admit, they probably did have a point.|Хоч як важко це визнати, у чомусь вони, мабуть, мали рацію.|хард ез іт із ту едміт зей пробебли дід хев е пойнт
-Be that as it may, the contract is still legally binding.|Як би там не було, договір усе одно юридично обов'язковий.|бі зет ез іт мей зе контракт із стіл лігелі байндінґ
-Tempting as the offer is, I'd rather not rush into anything.|Хоч яка спокуслива ця пропозиція, я краще не поспішатиму.|темптінґ ез зі офер із айд разер нот раш інту енісінґ
-However tempting it sounds, I'd advise against signing without reading the details.|Хоч яким спокусливим це звучить, я б радив не підписувати, не прочитавши подробиць.|хауевер темптінґ іт саундз айд едвайз егенст сайнінґ візаут рідінґ зе дітейлз
-Admittedly, I should have raised my concerns earlier, but I didn't want to cause trouble.|Правда, мені слід було висловити побоювання раніше, але я не хотів створювати проблеми.|едмітідлі ай шуд хев рейзд май консернз ерліер бат ай діднт вонт ту коз траблл
-Surprising as it sounds, fewer people use cash than ever before in the Netherlands.|Як це не дивно, у Нідерландах готівкою користується менше людей, ніж будь-коли.|серпрайзінґ ез іт саундз фью піпл юз кеш зен евер біфор ін зе незерлендз
-Much as I hate to say it, you were right about the schedule.|Хоч як мені не хочеться це казати, щодо графіка ти мав рацію.|мач ез ай хейт ту сей іт ю вер райт ебаут зе скеджул
-Cheap as the subscription is, it's not worth it if you never use it.|Хоч яка дешева ця підписка, вона не варта грошей, якщо нею не користуватися.|чіп ез зе сабскрипшн із іц нот верс іт іф ю невер юз іт
-Impressive as the figures are, they don't tell the whole story.|Хоч які вражаючі ці цифри, вони не розкривають усієї картини.|імпресів ез зе фіґез а зей доунт тел зе хоул сторі
-For all its flaws, the system does what it's supposed to do.|Попри всі свої вади, система робить те, що мусить.|фор ол іц флоз зе сістем даз вот іц сепоузд ту ду
-## Група: Whatever / Whoever / No matter how… — «хоч би що / хто / як»
-Whatever you decide, I'll support you, as long as you tell me early.|Що б ти не вирішив, я тебе підтримаю, аби ти сказав мені вчасно.|вотевер ю дисайд айл сепорт ю ез лонґ ез ю тел мі ерлі
-Wherever you work in the Netherlands, you'll probably be expected to cycle at some point.|Де б ви не працювали в Нідерландах, від вас, мабуть, колись очікуватимуть їзди на велосипеді.|веревер ю ворк ін зе незерлендз юл пробебли бі ікспектід ту сайкл ет сам пойнт
-No matter how carefully I explain it, he somehow misunderstands me.|Хоч як ретельно я пояснюю, він чомусь усе одно мене не розуміє.|ноу мейтер хау кеафулі ай іксплейн іт гі самхау місандерстендз мі
-Whoever wins the election will have to deal with the housing shortage.|Хто б не виграв вибори, йому доведеться мати справу з нестачею житла.|хуевер вінз зі ілекшн віл хев ту діл віз зе хаузінґ шортідж
-Whatever the reason, the system should never have lost those files.|Хай там яка причина, система ніколи не мала втрачати ті файли.|вотевер зе різн зе сістем шуд невер хев лост зоуз файлз
-Wherever possible, we try to resolve disputes through conversation rather than lawyers.|Коли тільки можливо, ми намагаємося вирішувати спори розмовою, а не через юристів.|веревер посибл ві трай ту різолв діспютс сру конверсейшн рафер зен лойєрз
-Whatever you do, don't reply to that email while you're angry.|Що б ти не робив, не відповідай на той лист, поки ти злий.|вотевер ю ду доунт ріплай ту зет імейл вайл йор енґрі
-No matter how many times I reset my password, the app still won't let me in.|Скільки б разів я не скидав пароль, застосунок усе одно не пускає мене.|ноу мейтер хау мені таймз ай рісет май пасворд зі еп стіл воунт лет мі ін
-However the vote goes, the country will remain deeply divided.|Чим би не закінчилося голосування, країна залишиться глибоко розділеною.|хауевер зе воут ґоуз зе кантрі віл рімейн дипли дівайдід
-I'll go with whichever supplier gives us the best terms and the most reliable delivery.|Я обиратиму того постачальника, який запропонує найкращі умови й найнадійнішу доставку.|айл ґоу віз вичевер сеплайєр ґівз ас зе бест термз енд зе моуст рілайебл делівері
-Whoever you speak to at the municipality, make sure you get their name.|З ким би ви не розмовляли в муніципалітеті, обов'язково запишіть його ім'я.|хуевер ю спік ту ет зе мюнісіпелеті мейк шур ю ґет зер нейм
-## Група: Little did… / So… that / Such was… — емфатична інверсія
-So complicated was the form that even the clerk needed help filling it in.|Форма була така складна, що навіть службовцю потрібна була допомога, щоб її заповнити.|соу комплікейтід воз зе форм зет івен зе клерк нідід хелп філінґ іт ін
-Little did I realise how much work this project would involve.|Я й не уявляв, скільки роботи потребуватиме цей проєкт.|літл дід ай ріелайз хау мач ворк зіс проджект вуд інволв
-Such is the nature of negotiations: nobody ever gets everything they want.|Така вже природа переговорів: ніхто ніколи не отримує всього, чого хоче.|сач із зе нейчер ов ніґоушіейшнз ноубоді евер ґетс еврісінґ зей вонт
-Little did she expect that a small typo would cost the company thousands.|Вона й не сподівалася, що одна маленька описка коштуватиме компанії тисячі.|літл дід ші ікспект зет е смол тайпоу вуд кост зе кампені саузендз
-So tense was the atmosphere that nobody dared say a word.|Атмосфера була така напружена, що ніхто не наважувався й слова сказати.|соу тенс воз зі етмосфіер зет ноубоді дерд сей е ворд
-Such is the power of social media that a single post can change public opinion overnight.|Така сила соцмереж, що один допис може змінити громадську думку за одну ніч.|сач із зе пауер ов соушл мідіа зет е сінґл поуст кен чейндж паблік опіньєн оувернайт
-Little did the board know that their best employee was already negotiating with a competitor.|Правління й не здогадувалося, що їхній найкращий працівник уже веде переговори з конкурентом.|літл дід зе борд ноу зет зер бест імплоі воз олреді ніґоушіейтінґ віз е компетітер
-So bad was the signal that we had to continue the call by message.|Сигнал був такий поганий, що довелося продовжити розмову в повідомленнях.|соу бед воз зе сіґнел зет ві хед ту контінью зе кол бай месідж
-So many people applied that the website had to close the vacancy after one day.|Подалося так багато людей, що сайт мусив закрити вакансію за один день.|соу мені піпл еплайд зет зе вебсайт хед ту клоуз зе вейкенсі афтер ван дей
-So deeply divided is the public that compromise looks almost impossible.|Суспільство настільки глибоко розділене, що компроміс здається майже неможливим.|соу дипли дівайдід із зе паблік зет компромайз лукс олмоуст імпосибл
-So effective was the new tool that we cut our response time in half.|Новий інструмент виявився настільки ефективним, що ми вдвічі скоротили час відповіді.|соу іфективів воз зе нью тул зет ві кат ауер риспонс тайм ін хаф
-## Група: I suggest that he be… — умовний спосіб після suggest/insist/recommend
-I suggest that you be honest with your landlord about the leak from the very beginning.|Раджу тобі від самого початку бути чесним з орендодавцем щодо протікання.|ай саджест зет ю бі онест віт йор лендлорд абаут зе лік фром зе вері бігінінґ
-We insisted that he be present at the meeting, whether he liked it or not.|Ми наполягли, щоб він був на зустрічі, подобається йому це чи ні.|ві інсістід зет хі бі презент ет зе мітінґ ветзер хі лайкт іт ор нот
-The council proposed that the bike lane be extended all the way to the station.|Муніципалітет запропонував продовжити велодоріжку аж до самого вокзалу.|зе каунсіл препоузд зет зе байк лейн бі ікстендід ол зе вей ту зе стейшн
-Her manager requested that she attend the training session, even though it was optional.|Керівниця попросила її відвідати тренінг, хоча він був необов'язковим.|хе менеджер ріквестід зет ші етенд зе трейнінґ сешн івен зоу іт воз опшенел
-It's essential that the contract be signed by both parties before we start working.|Необхідно, щоб контракт підписали обидві сторони до того, як ми почнемо працювати.|ітс ісеншел зет зе контракт бі сайнд бай боус партіз біфор ві старт воркінґ
-I suggest we be realistic about the deadline instead of promising something impossible.|Пропоную бути реалістами щодо дедлайну, а не обіцяти неможливе.|ай саджест ві бі ріелістік абаут зе дедлайн інстед ов промісінґ самсінґ імпосібл
-It's important that she feel supported, especially during the first few weeks at work.|Важливо, щоб вона відчувала підтримку, особливо протягом перших тижнів на роботі.|ітс імпортент зет ші філ сепортід іспешелі д'юрінґ зе ферст г'ю уікс ет верк
-I'd suggest that you not take his comments personally, because he's like that with everyone.|Радив би тобі не сприймати його зауваження особисто, він з усіма такий.|айд саджест зет ю нот тейк хіз коментс персенелі бікоз хіз лайк зет віт еврівон
-My sister recommended that we visit Utrecht rather than staying in Amsterdam the whole time.|Сестра порадила нам відвідати Утрехт, а не сидіти весь час в Амстердамі.|май систер рекомендід зет ві візіт ютрект ратер зен стейїнґ ін емстердем зе хоул тайм
-I'm afraid I must insist that you be on time from now on.|Боюся, я мушу наполягати, щоб відтепер ти приходив вчасно.|айм эфрейд ай маст інсіст зет ю бі он тайм фром нау он
-The accountant advised that we keep every receipt, just in case of an audit.|Бухгалтер порадив зберігати кожен чек на випадок перевірки.|зі екаунтент едвайзд зет ві кіп еврі ресіт джаст ін кейс ов ен одіт
-It's best that you be straight with her; she'll respect you more for it.|Краще бути з нею відвертим: вона поважатиме тебе за це більше.|ітс бест зет ю бі стрейт віт хе шіл риспект ю мор фор іт
-I'd urge that you reconsider before handing in your notice, however tempting it feels.|Закликаю тебе передумати, перш ніж подавати заяву про звільнення, якою б спокусливою вона не була.|айд ердж зет ю рікенсідер біфор хендінґ ін йор ноутіс хауевер темптінґ іт філз
-I'd suggest that he not be treated so badly, whatever he may have done.|Раджу, щоб з ним не поводилися так погано, що б він не накоїв.|айд саджест зет хі нот бі трітід соу бедлі вотевер хі мей хев дан
-## Група: It's essential that… / I demand that… — формальні вимоги і рекомендації
-It's imperative that we not discuss the figures with anyone outside the team.|Конче потрібно не обговорювати цифри з нікім поза командою.|ітс імперетів зет ві нот діскас зе фіґез віт енівон аутсайд зе тім
-The client stipulated that payment be made in full before delivery of the goods.|Клієнт застеріг, що оплата має бути повною до доставлення товару.|зе клаєнт стіпьюлейтід зет пеймент бі мейд ін фул біфор делівері ов зе ґудз
-I move that the meeting be adjourned until we have all the necessary data.|Пропоную відкласти зустріч, поки в нас не буде всіх потрібних даних.|ай мув зет зе мітінґ бі еджернд антіл ві хев ол зе несесері дейта
-I would hate for the project to fail simply because we be careless now.|Мені б не хотілося, щоб проєкт провалився лише через нашу недбалість.|ай вуд хейт фор зе проджект ту фейл сімплі бікоз ві бі кеелес нау
-It's critical that the data be backed up before we upgrade the whole system.|Критично важливо зробити резервну копію даних, перш ніж ми оновимо всю систему.|ітс крітікел зет зе дейта бі бект ап біфор ві апґрейд зе хоул систем
-I recommend that we be transparent with the customers about the delay from the start.|Рекомендую від самого початку бути прозорими з клієнтами щодо затримки.|ай рекомендід зет ві бі транспеерент віт зе кастемез абаут зе дилей фром зе старт
-The school demanded that parents provide a written explanation for every single absence.|Школа вимагала від батьків письмового пояснення кожної відсутності.|зе скул дімандід зет пейрентс провайд е рітен експленейшен фор еврі сінґл абсенс
-He's adamant that his team not be blamed for mistakes made by somebody else.|Він категоричний: його команду не слід звинувачувати у чужих помилках.|хіз едемент зет хіз тім нот бі блеймд фор містейкс мейд бай самбоді элс
-I'd feel better if it were agreed that someone double-check the numbers before sending.|Мені було б спокійніше, якби домовилися, що хтось перевірить цифри перед відправленням.|айд філ бетер іф іт вер еґрід зет самван дабл-чек зе намберз біфор сендінґ
-Our policy states that no one work alone in the warehouse after eight.|Наша політика передбачає, що ніхто не працює сам на складі після восьмої.|ауер полісі стейтс зет ноу ван верк елоун ін зе веахауз афтер ейт
-I'd propose that we be flexible on price but firm on the delivery date.|Пропоную бути гнучкими щодо ціни, але непоступливими щодо дати доставки.|айд препоуз зет ві бі флексібл он прайс бат ферм он зе делівері дейт
-The committee recommended that the old building be restored rather than demolished.|Комітет рекомендував відреставрувати стару будівлю, а не зносити її.|зе кеміті рекомендід зет зі олд білдінґ бі рісторд ратер зен демолішт
-## Група: I wish I'd… / If only I had… — жаль про минуле
-If only I had asked for help before the whole thing got out of hand.|Якби ж я попросив про допомогу, поки все не вийшло з-під контролю.|іф оунлі ай хед аскт фор хелп біфор зе хоул сінґ ґот аут ов хенд
-If only I'd learned Dutch properly in my first year instead of putting it off.|Якби ж я вивчила нідерландську як слід у перший рік, а не відкладала.|іф оунлі айд лернд датч пропелі ін май ферст йір інстед ов путінґ іт оф
-Sometimes I wish I'd taken that job in Berlin when they offered it to me.|Іноді шкодую, що не прийняв ту роботу в Берліні, коли мені її пропонували.|самтаймз ай віш айд тейкен зет джоб ін берлін вен зей офефд іт ту мі
-We wish we'd booked the hotel earlier; now everything decent is completely full.|Шкода, що ми не забронювали готель раніше: тепер усе пристойне заповнене.|ві віш від букт зе хоутел ерліер нау еврісінґ дісент із кемплітлі фул
-I often wish I'd travelled more while I was young and had no responsibilities.|Часто шкодую, що мало подорожував у молодості, коли не мав обов'язків.|ай офен віш айд трев'лд мор вайл ай воз янґ енд хед ноу ріспонсібілітіз
-If only they'd told us earlier, we could have found another solution together.|Якби ж вони сказали нам раніше, ми разом знайшли б інше рішення.|іф оунлі зейд толд ас ерліер ві куд хев фаунд еназер солюшен тегезер
-She wishes she'd stayed in Kyiv a little longer before moving abroad for good.|Вона шкодує, що не залишилася в Києві трохи довше, перш ніж виїхати назавжди.|ші вішіз шід стейд ін кіїв е літл лонґер біфор мувінґ еброд фор ґуд
-Looking back, I wish I'd trusted my instincts instead of listening to everyone else.|Озираючись назад, шкодую, що не довірився інтуїції, а слухав усіх довкола.|лукінґ бек ай віш айд трастід май інстінктс інстед ов лісенінґ ту еврівон элс
-If only we hadn't argued that night, we'd probably still be together now.|Якби ж ми не посварилися тієї ночі, то, мабуть, досі були б разом.|іф оунлі ві хедент аґьюд зет найт від пробебелі стіл бі тегезер нау
-I wish I'd brought a proper raincoat; this Dutch weather is absolutely relentless.|Шкодую, що не взяв нормальний плащ: ця нідерландська погода просто нещадна.|ай віш айд броут е проупер рейнкоут зіс датч везер із абсолютлі рілентлес
-I wish we'd taken more photos on that trip; I've forgotten so much.|Шкодую, що ми зробили мало фото в тій поїздці: я стільки всього забув.|ай віш від тейкен мор фоутоуз он зет тріп айв ферготтен соу мач
-She wishes she'd had the confidence to speak up during those difficult meetings.|Вона шкодує, що не мала впевненості висловитися на тих складних зустрічах.|ші вішіз шід хед зе конфіденс ту спік ап д'юрінґ зоуз дифікелт мітінґз
-I wish I'd said yes to that invitation; it sounded like a wonderful evening.|Шкодую, що не погодився на те запрошення: звучало як чудовий вечір.|ай віш айд сед єс ту зет інвітейшен іт саундід лайк е вандефул івнінґ
-## Група: Had I known… — інверсія в умовних реченнях
-Should you need any further information, please don't hesitate to contact our office.|Якщо вам знадобиться додаткова інформація, будь ласка, звертайтеся до нашого офісу.|шуд ю нід ені ферзер інфомейшен пліз доунт хезітейт ту контакт ауер офіс
-Had we left ten minutes earlier, we wouldn't have missed the last ferry.|Якби ми виїхали на десять хвилин раніше, не запізнилися б на останній пором.|хед ві лефт тен мінітс ерліер ві вудент хев міст зе ласт фері
-Were it not for my neighbours, I would have given up on this flat.|Якби не мої сусіди, я б давно відмовився від цієї квартири.|вер іт нот фор май нейберз ай вуд хев ґівен ап он зіс флет
-Should the weather turn bad, we'll move the whole barbecue indoors without any fuss.|Якщо погода зіпсується, ми без клопоту перенесемо весь барбекю до приміщення.|шуд зе везер терн бед віл мув зе хоул барбікью індорз візаут ені фас
-Were you to ask my opinion, I'd say you're being a little too cautious.|Якби ти спитав моєї думки, я б сказала, що ти надто обережний.|вер ю ту аск май опініен айд сей йор бінґ е літл ту кошес
-Should you decide to stay on, we'd be delighted to offer you a permanent contract.|Якщо ви вирішите залишитися, ми з радістю запропонуємо вам постійний контракт.|шуд ю дісайд ту стей он від бі дилайтід ту офер ю е перменент контракт
-Had I been paying attention, I would have noticed that the sign was in Dutch.|Якби я була уважна, помітила б, що вказівник нідерландською.|хед ай бін пейїнґ етеншен ай вуд хев ноутіст зет зе сайн воз ін датч
-Had we known it was going to rain all week, we'd have stayed home.|Якби ми знали, що дощитиме цілий тиждень, залишилися б удома.|хед ві ноун іт воз ґоуїнґ ту рейн ол вік від стейд хоум
-Had I been a little more careful with the budget, we'd be fine now.|Якби я була трохи ощадливішою з бюджетом, зараз у нас усе було б добре.|хед ай бін е літл мор кеафул віт зе баджит від бі файн нау
-Had he told me the truth from the start, I wouldn't be so angry.|Якби він сказав мені правду від самого початку, я не була б така розлючена.|хед хі толд мі зе трук фром зе старт ай вудент бі соу енґрі
-Should I not hear from you by Friday, I'll assume you're no longer interested.|Якщо я не отримаю від вас вістей до п'ятниці, вважатиму, що вам це вже не цікаво.|шуд ай нот хір фром ю бай фрайдей айл эсьюм йор ноу лонґер інтрестід
-Were you to miss the deadline, the consequences could be quite serious for everyone.|Якби ви пропустили дедлайн, наслідки могли б бути досить серйозними для всіх.|вер ю ту міс зе дедлайн зе консіквенсіз куд бі кваєт сіріес фор еврівон
-## Група: Looking back, … — дієприкметникові звороти (спогади)
-Looking back, I think moving to the Netherlands was the best decision I ever made.|Озираючись назад, думаю, що переїзд до Нідерландів був найкращим рішенням у моєму житті.|лукінґ бек ай сінк мувінґ ту зе незерлендз воз зе бест дісіжен ай евер мейд
-Growing up in a small village, we never locked our doors at night.|Виростаючи в маленькому селі, ми ніколи не зачиняли двері на ніч.|ґроуїнґ ап ін е смол віледж ві невер локт ауер дорз ет найт
-Having no money at the time, we lived on pasta and tea for months.|Не маючи тоді грошей, ми місяцями жили на макаронах і чаї.|хевінґ ноу мані ет зе тайм ві лівд он паста енд ті фор мансс
-Surrounded by old friends, he finally relaxed for the first time in months.|Оточений давніми друзями, він нарешті розслабився вперше за кілька місяців.|сераундід бай олд френдз хі файналі рилекст фор зе ферст тайм ін мансс
-Looking at these old photos, I can hardly believe how young we all were.|Дивлячись на ці старі фото, ледве вірю, які ми всі були молоді.|лукінґ ет зіз олд фоутоуз ай кен хардлі білів хау янґ ві ол вер
-Not knowing the language, we communicated mostly through gestures and a lot of laughter.|Не знаючи мови, ми спілкувалися здебільшого жестами й багатьма сміхом.|нот ноуїнґ зе ленґвідж ві кемʼюнікейтід моустлі сру джестчез енд е лот ов лафтер
-Thinking about it now, I realise how much my teacher believed in me.|Думаючи про це зараз, я розумію, наскільки вчителька вірила в мене.|сінкінґ абаут іт нау ай ріелайз хау мач май тічер білівд ін мі
-Lying in bed that night, I replayed the whole conversation in my head.|Лежачи тієї ночі в ліжку, я прокручував у голові всю розмову.|лайїнґ ін бед зет найт ай ріплейд зе хоул конверсейшен ін май хед
-Used to hearing the church bells every morning, I found the silence there strange.|Звикнувши чути щоранку церковні дзвони, я вважав ту тишу там дивною.|юст ту хірінґ зе черч белз еврі морнінґ ай фаунд зе сайленс зер стрейндж
-Seen from a distance, the old town looked just like a postcard.|Якщо дивитися здалеку, старе місто виглядало як листівка.|сін фром е дистенс зі олд таун лукт джаст лайк е поустка'рд
-Having lived through that period, my parents rarely talk about the early nineties.|Пережили той період, мої батьки рідко говорять про початок дев'яностих.|хевінґ лівд сру зет піеріед май пейрентс реалі ток абаут зі ерлі найнтіз
-Remembering that summer fondly, he still hums the songs that played on the radio.|Тепло згадуючи те літо, він досі наспівує пісні, що грали по радіо.|рімембрінґ зет самер фондлі хі стіл хамз зе сонґз зет плейд он зе рейдіоу
-Armed with nothing but a backpack, I set off to see half of Europe.|Маючи лише рюкзак, я вирушив подивитися півЄвропи.|армд віт натінґ бат е бекпек ай сет оф ту сі хаф ов юроп
-Looking back on my twenties, I'd say curiosity mattered more than any plan.|Озираючись на свої двадцяті, скажу, що цікавість важила більше за будь-який план.|лукінґ бек он май твентіз айд сей кьюріосіті мартід мор зен ені плен
-## Група: Having done…, … — перфектні дієприкметникові звороти
-Having been burned before, I now read every contract line by line.|Одного разу обпікшись, тепер я читаю кожен контракт рядок за рядком.|хевінґ бін бернд біфор ай нау рід еврі контракт лайн бай лайн
-Having never been abroad, he found even a simple supermarket visit exciting.|Ніколи не бувши за кордоном, він навіть звичайний візит до супермаркету вважав захопливим.|хевінґ невер бін еброд хі фаунд івен е сімпл супермаркіт візіт іксайтінґ
-Having worked with him for years, I can tell when he's not telling everything.|Давно з ним працюючи, я відчуваю, коли він розповідає не все.|хевінґ веркт віт хім фор йірз ай кен тел вен хіз нот теллінґ еврісінґ
-Having sold our car, we now rely entirely on bikes and public transport.|Продавши машину, ми тепер цілком покладаємося на велосипеди та громадський транспорт.|хевінґ соулд ауер кар ві нау рілай ентайєлі он байкс енд паблік транспорт
-Having been raised bilingual, my children switch between languages without even noticing it.|Зростаючи двомовними, мої діти перемикаються між мовами, навіть цього не помічаючи.|хевінґ бін рейзд байлінґвел май чілдрен свіч бітвін ленґвіджіз візаут івен ноутісінґ іт
-Having discussed it at length, the team agreed to postpone the launch.|Довго це обговоривши, команда погодилася відкласти запуск.|хевінґ діскаст іт ет лент зе тім еґрід ту поустпоун зе лонч
-Having just moved in, we haven't met any of the neighbours yet.|Щойно переїхавши, ми ще не познайомилися ні з ким із сусідів.|хевінґ джаст мувд ін ві хевент мет ені ов зе нейберз єт
-Having arrived late, we missed the speeches but caught most of the dinner.|Приїхавши пізно, ми пропустили промови, але встигли на більшу частину вечері.|хевінґ ераівд лейт ві міст зе спічіз бат коут моуст ов зе дінер
-Having been to Prague before, he offered to show us the hidden places.|Уже бувши в Празі, він запропонував показати нам потаємні місця.|хевінґ бін ту праґ біфор хі офефд ту шоу ас зе хіден плейсіз
-Having bargained for twenty minutes, he walked away with the carpet for half price.|Торгувавшись двадцять хвилин, він пішов із килимом за півціни.|хевінґ барґенд фор твенті мінітс хі вокт евей віт зе карпіт фор хаф прайс
-Having learnt from my mistakes, I now double-check every address before I order.|Навчившись на помилках, я тепер двічі перевіряю кожну адресу перед замовленням.|хевінґ лернт фром май містейкс ай нау дабл-чек еврі едрес біфор ай ордер
-Having tried every remedy she could find online, she finally went to see the huisarts.|Перепробувавши всі засоби, які знайшла в інтернеті, вона нарешті пішла до сімейного лікаря.|хевінґ траід еврі ремеді ші куд файнд онлайн ші файналі вент ту сі зе гойсартс
-Having made it this far, it would be silly to give up now.|Дійшовши так далеко, було б нерозумно здаватися зараз.|хевінґ мейд іт зіс фар іт вуд бі сілі ту ґів ап нау
-## Група: Weather permitting… / That being said… — абсолютні звороти і поступка
-Time permitting, I'd love to show you the old harbour before your train leaves.|Якщо дозволить час, залюбки покажу вам старий порт до відправлення потяга.|тайм пемітінґ айд лав ту шоу ю зі олд харбер біфор йор трейн лівз
-That being said, I understand why some people prefer working from the office.|Проте я розумію, чому дехто воліє працювати з офісу.|зет біїнґ сед ай андерстенд вай сам піпл прифер веркінґ фром зі офіс
-Everything considered, it was still a better holiday than the one last year.|Усе зважаючи, це все одно була краща відпустка, ніж торішня.|еврісінґ кенсідерд іт воз стіл е бетер холідей зен зе ван ласт йір
-That said, I wouldn't rule out a second offer if the terms improve.|Це не означає, що я виключаю другу пропозицію, якщо умови покращаться.|зет сед ай вудент рул аут е секенд офер іф зе термз імпрув
-Things being as they are, there's not much we can do right now.|З огляду на ситуацію, зараз ми мало що можемо зробити.|сінґз біїнґ ез зей а зерз нот мач ві кен ду райт нау
-Granted, the flat is small, but the location is hard to beat.|Правда, квартира маленька, але розташування важко перевершити.|ґрантід зе флет із смол бат зе лоукейшен із хард ту біт
-It's a decent salary, I'll give you that, but the hours are brutal.|Зарплата пристойна, цього не відберу, але графік жахливий.|ітс е дисент селері айл ґів ю зет бат зі ауез а брутел
-Be that as it may, we still have to deliver by the end of March.|Як би там не було, ми все одно маємо здати до кінця березня.|бі зет ез іт мей ві стіл хев ту делівер бай зі енд ов март
-Weather permitting, we're planning to cycle to the coast this Sunday morning.|Якщо дозволить погода, плануємо цієї неділі зранку доїхати на велосипедах до узбережжя.|везер пемітінґ віа пленінґ ту сайкл ту зе коуст зіс сандей морнінґ
-Dinner being over, the guests drifted into the living room for coffee and dessert.|Після вечері гості перейшли до вітальні на каву та десерт.|дінер біїнґ оувер зе ґестс дріфтід інту зе лівінґ рум фор кофі енд дізерт
-That being so, I'd suggest we take another look at the whole plan.|Якщо це так, пропоную ще раз переглянути весь план.|зет біїнґ соу айд саджест ві тейк еназер лук ет зе хоул плен
-Strictly speaking, that wasn't what we agreed, but I'm happy to make an exception.|Строго кажучи, ми домовлялися не про це, але я радо зроблю виняток.|стріктлі спікінґ зет вознт вот ві еґрід бат айм хепі ту мейк ен іксепшен
-Once the paperwork was out of the way, the move was surprisingly smooth.|Коли папери було залагоджено, переїзд минув напрочуд гладко.|ванс зе пейперверк воз аут ов зе вей зе мув воз серпрайзінґлі смуз
-## Група: Not only… but also… / Never have I… — інверсія для підсилення
-Never have I seen such a beautiful sunrise as the one over Lake Como.|Ніколи я не бачив такого гарного сходу сонця, як над озером Комо.|невер хев ай сін сач е бʼютіфул санрайз ез зе ван оувер лейк комо
-Only after I moved abroad did I truly appreciate my mother's cooking.|Лише переїхавши за кордон, я по-справжньому оцінила мамину кухню.|оунлі афтер ай мувд еброд дід ай труелі епрішіейт май мазез кукінґ
-Little did I know that this small decision would change my entire career.|Я й гадки не мав, що це маленьке рішення змінить усю мою кар'єру.|літл дід ай ноу зет зіс смол дисіжен вуд чейндж май ентайа карʼєр
-Never before had she felt so completely free as on that road trip.|Ніколи раніше вона не відчувала себе такою вільною, як у тій подорожі авто.|невер біфор хед ші фелт соу кемплітлі фрі ез он зет роуд тріп
-No sooner had we landed than the airline announced a strike for tomorrow.|Щойно ми приземлилися, як авіакомпанія оголосила страйк на завтра.|ноу сунер хед ві лендід зен зі еалайн еннаунст е страйк фор томороу
-Not once did he thank us, which honestly surprised everybody at the table.|Він жодного разу нас не подякував, і це по-справжньому здивувало всіх за столом.|нот ванс дід хі сенк ас віч онестлі серпрайзд еврібоді ет зе тейбл
-Only by listening carefully can you hope to understand what the customer actually wants.|Лише уважно слухаючи, можна сподіватися зрозуміти, чого насправді хоче клієнт.|оунлі бай лісенінґ кеафулі кен ю хоуп ту андерстенд вот зе кастемер екчуелі вонтс
-Seldom has a film moved me as much as that one did.|Рідко який фільм зворушував мене так, як той.|селдем хез е філм мувд мі ез мач ез зет ван дід
-Only then did I realise that I'd been reading the map upside down.|Тільки тоді я збагнула, що весь час тримала карту догори дриґом.|оунлі зен дід ай ріелайз зет айд бін рідінґ зе мап апсайд даун
-So convincing was his speech that even the sceptics began to nod.|Його промова була така переконлива, що навіть скептики почали кивати.|соу кенвінсінґ воз хіз спіч зет івен зе скептікс біґен ту нод
-Little do people realise how much work goes into organising a simple conference.|Люди й гадки не мають, скільки праці вкладено в організацію звичайної конференції.|літл ду піпл ріелайз хау мач верк ґоуз інту органайзінґ е сімпл конференс
-Not only did she help me move, but she also brought dinner.|Вона не лише допомогла мені переїхати, а й принесла вечерю.|нот оунлі дід ші хелп мі мув бат ші олсоу броут дінер
-## Група: What I'd do is… / It was… that… — виділення і фронтинг
-What I'd do is talk to her directly instead of sending another email.|Я б просто поговорив з нею напряму, а не писав ще один лист.|вот айд ду із ток ту хе дайректлі інстед ов сендінґ еназер імейл
-What worries me is not the price itself but all the hidden costs that come later.|Мене турбує не сама ціна, а всі приховані витрати, що з'являються потім.|вот верііз мі із нот зе прайс іт'селф бат ол зе хіден костс зет кам лейтер
-It was only years later that I understood what she had done for us.|Лише через роки я зрозуміла, що вона для нас зробила.|іт воз оунлі йірз лейтер зет ай андерстуд вот ші хед дан фор ас
-All you have to do is show your passport at the counter.|Усе, що треба зробити, це показати паспорт біля стійки.|ол ю хев ту ду із шоу йор паспорт ет зе каунтер
-It's not the money that bothers me; it's the lack of respect.|Мене непокоїть не гроші, а відсутність поваги.|ітс нот зе мані зет бозез мі ітс зе лек ов риспект
-It was in Lisbon that I tasted real coffee for the first time.|Саме в Лісабоні я вперше скуштувала справжню каву.|іт воз ін лізбон зет ай тейстід ріел кофі фор зе ферст тайм
-What I can't stand is people who show up late without apologising.|Терпіти не можу людей, які приходять пізно й не перепрошують.|вот ай кент стенд із піпл ху шоу ап лейт візаут епологайзінґ
-What the team needs right now is clear leadership, not more meetings.|Команді зараз потрібне чітке керівництво, а не більше зустрічей.|вот зе тім нідз райт нау із клір лідершіп нот мор мітінґз
-What impressed me about her was how calmly she handled the complaint.|Мене в ній вразило, наскільки спокійно вона розібралася зі скаргою.|вот імпрест мі абаут хе воз хау камлі ші хендлд зе кемплейнт
-What I'd really like right now is a few days of complete silence and no emails.|Зараз мені б дуже хотілося кількох днів цілковитої тиші без жодних листів.|вот айд ріелі лайк райт нау із е ф'ю дейз ов кемплійт сайленс енд ноу імейлз
-What you should avoid is signing anything before you've seen the property yourself.|Уникай підписувати щось, поки сам не побачиш помешкання.|вот ю шуд евойд із сайнінґ енісінґ біфор юв сін зе пропеті юрсельф
-What I find hardest about the Dutch directness is not taking it personally.|Найважче мені в нідерландській прямоті — не сприймати її особисто.|вот ай файнд хардест абаут зе датч дайректнес із нот тейкінґ іт персенелі
-What he failed to mention was that the deposit wasn't refundable if we left early.|Він забув згадати, що заставу не повертають, якщо ми виїдемо раніше.|вот хі фейлд ту меншен воз зет зе діпозіт вознт рифандебл іф ві лефт ерлі
-It was the delay, not the weather, that ruined the whole itinerary.|Весь маршрут зіпсувала саме затримка, а не погода.|іт воз зе дилей нот зе везер зет руїнд зе хоул айтінерері
-## Група: Much as I'd like to… — контраст і поступка
-Much as I enjoy my job, I sometimes dream about living by the sea.|Хоч як мені подобається моя робота, іноді я мрію жити біля моря.|мач ез ай інджой май джоб ай самтаймз дрім абаут лівінґ бай зе сі
-Young as he is, he handles difficult clients better than most of us.|Хоч який він молодий, зі складними клієнтами він справляється краще за більшість із нас.|янґ ез хі із хі хендлз дифікелт клаєнтс бетер зен моуст ов ас
-However hard I try, I never seem to get my bike tyres right.|Хоч як я стараюся, мені ніколи не вдається правильно накачати шини велосипеда.|хауевер хард ай трай ай невер сім ту ґет май байк тайез райт
-Whatever you decide, I'll support you, even if I don't fully agree.|Що б ти не вирішив, я тебе підтримаю, навіть якщо не повністю згоден.|вотевер ю дісайд айл сепорт ю івен іф ай доунт фулі еґрі
-Much as I respect his experience, I think his methods are outdated.|Хоч як я поважаю його досвід, вважаю його методи застарілими.|мач ез ай риспект хіз ікспіріенс ай сінк хіз мезедс а аутдейтід
-Try as I might, I couldn't remember the name of that little restaurant.|Скільки не силкувалася, не змогла згадати назву того маленького ресторану.|трай ез ай майт ай кудент рімембер зе нейм ов зет літл рестрент
-Good as the offer sounds, I'd want to see everything in writing first.|Хоч яка пропозиція добра, спершу я хотів би побачити все на письмі.|ґуд ез зі офер саундз айд вонт ту сі еврісінґ ін райтінґ ферст
-For all his faults, he's a loyal friend who'd do anything for you.|Попри всі свої вади, він вірний друг, який зробить для тебе що завгодно.|фор ол хіз фолтс хіз е лойел френд ху'д ду енісінґ фор ю
-Whichever route you take, make sure you're at the station by eight.|Яким би маршрутом ти не їхав, будь на вокзалі до восьмої.|вічевер рут ю тейк мейк шур йор ет зе стейшн бай ейт
-Impressive as the figures are, they don't tell the whole story about the project.|Хоч які вражаючі цифри, вони не розповідають усієї історії про проєкт.|імпресів ез зе фіґез а зей доунт тел зе хоул сторі абаут зе проджект
-Whatever happens at the interview, remember that you've already done something impressive by getting there.|Що б не сталося на співбесіді, пам'ятай: ти вже досяг вражаючого, дійшовши до неї.|вотевер хепенз ет зі інтев'ю рімембер зет ю'в олреді дан самсінґ імпресів бай ґетінґ зер
-As much as I'd love to stay, my train leaves in twenty minutes.|Хоч як мені хотілося б залишитися, мій потяг відходить за двадцять хвилин.|ез мач ез айд лав ту стей май трейн лівз ін твенті мінітс
-Even if you disagree, I'd still ask you to hear me out.|Навіть якщо ти не згоден, я все одно прошу тебе мене вислухати.|івен іф ю дісеґрі айд стіл аск ю ту хір мі аут
-Whatever the outcome, I'm glad we at least gave it a proper try.|Яким би не був результат, я рада, що ми принаймні спробували як слід.|вотевер зі аутком айм глед ві ет ліст ґейв іт е проупер трай
-## Група: You might want to… / You'd be well advised to… — м'які поради з модальними
-You'd be well advised to read the small print before you sign anything.|Тобі було б мудро прочитати дрібний шрифт, перш ніж щось підписувати.|юд бі вел едвайзд ту рід зе смол принт біфор ю сайн енісінґ
-It might be worth asking your landlord whether he'll cover the repairs.|Можливо, варто запитати орендодавця, чи він покриє ремонт.|іт майт бі ворс аскінґ йор лендлорд ветер хіл кавер зе ріпеаз
-If I were you, I'd get a second opinion before undergoing any operation.|На твоєму місці я б отримала другу думку, перш ніж погоджуватися на операцію.|іф ай вер ю айд ґет е секенд опініен біфор андерґоуїнґ ені оперейшен
-It wouldn't hurt to bring a small gift when you meet her parents.|Не завадить принести невеликий подарунок, коли зустрічатимешся з її батьками.|іт вудент херт ту брінґ е смол ґіфт вен ю міт хе пейрентс
-You'd do well to keep a record of every conversation you have with them.|Було б добре вести записи кожної вашої розмови з ними.|юд ду вел ту кіп е рекорд ов еврі конверсейшен ю хев віт зем
-You shouldn't take it too hard; everyone makes mistakes in their first month.|Не варто так сильно це перейматися: у перший місяць помиляються всі.|ю шудент тейк іт ту хард еврівон мейкс містейкс ін зеа ферст мансс
-I wouldn't go there on a Saturday unless you enjoy queuing for ages.|Я б не ходив туди в суботу, якщо ти не любиш стояти в чергах.|ай вудент ґоу зер он е сатедей анлес ю інджой кьюїнґ фор ейджіз
-If I were in your shoes, I'd just be upfront with him.|На твоєму місці я б просто був з ним відвертим.|іф ай вер ін йор шуз айд джаст бі апфронт віт хім
-You might as well enjoy the trip, since you've already paid for it.|Можеш і насолодитися поїздкою, адже за неї вже заплачено.|ю майт ез вел інджой зе тріп сінс юв олреді пейд фор іт
-It wouldn't be a bad idea to have a backup plan, just in case.|Непогано було б мати запасний план про всяк випадок.|іт вудент бі е бед айдіа ту хев е бекап плен джаст ін кейс
-There's no need to rush; it's better to take your time and get it right.|Нема потреби поспішати: краще не квапитися й зробити все як слід.|зерз ноу нід ту раш ітс бетер ту тейк йор тайм енд ґет іт райт
-You may want to avoid mentioning politics at the first dinner with her family.|Можливо, краще уникати політики під час першої вечері з її родиною.|ю мей вонт ту евойд меншенінґ політікс ет зе ферст дінер віт хе фемілі
-If I might offer a suggestion, perhaps we could start with a smaller pilot project.|Якщо дозволите пораду, можливо, ми могли б почати з меншого пілотного проєкту.|іф ай майт офер е саджесчен пехепс ві куд старт віт е смолер пайлет проджект
-## Група: must have / can't have / should have — модальні дієслова про минуле
-He can't have forgotten our meeting; he confirmed it only yesterday afternoon.|Він не міг забути нашу зустріч: він підтвердив її лише вчора по обіді.|хі кант хев ферґотен ауер мітінґ хі конфермд іт оунлі єстердей афтернун
-She might have missed the connection, which would explain why she's still not here.|Вона могла пропустити пересадку, що пояснило б, чому її досі немає.|ші майт хев міст зе кенекшен віч вуд іксплейн вай шіз стіл нот хір
-They can't have known how serious it was, or they would've acted sooner.|Вони не могли знати, наскільки це серйозно, інакше діяли б раніше.|зей кент хев ноун хау сіріес іт воз ор зей вуд'в ектід сунер
-He must have left his keys in the office; there's no other explanation.|Він, певно, залишив ключі в офісі, іншого пояснення немає.|хі маст хев лефт хіз кіз ін зі офіс зерз ноу азер іксплейнейшен
-You needn't have waited for me; I could easily have walked from the station.|Тобі не треба було мене чекати, я легко дійшов би від вокзалу пішки.|ю нідент хев вейтід фор мі ай куд ізілі хев вокт фром зе стейшн
-He must have worked incredibly hard to get where he is today.|Він, напевно, неймовірно багато працював, щоб досягти того, що має сьогодні.|хі маст хев веркт інкредіблі хард ту ґет веа хі із тудей
-You ought to have called the landlord the moment you noticed the damp.|Треба було зателефонувати орендодавцеві, щойно ти помітив вологу.|ю от ту хев колд зе лендлорд зе моумент ю ноутіст зе дамп
-They must have been fed up with waiting; half of them had already left.|Їм, мабуть, набридло чекати: половина вже пішла.|зей маст хев бін фед ап віт вейтінґ хаф ов зем хед олреді лефт
-We would have come earlier, but the bridge was closed for repairs.|Ми прийшли б раніше, але міст був закритий на ремонт.|ві вуд хев кам ерліер бат зе брідж воз клоузд фор ріпеаз
-You might have mentioned that the hotel was a forty-minute walk from the centre.|Міг би й згадати, що готель за сорок хвилин ходьби від центру.|ю майт хев меншенд зет зе хоутел воз е форті-мінит вок фром зе сентер
-We should have seen it coming; the signs were there for months.|Ми мали це передбачити: ознаки були вже кілька місяців.|ві шуд хев сін іт камінґ зе сайнз вер зер фор мансс
-I could have sworn I left my bike unlocked right outside the shop.|Я міг би заприсягтися, що залишив велосипед незамкненим просто біля магазину.|ай куд хев сворн ай лефт май байк анлокт райт аутсайд зе шоп
-They may have changed the schedule without telling anyone, which wouldn't surprise me.|Вони могли змінити розклад, нікому не сказавши, і це б мене не здивувало.|зей мей хев чейнджд зе шеджуул візаут теллінґ енівон віч вудент серпрайз мі
-## Група: Nominalisation — іменники замість дієслів
-The decision to relocate was not an easy one for either of us.|Рішення переїхати було непростим для нас обох.|зе дисіжен ту ріловкейт воз нот ен ізі ван фор айзер ов ас
-The lack of clear communication was the main reason the project struggled.|Відсутність чіткої комунікації була головною причиною труднощів у проєкті.|зе лек ов клір кемʼюнікейшен воз зе мейн різен зе проджект страґелд
-The rise in rent prices has forced many young people to move out of the city.|Зростання цін на оренду змусило багатьох молодих людей виїхати з міста.|зе райз ін рент прайсіз хез форст мені янґ піпл ту мув аут ов зе сіті
-There has been a noticeable improvement in her English since she started working here.|У її англійській відбулося помітне покращення відтоді, як вона почала тут працювати.|зер хез бін е ноутісебл імпрувмент ін хе інґліш сінс ші стартід веркінґ хір
-My fear of flying has gradually faded since I started travelling more.|Мій страх польотів поступово зник відтоді, як я почав більше подорожувати.|май фір ов флайїнґ хез ґрейджуелі фейдід сінс ай стартід трев'лінґ мор
-Her refusal to compromise ultimately led to the collapse of the negotiations.|Її відмова йти на компроміс зрештою призвела до провалу переговорів.|хе рифьюзел ту компромайз алтімітлі лед ту зе колапс ов зе ніґоушіейшенз
-The speed of the recovery surprised even the doctors who treated her.|Швидкість одужання здивувала навіть лікарів, які її лікували.|зе спід ов зе рикавері серпрайзд івен зе докторз ху трітід хе
-The importance of building relationships can't be overstated in this line of business.|Важливість налагодження стосунків у цій сфері бізнесу важко переоцінити.|зі імпортенс ов білдінґ рілейшеншіпс кент бі оуверстейтід ін зіс лайн ов бізнес
-Despite his reluctance, the acceptance of the new policy was surprisingly smooth.|Попри його небажання, прийняття нової політики пройшло напрочуд гладко.|діспайт хіз рилактенс зі ексептенс ов зе нью полісі воз серпрайзінґлі смуз
-My admiration for her has only grown since I saw how she handled the crisis.|Моє захоплення нею лише зросло, коли я побачила, як вона впоралася з кризою.|май едмірейшен фор хе хез оунлі ґроун сінс ай со хау ші хендлд зе крайсіс
-Our expansion into the Dutch market depends heavily on finding the right partner.|Наша експансія на нідерландський ринок значною мірою залежить від пошуку правильного партнера.|ауер ікспеншен інту зе датч маркіт діпендз хевілі он файндінґ зе райт партнер
-His sudden change of mind left the whole committee rather confused and irritated.|Його раптова зміна рішення залишила весь комітет доволі збентеженим і роздратованим.|хіз саден чейндж ов майнд лефт зе хоул кеміті ратер кенф'юзд енд ірітейтід
-The completion of the building was delayed by several months because of bad weather.|Завершення будівництва затримали на кілька місяців через погану погоду.|зе кемпліш'н ов зе білдінґ воз дилейд бай севрел мансс бікоз ов бед везер
-## Група: Business small talk — ділова розмова про життя і ринок
-So, how was the journey in? I hope the trains behaved themselves for once.|То як ви доїхали? Сподіваюся, потяги цього разу поводилися пристойно.|соу хау воз зе джерні ін ай хоуп зе трейнз біхейвд земселвз фор ванс
-I hear you've just come back from a conference in Barcelona; how was it?|Чув, ви щойно повернулися з конференції в Барселоні. Як вона минула?|ай хір юв джаст кам бек фром е конференс ін барселоуна хау воз іт
-We're keeping a close eye on the market before making any big commitments.|Ми пильно стежимо за ринком, перш ніж брати на себе великі зобов'язання.|віа кіпінґ е клоус ай он зе маркіт біфор мейкінґ ені біґ кемітментс
-It's good to finally put a face to the name after all those emails.|Приємно нарешті побачити особу за іменем після всіх цих листів.|ітс ґуд ту файналі пут е фейс ту зе нейм афтер ол зоуз імейлз
-We've been fortunate enough to retain most of our key clients through the downturn.|Нам пощастило утримати більшість наших ключових клієнтів під час спаду.|вів бін форчунет інаф ту ритейн моуст ов ауер кі клаєнтс сру зе даунтерн
-I understand you're expanding into Germany; that must be quite a challenge, logistically speaking.|Розумію, що ви розширюєтеся на Німеччину. Це, мабуть, непроста логістична задача.|ай андерстенд юа ікспендінґ інту джермані зет маст бі кваєт е челенджд лоджістікелі спікінґ
-Sorry for the delay; the traffic around Utrecht was absolutely unbelievable this morning.|Перепрошую за запізнення: затори навколо Утрехта сьогодні вранці були просто неймовірні.|сорі фор зе дилей зе трефік ераунд ютрект воз абсолютлі анбілівебл зіс морнінґ
-You must be proud of what the team has achieved over the last year.|Ви, мабуть, пишаєтеся тим, чого досягла команда за останній рік.|ю маст бі праул ов вот зе тім хез ечівд оувер зе ласт йір
-We're taking it one step at a time, rather than rushing things.|Ми робимо все крок за кроком, а не поспішаємо.|віа тейкінґ іт ван степ ет е тайм ратер зен рашінґ сінґз
-Do you happen to know a good accountant who's familiar with Dutch tax law?|Ви, може, знаєте доброго бухгалтера, який розбирається в нідерландському податковому праві?|ду ю хепен ту ноу е ґуд екаунтент ху із фемільє віт датч текс лов
-We should definitely continue this conversation over lunch, if you have the time.|Нам неодмінно треба продовжити цю розмову за обідом, якщо маєте час.|ві шуд дефінітлі кентіню зіс конверсейшен оувер ланч іф ю хев зе тайм
-Our industry is changing so fast that it's hard to plan beyond a year.|Наша галузь змінюється так швидко, що важко планувати довше ніж на рік.|ауер індастрі із чейнджінґ соу фаст зет ітс хард ту плен біонд е йір
-I'll send you the details later today, and we can take it from there.|Надішлю вам подробиці сьогодні пізніше, а далі вирішимо.|айл сенд ю зе дітейлз лейтер тудей енд ві кен тейк іт фром зер
-## Група: Persuading and gentle pressure — переконання і м'який тиск
-I know it sounds risky, but trust me, you'll regret it if you don't try.|Знаю, це звучить ризиковано, але повір, ти пошкодуєш, якщо не спробуєш.|ай ноу іт саундз рискі бат траст мі юл ріґрет іт іф ю доунт трай
-I'm not trying to pressure you, but the offer expires on Friday.|Я не хочу тиснути на тебе, але пропозиція діє лише до п'ятниці.|айм нот трайїнґ ту прешер ю бат зі офер ікспайєз он фрайдей
-You owe it to yourself to at least find out what your options are.|Ти винен собі принаймні з'ясувати, які в тебе є варіанти.|ю оу іт ту йорселф ту ет ліст файнд аут вот йор опшенз а
-I can't force you, but I genuinely believe this is the right move for you.|Я не можу тебе змушувати, але щиро вірю, що це правильний крок для тебе.|ай кент форс ю бат ай дженьюінлі білів зіс із зе райт мув фор ю
-I'd hate to see you miss out on this just because you're being cautious.|Мені б не хотілося, щоб ти це пропустив лише через надмірну обережність.|айд хейт ту сі ю міс аут он зіс джаст бікоз юа біїнґ кошес
-Believe me, I've been exactly where you are, and I know how scary it feels.|Повір, я була саме там, де ти зараз, і знаю, як це страшно.|білів мі айв бін іґзектлі веа ю а енд ай ноу хау скері іт філз
-Do me a favour and just think it over for a couple of days.|Зроби мені послугу й просто обміркуй це кілька днів.|ду мі е фейвер енд джаст сінк іт оувер фор е кепл ов дейз
-I understand your doubts, yet I'm convinced the advantages far outweigh the risks.|Розумію твої сумніви, але переконаний, що переваги значно перевищують ризики.|ай андерстенд йор даутс єт айм кенвінст зі едвентіджіз фар аутвей зе ріскс
-Look, nobody's saying it'll be easy, but it will absolutely be worth it.|Слухай, ніхто не каже, що буде легко, але воно абсолютно того варте.|лук ноубоді'з сейїнґ іт'л бі ізі бат іт віл абсолютлі бі ворс іт
-It wouldn't kill you to apologise first; sometimes that's all it takes.|Не помреш, якщо перепросиш першим: іноді цього достатньо.|іт вудент кіл ю ту епологайз ферст самтаймз зетс ол іт тейкс
-Admit it, you'd feel much lighter if you finally said what's on your mind.|Визнай, тобі стало б набагато легше, якби ти нарешті сказав, що думаєш.|едміт іт юд філ мач лайтер іф ю файналі сед вотс он йор майнд
-Take it from someone who's made the same mistake: don't wait until it's too late.|Повір комусь, хто припустився тієї самої помилки: не чекай, поки стане запізно.|тейк іт фром самван ху'з мейд зе сейм містейк доунт вейт антіл ітс ту лейт
-Once you've seen it with your own eyes, I think you'll understand why I insisted.|Коли побачиш на власні очі, гадаю, ти зрозумієш, чому я наполягав.|ванс юв сін іт віт йор оун айз ай сінк юл андерстенд вай ай інсістід
-## Група: We ended up… — розповіді про подорожі
-Our flight got cancelled, so we ended up taking a night bus across half of Poland.|Наш рейс скасували, тож ми поїхали нічним автобусом через півПольщі.|ауер флайт ґот кенселд соу ві ендід ап тейкінґ е найт бас екрос хаф ов поулнд
-I'd booked what looked like a lovely seaside hotel, but it was next to a motorway.|Я забронювала, як мені здавалося, чудовий готель біля моря, а він стояв просто біля траси.|айд букт вот лукт лайк е лавлі сісайд хоутел бат іт воз некст ту е моутевей
-The locals were so welcoming that we ended up staying a week longer than planned.|Місцеві були такі привітні, що ми залишилися на тиждень довше, ніж планували.|зе лоукелз вер соу велкамінґ зет ві ендід ап стейїнґ е вік лонґер зен пленд
-We missed our connection in Frankfurt and spent six hours sleeping on the airport floor.|Ми пропустили пересадку у Франкфурті й шість годин спали на підлозі аеропорту.|ві міст ауер кенекшен ін франкфурт енд спент сікс ауез сліпінґ он зі еапорт флор
-After getting caught in a thunderstorm, we were soaked to the skin when we reached the hut.|Потрапивши під грозу, ми дійшли до хатини геть мокрі.|афтер ґетінґ кот ін е сандерсторм ві вер соукт ту зе скін вен ві річт зе хат
-A friendly stranger drove us to the next town, refusing to accept any money.|Привітний незнайомець підвіз нас до наступного міста й не захотів брати жодних грошей.|е френдлі стрейнджер дроув ас ту зе некст таун рифьюзінґ ту ексепт ені мані
-The tour guide spoke so quickly that none of us understood a word he said.|Екскурсовод говорив так швидко, що ніхто з нас не зрозумів ні слова.|зе туа ґайд споук соу квіклі зет нан ов ас андерстуд е верд хі сед
-Our hotel turned out to be a converted prison, which was oddly charming.|Наш готель виявився переробленою в'язницею, що було дивно чарівним.|ауер хоутел терд аут ту бі е кенвертід призен віч воз одлі чармінґ
-Nobody had told us that nearly every shop in the town shuts on Sundays.|Ніхто нам не сказав, що майже всі крамниці в цьому місті в неділю зачинені.|ноубоді хед толд ас зет ніалі еврі шоп ін зе таун шатс он сандейз
-On our last night we sat on the roof, watching the lights of the city.|Останньої ночі ми сиділи на даху й дивилися на вогні міста.|он ауер ласт найт ві сет он зе руф вочінґ зе лайтс ов зе сіті
-The taxi driver took us the long way round, and the fare was astronomical.|Таксист повіз нас довгою дорогою, і вартість поїздки була астрономічною.|зе таксі драйвер тук ас зе лонґ вей раунд енд зе феа воз естрономікел
-Years later, I still smile whenever I think about that ridiculous train ride.|Через роки я досі усміхаюся, коли згадую ту безглузду поїздку потягом.|йірз лейтер ай стіл смайл веневер ай сінк абаут зет рідикьюлес трейн райд
-Her description of the journey made it sound far more dramatic than it was.|Її опис подорожі звучав набагато драматичніше, ніж було насправді.|хе діскрипшен ов зе джерні мейд іт саунд фар мор дреметік зен іт воз
-## Група: whereas / if anything / on the flip side — тонкий контраст
-The salary is lower, but on the flip side, the hours are far more flexible.|Зарплата нижча, але натомість графік набагато гнучкіший.|зе селері із лоуер бат он зе флип сайд зе ауез а фар мор флексібл
-It wasn't a bad trip; if anything, it was better than I'd expected.|Поїздка була непогана, навіть краща, ніж я очікував.|іт вознт е бед тріп іф енісінґ іт воз бетер зен айд ікспектід
-I'd say the old flat was smaller but cosier, whereas the new one feels cold.|Сказав би, що стара квартира була меншою, зате затишнішою, а нова здається холодною.|айд сей зі олд флет воз смолер бат коузіер веарез зе нью ван філз коулд
-Living abroad has its challenges, but it has also made me far more resilient.|Життя за кордоном має свої виклики, але водночас зробило мене значно стійкішою.|лівінґ еброд хез іц челенджіз бат іт хез олсоу мейд мі фар мор різіліент
-The ticket was pricey, yet the concert was easily worth the money.|Квиток був дорогий, проте концерт легко вартував цих грошей.|зе тікіт воз прайсі єт зе консерт воз ізілі ворс зе мані
-Her first novel was a bestseller, whereas her second barely sold a few hundred copies.|Її перший роман став бестселером, а другий ледь розійшовся кількома сотнями примірників.|хе ферст новел воз е бестселер веарез хе секенд беалі соулд е ф'ю хандред копіз
-It's not that I dislike him; I just find him a little exhausting.|Річ не в тому, що він мені не подобається, просто він мене трохи виснажує.|іт'с нот зет ай дислайк хім ай джаст файнд хім е літл іґзостінґ
-It looked easy on paper, but in practice it turned out to be quite tricky.|На папері це виглядало легко, але на практиці виявилося досить складно.|іт лукт ізі он пейпер бат ін пректіс іт терд аут ту бі кваєт трікі
-She seemed shy at first; in fact, she turned out to be the loudest person in the room.|Спочатку вона здавалася сором'язливою, а насправді виявилася найгаласливішою людиною в кімнаті.|ші сімд шай ет ферст ін факт ші терд аут ту бі зе лаудест персен ін зе рум
-I haven't lost interest; if anything, I'm more curious about it than ever.|Я не втратив інтерес, навпаки, мені тепер цікавіше, ніж будь-коли.|ай хевент лост інтрест іф енісінґ айм мор кьюріес абаут іт зен евер
-Dutch bread is fine, but I'd still trade it for proper rye bread.|Нідерландський хліб непоганий, але я б усе одно проміняв його на справжній житній.|датч бред із файн бат айд стіл трейд іт фор проупер рай бред
-Not that I mind, but it would have been nice to be asked first.|Не те щоб я заперечував, але було б приємно, якби спершу запитали.|нот зет ай майнд бат іт вуд хев бін найс ту бі аскт ферст
-Having been warned about the Dutch weather, I still left my umbrella at home.|Хоч мене й попереджали про нідерландську погоду, я все одно залишив парасольку вдома.|хевінґ бін вонд абаут зе датч везер ай стіл лефт май амбрела ет хоум
-## Група: I was wondering if… / Would it be possible to… — дуже ввічливе прохання
-I was wondering whether we could push our meeting back by about half an hour.|Чи не могли б ми відсунути нашу зустріч приблизно на пів години?|ай воз вандерінґ везер ві куд пуш ауер мітінґ бек бай абаут гаф ен ауер
-Would it be at all possible to extend the deadline until the beginning of next week?|Чи було б узагалі можливо продовжити дедлайн до початку наступного тижня?|вуд іт бі ет ол посібл ту іксстенд зе дедлайн антіл зе біґінінґ ов некст вік
-Would you mind terribly if I stepped out for a few minutes to take this call?|Ви не будете дуже проти, якщо я вийду на кілька хвилин, щоб відповісти на цей дзвінок?|вуд ю майнд терібли іф ай степт аут фор а фйю мінітс ту тейк зіс кол
-Would you be open to rescheduling our one-to-one to later in the week, perhaps?|Чи не були б ви не проти перенести нашу індивідуальну зустріч на пізніше цього тижня?|вуд ю бі оупен ту ріскеджулінґ ауер уан ту уан ту лейтер ін зе вік перхепс
-I'm sorry to trouble you, but would you happen to know who's handling the invoices?|Вибачте за клопіт, але ви, може, знаєте, хто займається рахунками-фактурами?|айм сорі ту трабл ю бат вуд ю хепен ту ноу хуз хендлінґ зі інвойсіз
-If it's not too much trouble, could you let me know by the end of the day?|Якщо це не завдасть забагато клопоту, чи могли б ви дати мені знати до кінця дня?|іф ітс нот ту мач трабл куд ю лет мі ноу бай зі енд ов зе дей
-I was hoping we might be able to find a time that suits everybody on the team.|Я сподівався, що ми зможемо знайти час, який підійде всім у команді.|ай воз хоупінґ ві майт бі ейбл ту файнд а тайм зет сутс еврібоді он зе тім
-Would you be willing to mentor a new colleague for the first couple of months?|Чи погодилися б ви наставляти нового колегу перші пару місяців?|вуд ю бі вілінґ ту ментор а нью колііґ фор зе ферст капл ов мансс
-It would really help me if you could send the documents in a single PDF file.|Мені дуже допомогло б, якби ви надіслали документи одним PDF-файлом.|іт вуд ріалі хелп мі іф ю куд сенд зе докьюментс ін а сінґл пі ді еф файл
-I'd rather not commit to anything just yet, if that's all right with you.|Я б волів поки що ні до чого не зобов'язуватися, якщо ви не проти.|айд разер нот комміт ту енісінґ джаст єт іф зетс ол райт віз ю
-Would you mind if I borrowed your charger for a second? Mine's completely dead.|Ти не проти, якщо я на секунду позичу твою зарядку? Моя повністю розрядилася.|вуд ю майнд іф ай бороуд йор чаржер фор а секенд майнз комплітлі дед
-I'm afraid I'll have to ask you to move your bike, as it's blocking the entrance.|Боюся, мушу попросити вас прибрати велосипед, бо він блокує вхід.|айм афрейд айл хев ту аск ю ту мув йор байк ез ітс блокінґ зі ентренс
-If you wouldn't mind, I'd prefer to discuss this in private rather than in front of everyone.|Якщо ви не проти, я б волів обговорити це наодинці, а не при всіх.|іф ю вудент майнд айд пріфер ту діскас зіс ін прайвіт разер зен ін франт ов евріван
-Would you be able to give me a bit more notice next time, if at all possible?|Чи могли б ви наступного разу попередити мене трохи раніше, якщо це взагалі можливо?|вуд ю бі ейбл ту ґів мі а біт мор ноутіс некст тайм іф ет ол посібл
-## Група: Обережне висловлення думки (I'm not entirely convinced…, It seems to me…)
-It seems to me that we're rushing into this without really thinking about the consequences.|Мені здається, що ми поспішаємо з цим, по-справжньому не обдумавши наслідків.|іт сімз ту мі зет вір рашінґ інту зіс візаут ріалі сінкінґ абаут зе консіквенсіз
-Frankly, I find it hard to believe that the new policy will make any real difference.|Відверто кажучи, мені важко повірити, що нова політика щось реально змінить.|френклі ай файнд іт хард ту білів зет зе нью поліси віл мейк ені ріел діфренс
-As far as I can tell, the problem isn't the software itself but how we use it.|Наскільки я можу судити, проблема не в самій програмі, а в тому, як ми нею користуємося.|ез фар ез ай кен тел зе проблем ізент зе софтвер ітсельф бат хау ві юз іт
-Personally, I'd argue that flexibility is far more valuable than a higher salary at this stage.|Особисто я б стверджував, що гнучкість набагато цінніша за вищу зарплату на цьому етапі.|персенлі айд аргю зет флексібіліті із фар мор вэльюбл зен а хайер селері ет зіс стейдж
-I'd be inclined to wait and see how things develop before making any big commitments.|Я б схилявся до того, щоб зачекати й подивитися, як розвиватимуться події, перш ніж брати великі зобов'язання.|айд бі інклайнд ту вейт енд сі хау сінґз дівелеп біфор мейкінґ ені біґ комітментс
-On the whole, I think the changes have been positive, even if they were painful.|Загалом я вважаю, що зміни були позитивними, навіть якщо були болючими.|он зе хоул ай сінк зе чейнджіз хев бін позітів івн іф зей вер пейнфул
-It depends on what you mean by success, to be honest, and who's measuring it.|Чесно кажучи, це залежить від того, що ви розумієте під успіхом і хто його вимірює.|іт дипендз он ват ю мін бай сексес ту бі онест енд хуз межерінґ іт
-I'm sort of torn, really, because both options have their pros and cons.|Я, чесно кажучи, розриваюся, бо в обох варіантів є свої плюси й мінуси.|айм сорт ов торн ріалі бікоз боус опшнз хев зер проуз енд конз
-I used to believe that hard work alone guaranteed success, but I'm not so sure now.|Раніше я вірив, що лише наполеглива праця гарантує успіх, але тепер не так певен.|ай юзд ту білів зет хард верк алоун ґерентід сексес бат айм нот соу шор нау
-I'd have thought it was obvious that we'd need approval before spending that much.|Я думав, що очевидно: перед такими витратами потрібне погодження.|айд хев сот іт воз обвіес зет від нід апрувл біфор спендінґ зет мач
-I'm genuinely curious why you think the older system was any better than this one.|Мені щиро цікаво, чому ви вважаєте, що стара система була кращою за цю.|айм дженьюінлі кьюріес вай ю сінк зі олдер сістем воз ені бетер зен зіс уан
-Speaking for myself, I'd rather have a smaller team that actually communicates well.|Якщо говорити за себе, я б волів меншу команду, яка справді добре спілкується.|спікінґ фор майсельф айд разер хев а смолер тім зет екчуалі комьюнікейтс вел
-Generally speaking, people respond better to praise than to criticism, even when it's constructive.|Загалом люди краще реагують на похвалу, ніж на критику, навіть конструктивну.|дженерелі спікінґ піпл ріспонд бетер ту прейз зен ту крітісізм івн вен ітс кенстраптів
-## Група: Критичний відгук ввічливо (One thing that could be improved…)
-The presentation was solid overall, but the middle section could be tightened up a little.|Презентація загалом була міцною, але середню частину можна трохи скоротити.|зе презентейшн воз солід оверол бат зе мідл секшн куд бі тайтенд ап а літл
-I think it would be stronger if you led with the main result rather than the background.|Мені здається, було б сильніше, якби ти почав з головного результату, а не з передісторії.|ай сінк іт вуд бі стронґер іф ю лед віз зе мейн ріналт разер зен зе бекграунд
-Your email came across as a bit abrupt, though I'm sure you didn't mean it that way.|Твій лист прозвучав трохи різко, хоча я певен, що ти не хотів так.|йор імейл кейм акрос ез а біт абрапт зоу айм шор ю діднт мін іт зет вей
-What I'd suggest is breaking the report into shorter sections so it's easier to skim through.|Я б запропонував розбити звіт на коротші розділи, щоб його було легше проглянути.|ват айд седжест із брейкінґ зе ріпорт інту шортер секшнз соу ітс ізіер ту скім сру
-It's not that your work is bad; it's just that it doesn't quite meet the brief yet.|Річ не в тім, що твоя робота погана; вона просто ще не зовсім відповідає завданню.|ітс нот зет йор верк із бед ітс джаст зет іт дазент кваєт міт зе бріф єт
-You've clearly put a lot of effort into this, but the structure still needs some work.|Видно, що ти доклав багато зусиль, але структура ще потребує доопрацювання.|юв клірлі пут а лот ов ефорт інту зіс бат зе страктчер стіл нідз сам верк
-Something that might help is agreeing on clear priorities at the start of every week.|Допомогти могло б те, щоб на початку кожного тижня погоджувати чіткі пріоритети.|самсінґ зет майт хелп із аґрінґ он клір праіорітіз ет зе старт ов еврі вік
-The idea is great, but I'm not sure the execution lives up to its potential yet.|Ідея чудова, але не певен, що виконання вже відповідає її потенціалу.|зі айдіа із ґрейт бат айм нот шор зі ексекьюшн лівз ап ту ітс потеншл єт
-It would be great if you could flag problems earlier, so we can fix them together.|Було б чудово, якби ти повідомляв про проблеми раніше, і ми разом їх виправляли.|іт вуд бі ґрейт іф ю куд флеґ проблемз ерліер соу ві кен фікс зем тугезер
-You handled the difficult customer really well, though you could have set a firmer boundary earlier.|Ти дуже добре впорався зі складним клієнтом, хоча міг би раніше встановити чіткішу межу.|ю хендлд зе діфікелт кастомер ріалі вел зоу ю куд хев сет а фермер баундрі ерліер
-To be constructive, I'd focus less on the problems and more on what we can change.|Щоб було конструктивно, я б менше зосереджувався на проблемах, а більше на тому, що можна змінити.|ту бі кенстраптів айд фоукус лес он зе проблемз енд мор он ват ві кен чейндж
-Your instincts were right, but the way you delivered the message made people defensive.|Твоя інтуїція була слушною, але спосіб, яким ти передав повідомлення, змусив людей захищатися.|йор інстінктс вер райт бат зе вей ю делівед зе месідж мейд піпл діфенсів
-I'm glad you asked, because there's one habit I think is holding you back at work.|Радий, що ти запитав, бо є одна звичка, яка, на мою думку, заважає тобі на роботі.|айм глед ю аскт бікоз зерз уан хебіт ай сінк із холдінґ ю бек ет верк
-You made a strong start, but I lost the thread somewhere around the third paragraph.|Ти добре почав, але десь на третьому абзаці я втратив нитку.|ю мейд а стронґ старт бат ай лост зе сред самвер ераунд зе серд параґраф
-## Група: Складні сполучники й лінкери (That said, Even so, Admittedly, Whereas…)
-The prices have gone up; that said, the quality is still better than anywhere else.|Ціни зросли, але, попри це, якість усе ще краща, ніж будь-де.|зе прайсіз хев ґон ап зет сед зе кволіті із стіл бетер зен енівер елс
-Admittedly, I didn't read the whole contract, but the key points seemed pretty standard.|Зізнаюся, я не прочитав увесь договір, але ключові пункти здавалися цілком стандартними.|едмітідлі ай діднт рід зе хоул контракт бат зе кі пойнтс сімд приті стендерд
-We didn't plan ahead; as a result, we ended up paying far more than necessary.|Ми не планували наперед, і в результаті заплатили набагато більше, ніж було потрібно.|ві діднт плен ахед ез а різалт ві ендід ап пейінґ фар мор зен несесері
-Not only did she apologise, but she also offered to cover the cost of the repairs.|Вона не лише вибачилася, а й запропонувала покрити витрати на ремонт.|нот оунлі дід ши апололайз бат ши олсо офед ту кавер зе кост ов зе ріпеарз
-As long as you're upfront about the costs, I don't mind how long it takes.|Поки ви відверті щодо витрат, мені байдуже, скільки це триватиме.|ез лонґ ез юр апфрант абаут зе костс ай доунт майнд хау лонґ іт тейкс
-Unless something changes soon, I'm afraid we'll have to look for another supplier.|Якщо щось швидко не зміниться, боюся, нам доведеться шукати іншого постачальника.|анлес самсінґ чейнджіз сун айм афрейд віл хев ту лук фор ензер сапляєр
-Rather than complaining, why don't we put together a proper proposal and take it to management?|Замість скаржитися, чому б нам не скласти нормальну пропозицію і не віднести її керівництву?|разер зен комплейнінґ вай доунт ві пут тугезер а пропер препоузл енд тейк іт ту менеджмент
-Be that as it may, we still need to decide who's going to tell her.|Як би там не було, нам усе одно треба вирішити, хто їй скаже.|бі зет ез іт мей ві стіл нід ту дісайд хуз ґоуінґ ту тел хер
-On the one hand, I'd love the extra responsibility; on the other, I'm already stretched thin.|З одного боку, я б хотів більше відповідальності, з іншого — я вже й так перевантажений.|он зе уан хенд айд лав зі екстра ріспонсібіліті он зі азер айм олреді стречт син
-He means well; nevertheless, his comments often come across as slightly condescending.|Він має добрі наміри, проте його коментарі часто звучать трохи зверхньо.|хі мінз вел невезелес хіз коментс офн кам акрос ез слайтлі кондісендінґ
-All things considered, I think we handled the situation as sensibly as we could.|З огляду на все, гадаю, ми повелися в цій ситуації настільки розумно, наскільки могли.|ол сінґз консідерд ай сінк ві хендлд зе сітюейшн ез сенсіблі ез ві куд
-Whichever way you look at it, the deadline is unrealistic given our current resources.|Як на це не дивись, дедлайн нереалістичний, зважаючи на наші нинішні ресурси.|вічевер вей ю лук ет іт зе дедлайн із анріалістік ґівн ауер каррент рісорсіз
-Either way, we should let the team know before the rumours start spreading around the office.|У будь-якому разі нам варто повідомити команду, поки чутки не поширилися офісом.|айзер вей ві шуд лет зе тім ноу біфор зе румерз старт спредінґ ераунд зі офіс
-In the meantime, could you hold off on signing anything until we've had a proper talk?|А поки що, чи могли б ви нічого не підписувати, доки ми нормально не поговоримо?|ін зе мінтайм куд ю холд оф он сайнінґ енісінґ антіл вів хед а пропер ток
-## Група: I've been trying to… / I've been meaning to… — теперішній перфектний тривалий
-I've been trying to put a bit of money aside every month, but something always comes up.|Я намагаюся щомісяця відкладати трохи грошей, але завжди щось трапляється.|айв бін трайінґ ту пут а біт ов мані асайд еврі манс бат самсінґ олвейз камз ап
-We've been going through our bank statements to see where all the money actually disappears.|Ми переглядаємо виписки з банку, щоб побачити, куди насправді зникають усі гроші.|вів бін ґоуінґ сру ауер бенк стейтментс ту сі веер ол зе мані екчуалі дісапірз
-My partner and I have been splitting the rent fifty-fifty ever since we moved in together.|Ми з партнером ділимо оренду навпіл відтоді, як почали жити разом.|май партнер енд ай хев бін спліттінґ зе рент фіфті фіфті евер сінс ві мувд ін тугезер
-Honestly, I've been avoiding opening my banking app because I know what I'll find there.|Чесно кажучи, я уникаю відкривати банківський застосунок, бо знаю, що там побачу.|онестлі айв бін авойдінґ оупенінґ май бенкінґ еп бікоз ай ноу ват айл файнд зер
-We've been saving up for a deposit on a flat, but house prices keep running away from us.|Ми відкладаємо на перший внесок за квартиру, але ціни на житло постійно від нас тікають.|вів бін сейвінґ ап фор а діпозіт он а флет бат хаус прайсіз кіп ранінґ евей фром ас
-He's been living off his savings for six months now, and they won't last much longer.|Він уже півроку живе за рахунок заощаджень, і їх надовго не вистачить.|хіз бін лівінґ оф хіз сейвінґз фор сікс мансс нау енд зей воунт ласт мач лонґер
-The landlord has been raising the rent every year, and honestly, I've had enough of it.|Орендодавець підвищує орендну плату щороку, і, чесно кажучи, мені цього вже досить.|зе ленлорд хез бін рейзінґ зе рент еврі єр енд онестлі айв хед інаф ов іт
-I've been paying way too much for subscriptions I barely use, so I'm clearing them out.|Я переплачував за підписки, якими майже не користуюся, тож чищу їх.|айв бін пейінґ вей ту мач фор сабскріпшнз ай беерлі юз соу айм клірінґ зем аут
-I've been telling myself I'll start investing once things settle down, but they never do.|Я постійно кажу собі, що почну інвестувати, коли все владнається, але цього ніколи не буває.|айв бін теллінґ майсельф айл старт інвестінґ ванс сінґз сетл даун бат зей невер ду
-I've been thinking about asking my employer whether they'd cover part of my train commute.|Я думаю запитати роботодавця, чи не покриє він частину моїх витрат на проїзд поїздом.|айв бін сінкінґ абаут аскінґ май емплойер везер зейд кавер парт ов май трейн комьют
-I've been double-checking every bill since that mistake with the water company last spring.|Я перевіряю кожен рахунок двічі відтоді, як минулої весни сталася помилка з водоканалом.|айв бін дабл чекінґ еврі бил сінс зет містейк віз зе вотер кампані ласт спрінґ
-I've been getting by on a pretty tight budget, but I'm not complaining.|Я перебиваюся досить скромним бюджетом, але не скаржуся.|айв бін ґеттінґ бай он а приті тайт баджет бат айм нот комплейнінґ
-We've been arguing about money a lot lately, and I think it's time to be more open.|Останнім часом ми часто сперечаємося через гроші, і думаю, пора бути відвертішими.|вів бін аргьюїнґ абаут мані а лот лейтлі енд ай сінк ітс тайм ту бі мор оупен
-I've been trying not to dip into my emergency fund unless it's genuinely unavoidable.|Я намагаюся не чіпати резервний фонд, якщо це справді не неминуче.|айв бін трайінґ нот ту діп інту май імердженсі фанд анлес ітс дженьюінлі анавойдабл
-## Група: If I were you, I'd… / You might want to… — поради та гіпотетичні ситуації
-If I were you, I'd read the small print before signing anything with that company.|Якби я був тобою, я б прочитав дрібний шрифт, перш ніж щось підписувати з тією компанією.|іф ай вер ю айд рід зе смол принт біфор сайнінґ енісінґ віз зет кампані
-You might want to set up a standing order so the rent never gets paid late.|Тобі, мабуть, варто налаштувати постійне доручення, щоб оренда ніколи не сплачувалася із запізненням.|ю майт вонт ту сет ап а стендінґ ордер соу зе рент невер ґетс пейд лейт
-Had I known the interest was so high, I would never have signed that agreement.|Якби я знав, що відсотки такі високі, я б ніколи не підписав ту угоду.|хед ай ноун зі інтрест воз соу хай ай вуд невер хев сайнд зет аґрімент
-If it were up to me, I'd put the bonus straight into savings and forget about it.|Якби це залежало від мене, я б одразу поклав премію на заощадження і забув про неї.|іф іт вер ап ту мі айд пут зе боунес стрейт інту сейвінґз енд форґет абаут іт
-I wouldn't rush into buying a house just because everyone around you seems to be doing it.|Я б не поспішав купувати будинок лише тому, що, здається, так роблять усі навколо.|ай вудент раш інту байінґ а хаус джаст бікоз евріван ераунд ю сімз ту бі дуїнґ іт
-Supposing you lost your job tomorrow, how many months could you realistically get by?|Припустімо, ти завтра втратив роботу: скільки місяців ти реально протягнув би?|сапоузінґ ю лост йор джоб томороу хау мені мансс куд ю ріелістіклі ґет бай
-You could try negotiating with your landlord; the worst he can say is no.|Можна спробувати домовитися з орендодавцем; найгірше, що він може сказати, — ні.|ю куд трай неґоушіейтінґ віз йор ленлорд зе ворст хі кен сей із ноу
-If you'd rather not pay in cash, you can always ask whether they accept cards.|Якщо ти не хочеш платити готівкою, завжди можна запитати, чи приймають вони картки.|іф юд разер нот пей ін кеш ю кен олвейз аск везер зей аксепт кардз
-It would probably pay off in the long run to invest in a decent winter coat.|Мабуть, з часом окупилося б вкластися в якісне зимове пальто.|іт вуд пробабли пей оф ін зе лонґ ран ту інвест ін а дісент вінтер коут
-I'd double-check whether the gemeente offers any financial support before paying for everything yourself.|Я б перевірив, чи муніципалітет пропонує фінансову підтримку, перш ніж усе оплачувати самому.|айд дабл чек везер зе хемейнте оферз ені файненшл сапорт біфор пейінґ фор еврісінґ юрсельф
-You might as well use the discount code while it's still valid; it's free money.|Можна й скористатися промокодом, поки він діє; це ж безкоштовні гроші.|ю майт ез вел юз зе дискаунт коуд вайл ітс стіл велід ітс фрі мані
-It could be worth asking whether the price includes delivery, installation and removal of the old appliance.|Можливо, варто запитати, чи ціна включає доставку, монтаж і вивезення старого приладу.|іт куд бі верс аскінґ везер зе прайс інклудз делівері інстолейшн енд рімувл ов зі олд апляєнс
-Should you run into trouble with the payments, call them early rather than ignoring the letters.|Якщо в тебе виникнуть проблеми з платежами, телефонуй їм заздалегідь, а не ігноруй листи.|шуд ю ран інту трабл віз зе пейментс кол зем ерлі разер зен ігноринґ зе летерз
-You'd probably regret it if you cashed out everything now just because the market dipped.|Ти, мабуть, пошкодував би, якби зараз вивів усе лише через те, що ринок просів.|юд пробабли ріґрет іт іф ю кешт аут еврісінґ нау джаст бікоз зе маркіт діпт
-## Група: Складні іменникові групи (The amount we pay…, The sheer number of…)
-What worries me most is the lack of any real safety net if something goes wrong.|Найбільше мене непокоїть відсутність будь-якої справжньої подушки безпеки, якщо щось піде не так.|ват вориз мі моуст із зе лек ов ені ріел сейфті нет іф самсінґ ґоуз ронґ
-The difference between what we earn and what we actually keep is frustrating, to say the least.|Різниця між тим, що ми заробляємо, і тим, що справді залишається, м'яко кажучи, засмучує.|зе діфренс бітвін ват ві ерн енд ват ві екчуалі кіп із фрастрейтінґ ту сей зе ліст
-Having a decent emergency fund is the single biggest thing that reduces my financial stress.|Наявність пристойного резервного фонду — єдине, що найбільше знижує мій фінансовий стрес.|хевінґ а дісент імердженсі фанд із зе сінґл біґест сінґ зет рідьюсіз май файненшл стрес
-My biggest regret is not starting a small pension plan back in my twenties.|Моє найбільше жаління — що я не почав невеликий пенсійний план ще у двадцять із чимось.|май біґест ріґрет із нот стартінґ а смол пеншн плен бек ін май твентіз
-It's a once-in-a-lifetime opportunity, but the upfront costs are far beyond what we can handle.|Це можливість, яка трапляється раз у житті, але початкові витрати значно перевищують наші можливості.|ітс а уанс ін а лайфтайм опортьюніті бат зі апфрант костс ар фар біонд ват ві кен хендл
-A reasonably priced, second-hand bike with decent locks is all most people really need here.|Вживаний велосипед за розумну ціну з добрими замками — це все, що тут більшості справді потрібно.|а різнабли прайсд секенд хенд байк віз дісент локс із ол моуст піпл ріалі нід хір
-The fact that I never learned how money works at school still baffles me.|Те, що в школі мене ніколи не вчили, як працюють гроші, досі мене дивує.|зе факт зет ай невер лернд хау мані верікс ет скул стіл бафлз мі
-The main reason I switched banks was the terrible customer service, not the fees.|Головна причина, чому я змінив банк, — жахливе обслуговування клієнтів, а не комісії.|зе мейн різн ай світчт бенкс воз зе терібл кастомер сервіс нот зе фіз
-The whole process of getting a mortgage in this country is more complicated than I expected.|Увесь процес отримання іпотеки в цій країні складніший, ніж я очікував.|зе хоул проусес ов ґеттінґ а моргідж ін зіс кантрі із мор комплікейтід зен ай ікспектід
-The part-time job I took last year ended up paying off in more ways than one.|Підробіток, який я взяв торік, у підсумку окупився не лише грошима.|зе парт тайм джоб ай тук ласт єр ендід ап пейінґ оф ін мор вейз зен уан
-The deposit we paid to the previous landlord took almost three months to come back.|Заставу, яку ми заплатили попередньому орендодавцю, повертали майже три місяці.|зе діпозіт ві пейд ту зе прівіас ленлорд тук олмоуст срі мансс ту кам бек
-My dad's old-fashioned attitude towards debt has shaped the way I think about borrowing.|Старомодне ставлення мого тата до боргів сформувало мій погляд на позики.|май дедз оулд фешнд етитьюд тордз дет хез шейпт зе вей ай сінк абаут борроуїнґ
-The best financial advice I ever received was to pay myself first, before anyone else.|Найкраща фінансова порада, яку я коли-небудь отримував, — спершу платити собі, перш ніж будь-кому іншому.|зе бест файненшл едвайс ай евер рісівд воз ту пей майсельф ферст біфор енівані елс
-The rule of thumb I follow is to keep housing costs below a third of my income.|Правило, якого я дотримуюся: витрати на житло мають бути нижче третини мого доходу.|зе рул ов сам ай фолоу із ту кіп хаузінґ костс білоу а серд ов май інком
-## Група: Ідіоми про гроші та еліптичні фрази (It won't break the bank, Not that…)
-We can't afford to go out every weekend; we'd soon be completely broke.|Ми не можемо дозволити собі виходити щовихідних; ми б швидко лишилися без копійки.|ві кент афорд ту ґоу аут еврі вікенд від сун бі комплітлі броук
-I'm trying to cut back on takeaways; they were quietly draining my account.|Я намагаюся скоротити замовлення їжі на винос; вони тихо витягували гроші з мого рахунку.|айм трайінґ ту кат бек он тейквейз зей вер квайетлі дрейнінґ май акаунт
-I'm good for it, I promise; I'll transfer the money as soon as I get paid.|Я поверну, обіцяю; переведу гроші, щойно отримаю зарплату.|айм ґуд фор іт ай промис айл трансфер зе мані ез сун ез ай ґет пейд
-Don't quote me on this, but I think the tax refund should arrive by the end of March.|Не цитуй мене, але думаю, податкове відшкодування має надійти до кінця березня.|доунт кьюот мі он зіс бат ай сінк зе текс рифанд шуд аравйв бай зі енд ов марч
-I'd love to buy a place of our own someday, but it feels like a pipe dream.|Я б хотів колись купити власне житло, але це схоже на нездійсненну мрію.|айд лав ту бай а плейс ов ауер оун самдей бат іт філз лайк а пайп дрім
-It's a false economy, really; the cheaper one will fall apart within a year.|Насправді це хибна економія: дешевший розвалиться за рік.|ітс а фолс ікономі ріалі зе чіпер уан віл фол апарт візін а єр
-Shall we split it, or would you rather I get this round and you get the next?|Розділимо, чи, може, цього разу плачу я, а наступного — ти?|шел ві спліт іт ор вуд ю разер ай ґет зіс раунд енд ю ґет зе некст
-Not that I'm complaining about the salary; it's more that the hours are brutal.|Не те щоб я скаржився на зарплату; радше години роботи нестерпні.|нот зет айм комплейнінґ абаут зе селері ітс мор зет зі аурз ар брутл
-We'd better keep an eye on our spending, or we'll be eating pasta all month.|Нам краще стежити за витратами, інакше ми цілий місяць їстимемо макарони.|від бетер кіп ен ай он ауер спендінґ ор віл бі ітінґ паста ол манс
-I know it's a splurge, but I've worked hard this year and I think I deserve it.|Знаю, це розкіш, але я цього року важко працював і думаю, що заслужив це.|ай ноу ітс а сплердж бат айв верькт хард зіс єр енд ай сінк ай дізерв іт
-We've been living hand to mouth for ages, and honestly, I'm sick of it.|Ми вже цілу вічність живемо від зарплати до зарплати, і, чесно, мені це набридло.|вів бін лівінґ хенд ту маус фор ейджіз енд онестлі айм сік ов іт
-I've got a bit put by, but nowhere near enough to cover a major repair.|У мене є трохи відкладеного, але далеко не достатньо, щоб покрити серйозний ремонт.|айв ґот а біт пут бай бат ноувер ніер інаф ту кавер а мейджор ріпер
-It's pricey, but it should last for years, so it'll pay for itself eventually.|Це дорого, але має прослужити роками, тож колись воно окупиться.|ітс прайсі бат іт шуд ласт фор єрз соу ітл пей фор ітсельф івенчуалі
-We're not in a position to lend money right now, much as we'd like to.|Зараз ми не в змозі позичати гроші, хоч як би нам цього хотілося.|вір нот ін а позішн ту ленд мані райт нау мач ез від лайк ту
-## Група: I feel… when you… — висловлювати почуття від першої особи
-It makes me feel invisible when you make plans without even mentioning them to me first.|Я почуваюся невидимим, коли ти будуєш плани, навіть не згадавши про них мені.|іт мейкс мі філ інвізібл вен ю мейк пленз візаут івн меншнінґ зем ту мі ферст
-I feel like we've been drifting apart lately, and I'd really like to understand why.|Мені здається, ми останнім часом віддаляємося, і я дуже хотів би зрозуміти чому.|ай філ лайк вів бін дріфтінґ апарт лейтлі енд айд ріалі лайк ту андерстенд вай
-I often feel like I'm the only one making an effort to keep this relationship going.|Мені часто здається, що лише я докладаю зусиль, щоб ці стосунки тривали.|ай офн філ лайк айм зі оунлі уан мейкінґ ен ефорт ту кіп зіс рілейшншіп ґоуїнґ
-I'm not trying to start an argument; I just need to say how this made me feel.|Я не намагаюся посваритися; мені просто треба сказати, що я через це відчув.|айм нот трайінґ ту старт ен аргьюмент ай джаст нід ту сей хау зіс мейд мі філ
-It meant a lot to me that you stayed up with me when I was so stressed.|Для мене багато означало, що ти не спав зі мною, коли я так нервував.|іт мент а лот ту мі зет ю стейд ап віз мі вен ай воз соу стрест
-I'd feel a lot more secure if we could talk about our plans for the future.|Я почувався б набагато впевненіше, якби ми могли поговорити про наші плани на майбутнє.|айд філ а лот мор сікьюр іф ві куд ток абаут ауер пленз фор зе фйючер
-It's hard for me to open up, so it means a great deal that you listen.|Мені важко відкриватися, тож дуже багато означає те, що ти слухаєш.|ітс хард фор мі ту оупен ап соу іт мінз а ґрейт діл зет ю лісен
-I get defensive when I feel criticised, and I know that isn't always fair to you.|Я займаю оборону, коли відчуваю критику, і знаю, що це не завжди чесно щодо тебе.|ай ґет діфенсів вен ай філ крітисайзд енд ай ноу зет ізент олвейз фер ту ю
-I'm struggling a bit with how much time you spend with your friends these days.|Мені трохи важко через те, скільки часу ти проводиш зі своїми друзями останнім часом.|айм страґлінґ а біт віз хау мач тайм ю спенд віз йор френдз зіз дейз
-I feel more connected to you when we put our phones away and just talk.|Я відчуваю більший зв'язок із тобою, коли ми відкладаємо телефони й просто розмовляємо.|ай філ мор конектід ту ю вен ві пут ауер фоунз евей енд джаст ток
-It's been weighing on me for a while, and I'd rather get it out in the open.|Це давить на мене вже деякий час, і я б хотів висловити це відкрито.|ітс бін вейїнґ он мі фор а вайл енд айд разер ґет іт аут ін зі оупен
-I appreciate that you're trying, but I still feel like something is missing between us.|Я ціную, що ти стараєшся, але все одно відчуваю, що між нами чогось бракує.|ай апрішіейт зет юр трайінґ бат ай стіл філ лайк самсінґ із місінґ бітвін ас
-I'd like us to be able to disagree without it turning into a huge fight.|Я хотів би, щоб ми могли не погоджуватися, не перетворюючи це на велику сварку.|айд лайк ас ту бі ейбл ту дисаґрі візаут іт тернінґ інту а хьюдж файт
-Thank you for hearing me out; it feels like a weight has been lifted.|Дякую, що вислухав мене; таке відчуття, ніби камінь упав з душі.|сенк ю фор хіерінґ мі аут іт філз лайк а вейт хез бін ліфтід
-## Група: What I'm trying to say is… / I need you to understand that…
-I need you to understand that my silence doesn't mean I don't care about you.|Мені потрібно, щоб ти зрозумів, що моє мовчання не означає, що ти мені байдужий.|ай нід ю ту андерстенд зет май сайленс дазент мін ай доунт кер абаут ю
-What matters to me is that we feel like a team, not like opponents.|Для мене важливо, щоб ми почувалися командою, а не суперниками.|ват метерз ту мі із зет ві філ лайк а тім нот лайк опоунентс
-Where I'm coming from is that I've been burnt before, so I take time to trust.|Моя позиція в тому, що мене вже обпікали, тому мені потрібен час, щоб довіряти.|веер айм камінґ фром із зет айв бін бернт біфор соу ай тейк тайм ту траст
-I think we're both exhausted, which is probably why this conversation keeps going in circles.|Гадаю, ми обоє виснажені, тому ця розмова, мабуть, ходить по колу.|ай сінк вір боус іґзостід віч із пробабли вай зіс конверсейшн кіпс ґоуїнґ ін серклз
-I'm not angry; I'm just disappointed, and honestly, that's much harder to put into words.|Я не злий; я просто розчарований, і, чесно кажучи, це набагато важче виразити словами.|айм нот енґрі айм джаст дисапойнтід енд онестлі зетс мач хардер ту пут інту вердз
-If you could just acknowledge how I feel, that would already mean the world to me.|Якби ти просто визнав, що я відчуваю, для мене це вже було б усім.|іф ю куд джаст акнолідж хау ай філ зет вуд олреді мін зе верлд ту мі
-Please don't take this personally, but I need a bit of time on my own tonight.|Будь ласка, не сприймай це особисто, але мені сьогодні ввечері потрібно трохи часу наодинці.|пліз доунт тейк зіс персенлі бат ай нід а біт ов тайм он май оун тунайт
-What I value most in you is that you're willing to say the hard things.|Що я ціную в тобі найбільше — ти готовий говорити складні речі.|ват ай вэлью моуст ін ю із зет юр вілінґ ту сей зе хард сінґз
-I know I can be a lot sometimes, and I appreciate that you stick around anyway.|Знаю, що іноді я буваю надто, і ціную, що ти все одно поруч.|ай ноу ай кен бі а лот самтаймз енд ай апрішіейт зет ю стік ераунд енівей
-I wish you'd let me in a bit more instead of carrying everything by yourself.|Я хотів би, щоб ти більше підпускав мене, а не ніс усе сам.|ай віш юд лет мі ін а біт мор інстед ов керіїнґ еврісінґ бай юрсельф
-Whatever happens between us, I want us to stay honest and respectful with each other.|Що б між нами не сталося, я хочу, щоб ми залишалися чесними й поважними одне до одного.|ватевер хепенз бітвін ас ай вонт ас ту стей онест енд ріспектфул віз іч азер
-I'm happy to compromise, as long as it doesn't always mean me giving something up.|Я радий іти на компроміс, поки це не означає, що завжди поступаюся лише я.|айм хепі ту компромайз ез лонґ ез іт дазент олвейз мін мі ґівінґ самсінґ ап
-I'm telling you this not to hurt you, but because I think you deserve the truth.|Я кажу це не для того, щоб завдати тобі болю, а тому, що ти заслуговуєш на правду.|айм теллінґ ю зіс нот ту херт ю бат бікоз ай сінк ю дізерв зе трут
-I'm not going anywhere, but I do need us to take this seriously, both of us.|Я нікуди не йду, але мені потрібно, щоб ми обоє поставилися до цього серйозно.|айм нот ґоуїнґ енівер бат ай ду нід ас ту тейк зіс сіріасли боус ов ас
-## Група: I wish I'd… / If only… / I should have… — жаль і «якби»
-Looking back, I should have spoken up much earlier instead of letting resentment build.|Озираючись назад, мені слід було заговорити набагато раніше, а не дозволяти образі накопичуватися.|лукінґ бек ай шуд хев споукн ап мач ерліер інстед ов летінґ різентмент білд
-He wishes he'd handled the breakup more maturely, instead of just disappearing without a word.|Він шкодує, що не повівся зріліше під час розставання, а просто зник без слова.|хі вішіз хід хендлд зе брейкап мор матьюрлі інстед ов джаст дисапірінґ візаут а верд
-If we'd talked things through back then, we probably wouldn't be in this mess now.|Якби ми тоді все обговорили, ми, мабуть, не опинилися б у цій халепі зараз.|іф вів токт сінґз сру бек зен ві пробабли вудент бі ін зіс мес нау
-It's a shame we lost touch; I always thought we'd stay close, whatever happened.|Шкода, що ми втратили зв'язок; я завжди думав, що ми залишимося близькими, що б не сталося.|ітс а шейм ві лост тач ай олвейз сот від стей клоус ватевер хепенд
-Had we been honest with each other from the start, we'd have saved ourselves years of pain.|Якби ми були чесними одне з одним від початку, ми б уберегли себе від років болю.|хед ві бін онест віз іч азер фром зе старт від сейвд аурсельвз єрз ов пейн
-It took me far too long to see that I was the one holding us back.|Мені знадобилося надто багато часу, щоб побачити, що саме я нас стримую.|іт тук мі фар ту лонґ ту сі зет ай воз зе уан холдінґ ас бек
-If it hadn't been for her patience, I don't think we'd have made it through.|Якби не її терпіння, не думаю, що ми б це пережили.|іф іт хедент бін фор хер пейшенс ай доунт сінк від хев мейд іт сру
-She wishes her parents had been more open about their own struggles when she was growing up.|Вона хотіла б, щоб її батьки були відвертішими щодо власних труднощів, коли вона росла.|ші вішіз хер перентс хед бін мор оупен абаут зер оун страґлз вен ші воз ґроуїнґ ап
-Looking back, the warning signs were all there; I just chose not to see them.|Озираючись назад, усі попереджувальні знаки були, я просто вибрав їх не бачити.|лукінґ бек зе вонінґ сайнз вер ол зер ай джаст чоуз нот ту сі зем
-There were so many things I meant to say to him, but the moment passed.|Було так багато речей, які я мав сказати йому, але момент минув.|зер вер соу мені сінґз ай мент ту сей ту хім бат зе моумент паст
-I used to think forgiving someone meant letting them off the hook, but it doesn't.|Раніше я думав, що пробачити означає зняти з когось провину, але це не так.|ай юзд ту сінк фоґівінґ самван мент летінґ зем оф зе хук бат іт дазент
-If you hadn't been there for me back then, I honestly don't know where I'd be.|Якби ти тоді не підтримав мене, я справді не знаю, де б я був.|іф ю хедент бін зер фор мі бек зен ай онестлі доунт ноу веер айд бі
-I think we both did the best we could with what we had back then.|Думаю, ми обоє зробили все, що могли, з тим, що мали тоді.|ай сінк ві боус дід зе бест ві куд віз ват ві хед бек зен
-## Група: It's not that…, it's just that… / заспокоєння, ідіоми про стосунки
-It's not that I don't want to go; it's just that I'm completely drained.|Річ не в тому, що я не хочу йти; я просто повністю виснажений.|ітс нот зет ай доунт вонт ту ґоу ітс джаст зет айм комплітлі дрейнд
-I'll always be there for you, no matter how difficult things get between us.|Я завжди буду поруч, як би складно між нами не ставало.|айл олвейз бі зер фор ю ноу метер хау діфікелт сінґз ґет бітвін ас
-Whatever you decide, I'll support you, even if I don't fully agree with it.|Що б ти не вирішив, я тебе підтримаю, навіть якщо не повністю з цим згоден.|ватевер ю дісайд айл сапорт ю івн іф ай доунт фулі аґрі віз іт
-I'm not going to pretend it doesn't hurt, but I'd rather be honest than pretend.|Я не буду вдавати, що це не боляче, але краще буду чесним, ніж удаватиму.|айм нот ґоуїнґ ту прітенд іт дазент херт бат айд разер бі онест зен прітенд
-Don't get me wrong, I love living with you; I just miss having my own space.|Не зрозумій мене хибно, я люблю жити з тобою; мені просто бракує власного простору.|доунт ґет мі ронґ ай лав лівінґ віз ю ай джаст міс хевінґ май оун спейс
-She and I go back a long way, so we can say things others couldn't.|Ми з нею знайомі давно, тому можемо говорити те, що іншим було б не можна.|ші енд ай ґоу бек а лонґ вей соу ві кен сей сінґз азерз куднт
-We had a rough patch last year, but it brought us closer in the end.|Минулого року в нас був складний період, але зрештою це зблизило нас.|ві хед а раф печ ласт єр бат іт броут ас клоусер ін зі енд
-Honestly, the best relationships I've seen are built on friendship, trust and plenty of humour.|Чесно, найкращі стосунки, які я бачив, будуються на дружбі, довірі та великій дозі гумору.|онестлі зе бест рілейшншіпс айв сін ар білт он френдшіп траст енд пленті ов хьюмер
-They say opposites attract, but in my experience, shared values matter much more.|Кажуть, протилежності притягуються, але з мого досвіду спільні цінності важать значно більше.|зей сей опозітс атракт бат ін май ікспіріенс шерд вэльюз метер мач мор
-We agreed to disagree on that one, and honestly, it's made things much easier.|Ми погодилися не погоджуватися щодо цього, і, чесно, це значно полегшило справи.|ві аґрід ту дисаґрі он зет уан енд онестлі ітс мейд сінґз мач ізіер
-If it's any consolation, I felt exactly the same way when I first moved here.|Якщо це якась втіха, я почувався точнісінько так само, коли вперше сюди переїхав.|іф ітс ені консолейшн ай фелт іґзектлі зе сейм вей вен ай ферст мувд хір
-People change, and relationships have to change with them, or they quietly fall apart.|Люди змінюються, і стосунки мають змінюватися разом із ними, інакше вони тихо руйнуються.|піпл чейндж енд рілейшншіпс хев ту чейндж віз зем ор зей квайетлі фол апарт
-I'd like to think we'd still be friends even if we lived in different countries.|Хочеться вірити, що ми залишилися б друзями, навіть якби жили в різних країнах.|айд лайк ту сінк від стіл бі френдз івн іф ві лівд ін діферент кантріз
-Rest assured, nothing you tell me will go any further than this room.|Будь певен, нічого з того, що ти мені скажеш, не вийде за межі цієї кімнати.|рест ашурд насінґ ю тел мі віл ґоу ені ферзер зен зіс рум
-At the end of the day, what counts is that we chose each other again.|Зрештою, найважливіше — що ми знову вибрали одне одного.|ет зі енд ов зе дей ват каунтс із зет ві чоуз іч азер агейн
-## Група: I've come to realise that… / I've learned that… — особисті висновки
-Over the past year, I've come to see how much my perfectionism was holding me back.|За останній рік я побачив, наскільки мене стримував перфекціонізм.|оувер зе паст єр айв кам ту сі хау мач май перфекшнізм воз холдінґ мі бек
-I've noticed that I do my best thinking after a long walk, away from my screen.|Я помітив, що найкраще думаю після довгої прогулянки, подалі від екрана.|айв ноутіст зет ай ду май бест сінкінґ афтер а лонґ вок евей фром май скрін
-I used to avoid conflict at all costs, but I'm slowly learning to speak up.|Раніше я уникав конфліктів за всяку ціну, але повільно вчуся висловлюватися.|ай юзд ту авойд конфлікт ет ол костс бат айм слоулі лернінґ ту спік ап
-I've gradually come to terms with the fact that some things are simply out of my control.|Я поступово змирився з тим, що деякі речі просто поза моїм контролем.|айв ґраджуалі кам ту термз віз зе факт зет сам сінґз ар сімплі аут ов май контроул
-I've learned the hard way that ignoring stress only makes it come back louder.|Я на гіркому досвіді навчився, що ігнорування стресу лише змушує його повертатися сильніше.|айв лернд зе хард вей зет ігноринґ стрес оунлі мейкс іт кам бек лаудер
-I've become a lot more comfortable with silence, both in conversations and in my own head.|Мені стало набагато комфортніше з тишею — і в розмовах, і у власній голові.|айв бікам а лот мор камфтабл віз сайленс боус ін конверсейшнз енд ін май оун хед
-I've finally stopped apologising for taking up space, and it's made a surprising difference.|Я нарешті перестав вибачатися за те, що займаю місце, і це напрочуд змінило справи.|айв файнлі стопт апололайзінґ фор тейкінґ ап спейс енд ітс мейд а серпрайзінґ діфренс
-I've learned to trust my gut a bit more, even when I can't fully explain why.|Я навчився трохи більше довіряти інтуїції, навіть коли не можу повністю пояснити чому.|айв лернд ту траст май ґат а біт мор івн вен ай кент фулі іксплейн вай
-I've come to accept that I'm not a morning person, and no amount of coffee will change that.|Я змирився з тим, що я не жайворонок, і жодна кількість кави цього не змінить.|айв кам ту аксепт зет айм нот а морнінґ персн енд ноу емаунт ов кофі віл чейндж зет
-Learning Dutch has taught me far more about patience than any course I've ever taken.|Вивчення нідерландської навчило мене терплячості більше, ніж будь-який курс, який я проходив.|лернінґ дач хез тот мі фар мор абаут пейшенс зен ені корс айв евер тейкн
-I used to think confidence was something you were born with, but it's actually built.|Раніше я думав, що впевненість дається від народження, але насправді її будують.|ай юзд ту сінк конфіденс воз самсінґ ю вер борн віз бат ітс екчуалі білт
-I've begun to see that nobody has it all figured out, however confident they look.|Я почав розуміти, що ніхто не має всього з'ясованого, яким би впевненим він не здавався.|айв біґан ту сі зет ноубоді хез іт ол фіґерд аут хауевер конфідент зей лук
-Honestly, the biggest change has been learning to forgive myself for not being perfect.|Чесно, найбільша зміна — навчитися прощати себе за те, що я неідеальний.|онестлі зе біґест чейндж хез бін лернінґ ту фоґів майсельф фор нот біїнґ перфект
-## Група: The more…, the more… / порівняльні конструкції
-The more I practise speaking, the less nervous I feel when I have to talk to strangers.|Чим більше я практикую мовлення, тим менше нервую, коли треба говорити з незнайомцями.|зе мор ай практіс спікінґ зе лес нервес ай філ вен ай хев ту ток ту стрейнджерз
-The harder I push myself, the more likely I am to burn out completely.|Чим більше я себе підганяю, тим імовірніше повністю вигорю.|зе хардер ай пуш майсельф зе мор лайклі ай ем ту берн аут комплітлі
-The longer I put it off, the bigger and scarier the task seems to become.|Чим довше я відкладаю, тим більшим і страшнішим здається завдання.|зе лонґер ай пут іт оф зе біґер енд скеріер зе таск сімз ту бікам
-The older I get, the more I value a quiet evening over a loud night out.|Чим старшим я стаю, тим більше ціную тихий вечір над гучною гулянкою.|зі олдер ай ґет зе мор ай вэлью а квайет івнінґ оувер а лауд найт аут
-I'm nowhere near as disciplined as I'd like to be, but I'm getting better.|Я далеко не такий дисциплінований, як хотів би, але стаю кращим.|айм ноувер ніер ез дісіплінд ез айд лайк ту бі бат айм ґеттінґ бетер
-The longer you stay in your comfort zone, the smaller that comfort zone seems to get.|Чим довше ти залишаєшся в зоні комфорту, тим меншою вона здається.|зе лонґер ю стей ін йор камфорт зоун зе смолер зет камфорт зоун сімз ту ґет
-The sooner I stop worrying about being judged, the more energy I'll have for things that matter.|Чим швидше я перестану хвилюватися, що мене оцінюють, тим більше енергії матиму на важливе.|зе сунер ай стоп верінґ абаут біїнґ джаджд зе мор енерджі айл хев фор сінґз зет метер
-It's not nearly as difficult as I imagined; I built it up in my head.|Це зовсім не так складно, як я уявляв; я просто накрутив себе.|ітс нот ніерлі ез діфікелт ез ай імеджінд ай білт іт ап ін май хед
-Being kind to myself works far better than beating myself up over every little mistake.|Доброта до себе працює набагато краще, ніж докори за кожну дрібну помилку.|біїнґ кайнд ту майсельф верікс фар бетер зен бітінґ майсельф ап оувер еврі літл містейк
-She's a much better listener now than she was before she started therapy.|Вона тепер набагато краща слухачка, ніж була до початку терапії.|шіз а мач бетер лісенер нау зен ші воз біфор ші стартід терапі
-Honestly, I'm no more talented than my colleagues; I just practise a bit more consistently.|Чесно, я не талановитіший за колег; я просто тренуюся трохи послідовніше.|онестлі айм ноу мор талентід зен май колііґз ай джаст практіс а біт мор консістентлі
-He's far more self-aware than he used to be, which has really improved his relationships.|Він набагато більше усвідомлює себе, ніж раніше, що справді покращило його стосунки.|хіз фар мор сельф евер зен хі юзд ту бі віч хез ріалі імпрувд хіз рілейшншіпс
-My expectations are more realistic now, and ironically that makes me enjoy things far more.|Мої очікування тепер реалістичніші, і, як не дивно, це дозволяє мені значно більше отримувати задоволення.|май ікспектейшнз ар мор ріелістік нау енд айронікалі зет мейкс мі інджой сінґз фар мор
-The sooner we accept that growth feels uncomfortable, the less we'll avoid it.|Чим швидше ми визнаємо, що розвиток незручний, тим менше його уникатимемо.|зе сунер ві аксепт зет ґроус філз анкамфтабл зе лес віл авойд іт
-## Група: Rather than… / Instead of… / I'd like to get better at… — цілі й наміри
-Rather than scrolling through my phone every night, I'd like to read a few pages instead.|Замість гортати телефон щовечора, я хотів би натомість прочитати кілька сторінок.|разер зен скролінґ сру май фоун еврі найт айд лайк ту рід а фйю пейджиз інстед
-Instead of aiming for perfect, I'm trying to aim for good enough and actually finish things.|Замість прагнути досконалості, я намагаюся прагнути «достатньо добре» й справді завершувати справи.|інстед ов еймінґ фор перфект айм трайінґ ту ейм фор ґуд інаф енд екчуалі фініш сінґз
-I'd really like to build the kind of life where I don't need a holiday to escape.|Я б дуже хотів збудувати таке життя, від якого не треба тікати у відпустку.|айд ріалі лайк ту білд зе кайнд ов лайф веер ай доунт нід а холідей ту іскейп
-I'm working on being more present when I'm with people, instead of thinking about my to-do list.|Я працюю над тим, щоб бути більш присутнім з людьми, а не думати про список справ.|айм верькінґ он біїнґ мор презент вен айм віз піпл інстед ов сінкінґ абаут май ту ду лист
-I'd like to take on more responsibility at work without losing my evenings and weekends.|Я хотів би взяти більше відповідальності на роботі, не втрачаючи вечорів і вихідних.|айд лайк ту тейк он мор ріспонсібіліті ет верк візаут лузінґ май івнінґз енд вікендз
-I'd like to be the kind of person who follows through on what they say.|Я хотів би бути людиною, яка виконує те, що говорить.|айд лайк ту бі зе кайнд ов персн ху фолоуз сру он ват зей сей
-Instead of dreading feedback, I'm trying to see it as free information I can use.|Замість боятися відгуків, я намагаюся бачити в них безкоштовну інформацію, яку можна використати.|інстед ов дредінґ фідбек айм трайінґ ту сі іт ез фрі інформейшн ай кен юз
-Ideally, I'd like to reach a point where I'm comfortable with who I am.|В ідеалі я хотів би дійти до моменту, коли мені комфортно з тим, ким я є.|айдіелі айд лайк ту річ а пойнт веер айм камфтабл віз ху ай ем
-What I'd really like is to feel less guilty about doing nothing every now and then.|Чого я справді хочу — менше відчувати провини за те, що іноді нічого не роблю.|ват айд ріалі лайк із ту філ лес ґілті абаут дуїнґ насінґ еврі нау енд зен
-I'd rather focus on a couple of things properly than spread myself too thin.|Я б краще зосередився на кількох речах як слід, ніж розпорошувався.|айд разер фоукус он а капл ов сінґз проперлі зен спред майсельф ту син
-My priority right now is building a routine that supports my mental health, not just my career.|Мій пріоритет зараз — будувати рутину, що підтримує мій психічний стан, а не лише кар'єру.|май праіорітіз райт нау із білдінґ а рутін зет сапортс май ментл хелс нот джаст май карір
-I'd like to learn to sit with uncomfortable feelings rather than rushing to distract myself.|Я хотів би навчитися перебувати з неприємними почуттями, а не поспішати відволікати себе.|айд лайк ту лерн ту сіт віз анкамфтабл філінґз разер зен рашінґ ту дистракт майсельф
-It would be nice to finish a year feeling proud rather than simply exhausted.|Було б добре завершити рік із гордістю, а не просто виснаженим.|іт вуд бі найс ту фініш а єр філінґ праўд разер зен сімплі іґзостід
-Whatever happens, I want to look back and know I at least gave it a proper go.|Що б не сталося, я хочу озирнутися і знати, що принаймні спробував по-справжньому.|ватевер хепенз ай вонт ту лук бек енд ноу ай ет ліст ґейв іт а пропер ґоу
-## Група: Ідіоми й сталі сполучення про розвиток (comfort zone, burn out, take on…)
-I'm trying to set firmer boundaries at work so I don't end up completely burnt out.|Я намагаюся встановлювати чіткіші межі на роботі, щоб не вигоріти остаточно.|айм трайінґ ту сет фермер баундріз ет верк соу ай доунт енд ап комплітлі бернт аут
-I took a big leap of faith when I quit my job, and it paid off.|Я зробив великий стрибок віри, коли звільнився з роботи, і це окупилося.|ай тук а біґ ліп ов фейс вен ай квіт май джоб енд іт пейд оф
-I'm not going to beat myself up about one bad day; it happens to everyone.|Я не буду картати себе за один поганий день; таке буває з усіма.|айм нот ґоуїнґ ту біт майсельф ап абаут уан бед дей іт хепенз ту евріван
-He had a wake-up call when his doctor told him to slow down.|Це був тривожний дзвіночок для нього, коли лікар сказав йому уповільнитися.|хі хед а вейк ап кол вен хіз доктор толд хім ту слоу даун
-Honestly, it was a steep learning curve, but I wouldn't change a thing.|Чесно, це була крута крива навчання, але я б нічого не змінив.|онестлі іт воз а стіп лернінґ керв бат ай вудент чейндж а сінґ
-If I'm going to grow, I'll have to learn to take criticism on the chin.|Якщо я хочу рости, мені доведеться навчитися стійко сприймати критику.|іф айм ґоуїнґ ту ґроу айл хев ту лерн ту тейк крітисізм он зе чін
-I've got a lot on my plate at the moment, so I'm being careful about commitments.|У мене зараз багато справ, тож я обережно ставлюся до нових зобов'язань.|айв ґот а лот он май плейт ет зе моумент соу айм біїнґ керфул абаут комітментс
-It took a lot of soul-searching, but I finally know what I want from my career.|Це вимагало багато самоаналізу, але я нарешті знаю, чого хочу від кар'єри.|іт тук а лот ов соул серчінґ бат ай файнлі ноу ват ай вонт фром май карір
-Don't be so hard on yourself; everyone has off days and none of us is flawless.|Не будь таким суворим до себе; в усіх бувають погані дні, і ніхто з нас не бездоганний.|доунт бі соу хард он юрсельф евріван хез оф дейз енд нан ов ас із флолес
-He's finally getting his act together after years of drifting from one job to another.|Він нарешті бере себе в руки після років блукання з роботи на роботу.|хіз файнлі ґеттінґ хіз акт тугезер афтер єрз ов дріфтінґ фром уан джоб ту енозер
-Every now and then I need to unplug completely and just do nothing for a while.|Час від часу мені треба повністю відключитися й деякий час нічого не робити.|еврі нау енд зен ай нід ту анплаґ комплітлі енд джаст ду насінґ фор а вайл
-She really knows how to read the room and adjust her approach accordingly.|Вона справді вміє відчувати настрій у кімнаті й відповідно коригувати свій підхід.|ші ріалі ноуз хау ту рід зе рум енд аджаст хер апроуч акордінґлі
-Making friends as an adult takes real effort, but it's one of the best investments of time.|Заводити друзів дорослим потребує справжніх зусиль, але це одна з найкращих інвестицій часу.|мейкінґ френдз ез ен едалт тейкс ріал ефорт бат ітс уан ов зе бест інвестментс ов тайм
-Growth rarely happens in a straight line; there are setbacks, and that's perfectly normal.|Зростання рідко відбувається по прямій; бувають невдачі, і це цілком нормально.|ґроус рерлі хепенз ін а стрейт лайн зер ар сетбекс енд зетс перфектлі нормл
-## Група: Not only did… — інверсія «не лише…, а й…»
-Not only did the council ignore the complaints, it also refused to explain its decision to residents.|Міська рада не лише проігнорувала скарги, а й відмовилася пояснити своє рішення мешканцям.|нот онлі дід зе каунсл ігнор зе комплейнтс іт олсоу рефйюзд ту іксплейн іц дисижн ту резидентс
-Not only will automation replace routine jobs, it will also change what we value in people.|Автоматизація не лише замінить рутинні професії, а й змінить те, що ми цінуємо в людях.|нот онлі віл отомейшн рипрейс рутін джобз іт віл олсоу чейндж вот ві велю ін піпл
-Not only do wealthy countries consume more, they also export much of their waste elsewhere.|Багаті країни не лише споживають більше, а й вивозять значну частину своїх відходів деінде.|нот онлі ду велсі каунтріз консьюм мор зей олсоу іксспорт мач ов зер вейст елсвер
-Not only have we failed to curb emissions, we have actually allowed them to keep climbing.|Ми не лише не змогли стримати викиди, а й фактично дозволили їм і далі зростати.|нот онлі хев ві фейлд ту керб імішнз ві хев ектчуалі алауд зем ту кіп клаймінґ
-Not only did the museum restore the painting, it uncovered a hidden portrait beneath the surface.|Музей не лише відреставрував картину, а й виявив під поверхнею прихований портрет.|нот онлі дід зе мйюзіем рісторр зе пейнтінґ іт анковерд е хідн портрет бінис зе серфіс
-Not only were the protesters peaceful, they went out of their way to clean up afterwards.|Протестувальники не лише були мирними, а й з власної ініціативи прибрали після себе.|нот онлі вер зе протестерз пісфул зей вент аут ов зер вей ту клін ап афтервердз
-Not only did she apologise, she also offered to cover the cost of the damage herself.|Вона не лише вибачилася, а й запропонувала самостійно покрити вартість збитків.|нот онлі дід ші апололайз ші олсоу оферд ту кавер зе кост ов зе демідж херсельф
-Not only did the doctor listen carefully, she explained every option without any trace of condescension.|Лікарка не лише уважно вислухала, а й пояснила кожен варіант без найменшого поблажливого тону.|нот онлі дід зе доктор лісен кеофулі ші іксплейнд евері опшн візаут ені трейс ов кондесенШн
-Not only did he win the election, he did so by campaigning on a platform nobody took seriously.|Він не лише виграв вибори, а й зробив це з програмою, яку ніхто не сприймав серйозно.|нот онлі дід хі він зі ілекшн хі дід соу бай кемпейнінґ он е плетформ ноубоді тук сіріеслі
-Not only are we running out of time, we are running out of excuses for doing nothing.|У нас не лише закінчується час, а й закінчуються виправдання для бездіяльності.|нот онлі ар ві раннінґ аут ов тайм ві ар раннінґ аут ов іксксйюзіз фор дуїнґ насінґ
-Not only is the proposal impractical, it is ethically questionable in ways nobody has acknowledged.|Ця пропозиція не лише непрактична, а й етично сумнівна так, як ніхто не визнав.|нот онлі із зе препоузл імпрактікл іт із ексікл квесченабл ін вейз ноубоді хез акноледжд
-Not only have prices soared, wages have stagnated for nearly a decade in most sectors.|Ціни не лише злетіли, а й зарплати майже десять років стоять на місці в більшості галузей.|нот онлі хев прайсіз сорд вейджіз хев стегнейтід фор нірлі е декейд ін моуст секторз
-Not only is the argument flawed, it relies on assumptions that have long since been disproved.|Цей аргумент не лише хибний, а й спирається на припущення, які давно спростовано.|нот онлі із зі аргьюмент флоуд іт рілайз он асампшнз зет хев лонґ сінс бін діспрувд
-Not only did the committee overlook the evidence, it actively discouraged anyone from presenting it.|Комітет не лише знехтував доказами, а й активно відмовляв будь-кого їх подавати.|нот онлі дід зе комміті оуверлук зі евіденс іт ектівлі дискараджд ениван фром призентінґ іт
-## Група: Had I known… / Were it not for… — інверсія в умовних реченнях
-Were it not for the volunteers, the local food bank would have closed years ago.|Якби не волонтери, місцевий банк їжі закрився б ще багато років тому.|вер іт нот фор зе волантірз зе лоукл фуд бенк вуд хев клоузд ерз іріз ефо
-Were she to resign, the whole department would struggle to find anyone with her experience.|Якби вона пішла у відставку, увесь відділ ледве знайшов би когось із таким її досвідом.|вер ші ту різайн зе хоул департмент вуд страґл ту файнд ениван віз хер іксперіенс
-Were the findings to be replicated, they would fundamentally change how we treat the disease.|Якби ці результати вдалося відтворити, вони докорінно змінили б підхід до лікування цієї хвороби.|вер зе файндінґз ту бі реплікейтід зей вуд фандаментлі чейндж хау ві трит зе дізіз
-Had I realised you were waiting, I would have wrapped up the meeting a good deal earlier.|Якби я усвідомив, що ви чекаєте, я б завершив нараду набагато раніше.|хед ай ріалайзд ю вер вейтінґ ай вуд хев рептапт зе мітінґ е гуд діл ерліер
-Had it not been for her persistence, the scandal might never have come to light.|Якби не її наполегливість, скандал, можливо, ніколи б не став відомим.|хед іт нот бін фор хер персістенс зе скендл майт невер хев кам ту лайт
-Had the translation been more careful, the misunderstanding would never have escalated into a legal dispute.|Якби переклад був ретельнішим, непорозуміння ніколи б не переросло в юридичний спір.|хед зе транзлейшн бін мор кеофул зе місандерстендінґ вуд невер хев ескалейтід інту е лігл діспьют
-Had I been in your position, I would probably have handled it rather differently.|Якби я був на вашому місці, я, мабуть, повівся б досить інакше.|хед ай бін ін йор позишн ай вуд пробаблі хев хендлд іт разер діфрентлі
-Were the museum to charge admission, it would lose the very visitors it hopes to attract.|Якби музей запровадив плату за вхід, він втратив би саме тих відвідувачів, яких прагне залучити.|вер зе мйюзіем ту чардж едмішн іт вуд лууз зе вері візіторз іт хоупс ту атракт
-Were the council transparent about its spending, residents would trust it a great deal more.|Якби рада була прозорою у своїх видатках, мешканці довіряли б їй значно більше.|вер зе каунсл транспарент абаут іц спендінґ резидентс вуд траст іт е ґрейт діл мор
-Were it not for stubborn optimism, no one would ever attempt anything truly ambitious.|Якби не вперта віра в краще, ніхто б ніколи не взявся за щось справді амбітне.|вер іт нот фор стабберн оптимізем ноу ван вуд невер атемпт енісінґ труулі ембішес
-Were the economy to slow further, the central bank would face some genuinely difficult choices.|Якби економіка сповільнилася ще більше, центральний банк опинився б перед справді важким вибором.|вер зі іконемі ту слоу фердер зе сентрл бенк вуд фейс сам джениуінлі дифікалт чойсіз
-Had she not spoken up, the unfair practice would have carried on indefinitely.|Якби вона не висловилася, ця несправедлива практика тривала б безкінечно.|хед ші нот споукн ап зі анфер практіс вуд хев керрід он індефінітлі
-Had the journalists verified their sources, the false story would never have spread so widely.|Якби журналісти перевірили свої джерела, фальшива історія ніколи б не поширилася так широко.|хед зе джорнелістс верифайд зер сорсіз зе фолс стори вуд невер хев спред соу вайдлі
-Had I understood the contract properly, I would never have signed it so hastily.|Якби я належно зрозумів контракт, я б ніколи так поспішно його не підписував.|хед ай андерстуд зе контракт пропрлі ай вуд невер хев сайнд іт соу хейстілі
-## Група: It could be argued that… — обережна аргументація
-It could be argued that the new tax is fairer, though plenty of people would disagree.|Можна стверджувати, що новий податок справедливіший, хоча багато хто з цим не погодився б.|іт куд бі аргьюд зет зе нйю текс із ферер зоу пленті ов піпл вуд дисаґрі
-It might be said that every generation underestimates the difficulties faced by the next one.|Можна сказати, що кожне покоління недооцінює труднощі, з якими стикається наступне.|іт майт бі сед зет евері дженерейшн андерестіметс зе дифікалтіз фейст бай зе некст ван
-One could reasonably argue that economic growth cannot continue indefinitely on a finite planet.|Можна цілком обґрунтовано стверджувати, що економічне зростання не може тривати безкінечно на планеті зі скінченними ресурсами.|ван куд різенеблі аргью зет ікономік ґроус кенот контінью індефінітлі он е файнайт планіт
-It might be tempting to blame individuals, but the causes are overwhelmingly structural.|Може бути спокуса звинуватити окремих людей, але причини переважно структурні.|іт майт бі темптінґ ту блейм індівіджуелз бат зе козіз ар оуверелмінґлі страктчерел
-It could be argued that we are more connected than ever, yet strangely more isolated.|Можна стверджувати, що ми пов'язані між собою більше, ніж будь-коли, але дивно ізольованіші.|іт куд бі аргьюд зет ві ар мор конектід зен евер єт стрейнджлі мор айселейтід
-It would be naive to assume that the market will correct such failures on its own.|Було б наївно вважати, що ринок сам виправить такі збої.|іт вуд бі найів ту асьюм зет зе маркіт віл корект сач фейлйєрз он іц оун
-It might reasonably be objected that this view overlooks the experience of minorities.|Можна слушно заперечити, що така точка зору не враховує досвід меншин.|іт майт різенеблі бі обджектід зет зіс вью оуверлукс зі іксперіенс ов майнорітіз
-It is widely held that education is the great equaliser, yet the evidence is mixed.|Широко вважають, що освіта — великий зрівнювач, але докази неоднозначні.|іт із вайдлі хелд зет еджукейшн із зе ґрейт ікволайзер єт зі евіденс із мікст
-It could be argued that nobody is truly neutral, however objective they claim to be.|Можна стверджувати, що ніхто не є по-справжньому нейтральним, як би об'єктивно він себе не подавав.|іт куд бі аргьюд зет ноубоді із труулі нютрл хауевер обджективлі зей клейм ту бі
-It could be argued that forgiveness is a strength rather than a form of weakness.|Можна стверджувати, що прощення — це сила, а не форма слабкості.|іт куд бі аргьюд зет фоґівнес із е стренкс разер зен е форм ов вікнес
-It stands to reason that those who benefit most should contribute most.|Логічно, що ті, хто виграє найбільше, мають і вносити найбільше.|іт стендз ту різн зет зоуз ху бенефіт моуст шуд кентрибьют моуст
-It might be argued that the line between persuasion and manipulation is paper thin.|Можна заперечити, що межа між переконанням і маніпуляцією тонка, як папір.|іт майт бі аргьюд зет зе лайн бітвін персвейжн енд манипьюлейшн із пейпер син
-It could be argued that a degree of discomfort is essential to any meaningful change.|Можна стверджувати, що певна доля дискомфорту необхідна для будь-яких значущих змін.|іт куд бі аргьюд зет е дігрі ов дискамфорт із інсеншл ту ені мінінґфул чейндж
-## Група: What concerns me is… — підкреслення (cleft-речення)
-What I find troubling is how quickly we have grown used to constant surveillance.|Мене непокоїть те, як швидко ми звикли до постійного спостереження.|вот ай файнд траблінґ із хау квіклі ві хев ґроун юзд ту констант сервейленс
-What really matters in a crisis is whether people feel they can speak up.|Що справді важить у кризі, так це те, чи люди відчувають, що можуть висловитися.|вот ріалі метерз ін е крайсіс із везер піпл філ зей кен спік ап
-What the data actually shows is a slow decline, not the collapse some are predicting.|Дані насправді показують повільний спад, а не крах, який дехто пророкує.|вот зе дейта ектчуалі шоуз із е слоу діклайн нот зе колапс сам ар прідіктінґ
-What I cannot accept is the idea that nothing can be done about it.|Чого я не можу прийняти, так це думки, що з цим нічого не можна зробити.|вот ай кенот ексепт із зі айдіа зет насінґ кен бі дан абаут іт
-What I'd like to see is a leadership culture built on trust rather than fear.|Я хотів би бачити культуру лідерства, побудовану на довірі, а не на страху.|вот айд лайк ту сі із е лідершіп калчер білт он траст разер зен фір
-What baffles me is that nobody thought to ask the people actually affected.|Мене спантеличує те, що нікому не спало на думку запитати тих, кого це справді стосується.|вот бефлз мі із зет ноубоді тот ту аск зе піпл ектчуалі афектід
-What gives me hope is the number of young people who refuse to be cynical.|Надію мені дає кількість молодих людей, які відмовляються бути цинічними.|вот ґівз мі хоуп із зе намбер ов янґ піпл ху рифйюз ту бі сінікл
-What worries regulators is how fast the technology is outpacing the existing law.|Регуляторів хвилює те, як швидко технологія випереджає чинне законодавство.|вот вариз регйулейтерз із хау фаст зе текнолоджі із аутпейсінґ зі ігзістінґ ло
-What sets great managers apart is their willingness to admit when they are wrong.|Видатних керівників вирізняє готовність визнавати, що вони помиляються.|вот сетс ґрейт менеджерз апарт із зер вілінґнес ту едміт вен зей ар ронґ
-What many people don't realise is how much a single decision can ripple outward.|Багато хто не усвідомлює, наскільки далеко може поширитися наслідками одне-єдине рішення.|вот мені піпл доунт рілайз із хау мач е сингл дисижн кен ріпл аутвед
-What I would argue is that the incentives, not the individuals, are broken.|Я б стверджував, що зламані саме стимули, а не люди.|вот ай вуд аргью із зет зі інсентівз нот зі індівіджуелз ар броукн
-What every good leader eventually learns is that listening is a skill, not a courtesy.|Те, що кожен добрий лідер зрештою усвідомлює: уміння слухати — це навичка, а не люб'язність.|вот евері гуд лідер івентчуалі лернз із зет лісенінґ із е скіл нот е кертесі
-What the committee failed to grasp is that trust, once lost, is very hard to rebuild.|Комітет не зрозумів, що довіру, одного разу втрачену, дуже важко відновити.|вот зе комміті фейлд ту ґрасп із зет траст ванс лост із вері хард ту рібілд
-## Група: Hardly had… / No sooner had… — «щойно…, як…»
-No sooner had the news broken than the share price began to plummet.|Щойно новина стала відомою, як ціна акцій почала різко падати.|ноу сунер хед зе нйюз броукн зен зе шер прайс бігенн ту пламіт
-No sooner had the minister denied the rumours than leaked emails proved otherwise.|Щойно міністр спростував чутки, як витоки листування довели протилежне.|ноу сунер хед зе міністер дінайд зе румерз зен лікт імейлз прувд азервайз
-No sooner had she taken the stage than the whole room fell silent.|Щойно вона вийшла на сцену, як уся зала стихла.|ноу сунер хед ші тейкн зе стейдж зен зе хоул рум фел сайлент
-Hardly had the storm passed when engineers started assessing damage to the sea defences.|Щойно буря минула, як інженери почали оцінювати пошкодження морських дамб.|хардлі хед зе сторм паст вен инджиніерз стартід асесінґ демідж ту зе сі дифенсіз
-Hardly had the ceasefire been announced when reports of fresh fighting began to emerge.|Щойно оголосили про припинення вогню, як почали з'являтися повідомлення про нові бої.|хардлі хед зе сісфайєр бін анаунст вен ріпортс ов фреш файтінґ бігенн ту імердж
-Hardly had the election results come in when the markets reacted with visible alarm.|Щойно надійшли результати виборів, як ринки відреагували помітним занепокоєнням.|хардлі хед зі ілекшн різалтс кам ін вен зе маркітс ріектід віз візибл аларм
-Hardly had the headline gone viral when the newspaper issued a quiet correction.|Щойно заголовок став вірусним, як газета тихо опублікувала виправлення.|хардлі хед зе хедлайн ґон вайрл вен зе нюзпейпер ішьюд е квайет корекшн
-No sooner had the law been passed than lawyers began searching for loopholes.|Щойно закон ухвалили, як юристи почали шукати лазівки.|ноу сунер хед зе ло бін паст зен лойерз бігенн серчінґ фор лупхоулз
-No sooner had the first results been leaked than the lab's phone started ringing.|Щойно витекли перші результати, як у лабораторії почали дзвонити телефони.|ноу сунер хед зе ферст різалтс бін лікт зен зе лебз фоун старттід рінґінґ
-No sooner had the drug been approved than its price became a national controversy.|Щойно препарат схвалили, як його ціна стала предметом національних суперечок.|ноу сунер хед зе драґ бін апрувд зен іц прайс бікейм е нешнл контровесі
-No sooner had the biologists tagged the whales than the animals vanished into the deep.|Щойно біологи позначили китів мітками, як тварини зникли в глибині.|ноу сунер хед зе байолоджістс теґд зе вейлз зен зі енімлз веніст інту зе діп
-Hardly had the bridge reopened when cracks were spotted along the northern support.|Щойно міст знову відкрили, як уздовж північної опори помітили тріщини.|хардлі хед зе брідж ріоупнд вен креукс вер спотід елонґ зе нозерн сапорт
-Hardly had the genome been sequenced when ethical questions began to multiply.|Щойно геном секвенували, як етичних питань почало ставати дедалі більше.|хардлі хед зе джиноум бін сіквенст вен етікл квесченз бігенн ту малтіплай
-Hardly had the curtain fallen when the audience rose in a prolonged ovation.|Щойно опустилася завіса, як зала підвелася в тривалій овації.|хардлі хед зе кертн фолн вен зі одіенс роуз ін е пролонґд овейшн
-## Група: The extent to which… — «міра, в якій…»
-The extent to which our memories are reliable is far smaller than most people assume.|Наскільки надійні наші спогади — набагато менше, ніж більшість людей припускає.|зі іксстент ту віч ауер меморіз ар релайабл із фар смолер зен моуст піпл асьюм
-The extent to which she delegates is exactly what makes her team so resilient.|Те, наскільки вона делегує повноваження, саме й робить її команду такою стійкою.|зі іксстент ту віч ші делегейтс із іґзектлі вот мейкс хер тім соу різиліент
-The extent of the damage will only become clear once the water has receded.|Масштаб шкоди стане зрозумілим лише тоді, коли вода відступить.|зі іксстент ов зе демідж віл оунлі бікам клір ванс зе вотер хез рісідід
-The extent to which tradition should constrain innovation is something artists have always wrestled with.|Те, наскільки традиція має обмежувати інновації, — це те, із чим митці завжди боролися.|зі іксстент ту віч традишн шуд констрейн інновейшн із самсінґ артістс хев олвейз реслд віз
-The degree to which these figures can be trusted depends entirely on how they were collected.|Те, наскільки можна довіряти цим цифрам, цілком залежить від того, як їх збирали.|зе дігрі ту віч зіз фіґерз кен бі трастід дипендз ентайрлі он хау зей вер колектід
-The extent to which we should tolerate intolerance is a classic paradox in political philosophy.|Те, якою мірою ми маємо терпіти нетерпимість, — класичний парадокс політичної філософії.|зі іксстент ту віч ві шуд толерейт інтолеранс із е класік парадокс ін политікл филосоуфі
-The extent to which the film departs from the book will surprise most readers.|Те, наскільки фільм відходить від книжки, здивує більшість читачів.|зі іксстент ту віч зе філм дипартс фром зе бук віл серпрайз моуст рідерз
-The extent to which a language shapes thought remains one of linguistics' great open questions.|Те, якою мірою мова формує мислення, залишається одним із великих відкритих питань лінгвістики.|зі іксстент ту віч е лентґвідж шейпс сот рімейнз ван ов лінґвістікс ґрейт оупн квесченз
-The extent to which the cuts will affect front-line services has not been disclosed.|Те, наскільки скорочення вплинуть на послуги першої необхідності, не розкрито.|зі іксстент ту віч зе катс віл афект франтлайн сервісіз хез нот бін дісклоузд
-The extent to which a leader should share bad news early is a perennial dilemma.|Те, наскільки рано керівник має ділитися поганими новинами, — одвічна дилема.|зі іксстент ту віч е лідер шуд шер бед нюз ерлі із е перенієл дилема
-The extent to which AI-generated art counts as authentic creativity divides the art world.|Те, наскільки мистецтво, створене штучним інтелектом, вважати справжньою творчістю, розділяє світ мистецтва.|зі іксстент ту віч ей-ай дженерейтід арт каунтс ез отентік крієтівіті дівайдз зі арт верлд
-The extent to which inflation hits households depends heavily on their housing costs.|Те, наскільки інфляція б'є по домогосподарствах, значною мірою залежить від їхніх витрат на житло.|зі іксстент ту віч інфлейшн хітс хаузхоулдз дипендз хевілі он зер хаузінґ костс
-The extent to which governments should regulate speech online is deeply contentious.|Те, якою мірою уряди мають регулювати висловлювання в інтернеті, викликає гострі суперечки.|зі іксстент ту віч ґаверменнтс шуд регйулейт спіч онлайн із діплі кентеншес
-## Група: Granted… / Admittedly… — поступка та контраргумент
-Granted, the film is long, but every scene earns its place in the story.|Згоден, фільм довгий, але кожна сцена заслужено має місце в історії.|грантід зе філм із лонґ бат евері сін ернз іц плейс ін зе стори
-Granted, nobody expected the outcome, yet the warning signs were there for years.|Погоджуюсь, ніхто не очікував такого результату, але ознаки попередження були роками.|грантід ноубоді іксспектід зі аткам єт зе вонінґ сайнз вер зер фор іарз
-Granted, the author is no stylist, yet the book's sincerity carries you through.|Згоден, автор не стиліст, але щирість книжки несе вас крізь текст.|грантід зі отор із ноу стайліст єт зе букс синсеріті кері ю сру
-Granted, change is uncomfortable, but standing still would have been far more costly.|Згоден, зміни незручні, але стояти на місці коштувало б набагато дорожче.|грантід чейндж із анкамфтбл бат стендінґ стіл вуд хев бін фар мор костлі
-Admittedly, it's a risk, but doing nothing is a risk as well.|Правда, це ризик, але нічого не робити — теж ризик.|едмітідлі іц е риск бат дуїнґ насінґ із е риск ез вел
-Admittedly, my Dutch is far from perfect, but I get by at the municipality.|Правда, моя нідерландська далека від досконалої, але в муніципалітеті я якось справляюся.|едмітідлі май дач із фар фром перфект бат ай ґет бай ет зе мьюнісіпеліті
-Admittedly, the sample size is small, so these conclusions should be treated with caution.|Правда, вибірка невелика, тому до цих висновків слід ставитися обережно.|едмітідлі зе семпл сайз із смол соу зіз конклюжнз шуд бі трітід віз коршн
-Admittedly, I'm biased, being her friend, but I think she deserves the promotion.|Визнаю, я упереджений, бо її друг, але вважаю, що вона заслуговує на підвищення.|едмітідлі айм байст бінґ хер френд бат ай сінк ші дизервз зе промоушн
-Granted, the original was a classic, yet this remake brings something genuinely fresh.|Згоден, оригінал був класикою, але цей ремейк приносить щось справді свіже.|грантід зі оріджінл воз е класік єт зіс ріймейк брінґз самсінґ джениуінлі фреш
-Granted, I may have overreacted, but you could at least have warned me beforehand.|Згоден, я, можливо, перебільшив реакцію, але ви могли хоча б попередити мене заздалегідь.|грантід ай мей хев оуверріектід бат ю куд ет ліст хев вонд мі біфорхенд
-Granted, the committee acted in good faith, but good faith is not a substitute for competence.|Згоден, комітет діяв сумлінно, але сумлінність не замінює компетентності.|грантід зе комміті ектід ін гуд фейс бат гуд фейс із нот е сабститьют фор компетенс
-Granted, the soundtrack is overbearing at times, but it never quite ruins the film.|Згоден, саундтрек подекуди надто нав'язливий, але він ніколи цілком не псує фільм.|грантід зе саундтрек із оуверберінґ ет таймз бат іт невер квайт руінз зе філм
-Admittedly, it sounds far-fetched, but the maths actually holds up surprisingly well.|Правда, звучить надуманно, але математика насправді дивовижно добре витримує перевірку.|едмітідлі іт саундз фарфечт бат зе мас ектчуалі хоулдз ап серпрайзінґлі вел
-Admittedly, bureaucracy can be maddening, but at least the process is usually fair.|Правда, бюрократія може доводити до сказу, але принаймні процедура зазвичай справедлива.|едмітідлі бюрократі кен бі меденінґ бат ет ліст зе просес із южуалі фер
-## Група: Far from being… — «далеко не…», «зовсім не…»
-Far from solving the problem, the new rules have only made it considerably worse.|Нові правила не лише не розв'язали проблему, а й значно її погіршили.|фар фром солвінґ зе проблем зе нйю рулз хев оунлі мейд іт консідерабли верс
-Far from welcoming feedback, he treats every suggestion as a personal attack.|Він не лише не вітає відгуки, а й сприймає кожну пропозицію як особисту образу.|фар фром велкамінґ фідбек хі трітс евері садджесчен ез е персонл атек
-Far from helping, my well-meant advice only seemed to make her more anxious.|Моя добронавмисна порада не лише не допомогла, а, здавалося, ще більше її стривожила.|фар фром хелпінґ май велмент едвайс оунлі сімд ту мейк хер мор енкшес
-Far from collapsing under pressure, the team delivered its best work of the year.|Команда не лише не зламалася під тиском, а й видала найкращу роботу року.|фар фром колепсінґ андер прешер зе тім дилівердт іц бест верк ов зе іер
-Far from being a mere formality, the interview is where most decisions are really made.|Співбесіда — аж ніяк не проста формальність, саме там ухвалюється більшість рішень.|фар фром бінґ е міер форміліті зі інтервйю із вер моуст дисижнз ар ріалі мейд
-Far from undermining her authority, admitting the error actually strengthened it.|Визнання помилки не лише не підірвало її авторитет, а й насправді зміцнило його.|фар фром андермайнінґ хер ортеріті едмітінґ зі ерер ектчуалі стренґсенд іт
-Far from retreating, the author doubled down on her controversial claims.|Авторка не лише не відступила, а й ще наполегливіше обстоювала свої суперечливі твердження.|фар фром ритрітінґ зі отор дабльд даун он хер контровершл клеймз
-Far from being impartial, the commission was packed with people who stood to benefit.|Комісія була далека від неупередженості: її укомплектували людьми, які мали з цього виграти.|фар фром бінґ імпаршл зе комішн воз пект віз піпл ху студ ту бенефіт
-Far from being the end of the story, this ruling is really just the beginning.|Це рішення — зовсім не кінець історії, а скоріше її початок.|фар фром бінґ зі енд ов зе стори зіс рулінґ із ріалі джаст зе бігінінґ
-Far from being a solitary genius, the inventor relied on a vast network of collaborators.|Винахідник — далеко не самітний геній, він спирався на величезну мережу співавторів.|фар фром бінґ е солітері джініес зі інвентор рілайд он е васт нетверк ов колабореторз
-Far from being resolved, the dispute has now spread to neighbouring regions.|Спір далеко не вирішено, натомість він тепер поширився на сусідні регіони.|фар фром бінґ різолвд зе діспьют хез нау спред ту нейборінґ рідженз
-Far from being a passive audience, viewers today actively reshape the stories they consume.|Сучасні глядачі — далеко не пасивна публіка, вони активно перетворюють історії, які споживають.|фар фром бінґ е пасів одіенс вьюерз тудей ектівлі ришейп зе сторіз зей консьюм
-Far from being a burden, my colleagues' diversity has made our work richer and sharper.|Різноманітність моїх колег — аж ніяк не тягар, вона зробила нашу роботу багатшою й гострішою.|фар фром бінґ е бёрдн май колігз дайверсіті хез мейд ауер верк річер енд шарпер
-## Група: Should you need… — формальне «якщо вам знадобиться…»
-Should you require any further information, please do not hesitate to contact my office directly.|Якщо вам знадобиться додаткова інформація, будь ласка, без вагань звертайтеся безпосередньо до мого офісу.|шуд ю рікваєр ені фердер інформейшн пліз ду нот хезітейт ту контакт май офіс дайректлі
-Should any discrepancies arise, they will be addressed promptly and transparently.|Якщо виникнуть розбіжності, їх розглянуть оперативно і прозоро.|шуд ені дискрепансіз ерайз зей віл бі адрест промптлі енд транспарентлі
-Should you encounter any difficulties with the portal, our support team is available around the clock.|Якщо у вас виникнуть труднощі з порталом, наша служба підтримки працює цілодобово.|шуд ю енкаунтер ені дифікалтіз віз зе портл ауер сапорт тім із евейлебл раунд зе клок
-Should you be unable to attend, a colleague will gladly deputise on your behalf.|Якщо ви не зможете бути присутнім, колега охоче заступить вас.|шуд ю бі анейбл ту атенд е колік віл гледлі депьютайз он йор біхаф
-Should circumstances permit, we intend to expand into the Belgian market early next year.|Якщо обставини дозволять, ми маємо намір вийти на бельгійський ринок на початку наступного року.|шуд серкамстенсіз пермит ві інтенд ту іксспенд інту зе белджен маркіт ерлі некст іер
-Should we fail to reach an agreement, the matter will be escalated to senior management.|Якщо нам не вдасться дійти згоди, питання буде передано вищому керівництву.|шуд ві фейл ту річ ен агрімент зе матер віл бі ескалейтід ту сініор менеджмент
-Should you ever feel overwhelmed, my door is always open, and I mean that sincerely.|Якщо ви коли-небудь відчуєте перевантаження, мої двері завжди відкриті, і я кажу це щиро.|шуд ю евер філ оуверелмд май дор із олвейз оупн енд ай мін зет синсірлі
-Should it transpire that the data was mishandled, the individuals responsible will face consequences.|Якщо з'ясується, що з даними поводилися недбало, відповідальні особи понесуть наслідки.|шуд іт транспайр зет зе дейта воз мішендлд зі індівіджуелз риспонсібл віл фейс консіквенсіз
-Should the supplier default, we would be left exposed with no immediate alternative in sight.|Якщо постачальник не виконає зобов'язань, ми залишимося вразливими без жодної швидкої альтернативи.|шуд зе сеплаєр дифолт ві вуд бі лефт іксповзд віз ноу імідіет олтернатів ін сайт
-Should my assessment prove mistaken, I will be the first to acknowledge it publicly.|Якщо моя оцінка виявиться хибною, я першим визнаю це привселюдно.|шуд май асесмент прув містейкн ай віл бі зе ферст ту акноледж іт паблікли
-Should we be fortunate enough to secure the funding, hiring will begin in the spring.|Якщо нам пощастить забезпечити фінансування, набір персоналу розпочнеться навесні.|шуд ві бі форчунет іннаф ту сикйюр зе фандінґ хайрінґ віл бігін ін зе спрінґ
-Should the weather make travel impossible, the meeting will be held online instead.|Якщо погода унеможливить поїздку, нараду проведуть онлайн.|шуд зе везер мейк трейвл імпосібл зе мітінґ віл бі хелд онлайн інстед
-Should you wish to lodge a formal complaint, the procedure is outlined on our website.|Якщо ви бажаєте подати офіційну скаргу, процедуру описано на нашому вебсайті.|шуд ю віш ту лодж е формл комплейнт зе просіджер із аутлайнд он ауер вебсайт
-Should anything be unclear, I'd rather you asked now than guessed later.|Якщо щось незрозуміло, я б волів, щоб ви запитали зараз, а не здогадувалися пізніше.|шуд енісінґ бі анклір айд разер ю аскт нау зен геест лейтер
-## Група: I'd be inclined to… — обережні поради та лідерські формулювання
-I'd be inclined to wait until we have the full picture before making any announcement.|Я б схилявся до того, щоб зачекати, поки ми матимемо повну картину, перш ніж щось оголошувати.|айд бі інклайнд ту вейт антіл ві хев зе фул пікчер біфор мейкінґ ені анаунсмент
-I'd be inclined to delegate more, otherwise you'll end up becoming the bottleneck yourself.|Я б радив вам більше делегувати, інакше ви самі станете вузьким місцем.|айд бі інклайнд ту делегейт мор азервайз юл енд ап бікамінґ зе ботлнек йорсельф
-Personally, I'd be wary of promising results we can't yet guarantee to the client.|Особисто я б остерігався обіцяти клієнтові результати, які ми ще не можемо гарантувати.|персонлі айд бі вері ов промісінґ різалтс ві кант єт ґаранті ту зе клайент
-I'm inclined to think the real issue is communication rather than capability.|Я схиляюся до думки, що справжня проблема — у комунікації, а не в компетентності.|айм інклайнд ту сінк зе ріал ішью із комйюнікейшн разер зен кейпебіліті
-I'd be inclined to take a step back and ask what we are really trying to achieve.|Я б схилявся відступити на крок і запитати, чого ми насправді намагаємося досягти.|айд бі інклайнд ту тейк е степ бек енд аск вот ві ар ріалі траїнґ ту ачів
-I'd be hesitant to rely on a single source for such a consequential decision.|Я б вагався покладатися на одне джерело для настільки вагомого рішення.|айд бі хезітент ту рілай он е сингл сорс фор сач е консіквеншл дисижн
-I'd be inclined to frame it as a learning opportunity rather than a failure.|Я б схилявся подати це як можливість для навчання, а не як невдачу.|айд бі інклайнд ту фрейм іт ез е лернінґ опортьюніті разер зен е фейлйер
-My instinct would be to involve the works council from the very start.|Мій інстинкт підказує залучити виробничу раду з самого початку.|май інстинкт вуд бі ту інволв зе верк каунсл фром зе вері старт
-I wonder whether we might be better served by a more incremental approach.|Цікаво, чи не було б нам краще з більш поступовим підходом.|ай вандер везер ві майт бі бетер сервд бай е мор інкрементл апроуч
-I'd be inclined to address it privately first and escalate only if absolutely necessary.|Я б схилявся спершу вирішити це віч-на-віч і ескалювати лише в разі крайньої потреби.|айд бі інклайнд ту адрес іт прайветлі ферст енд ескалейт оунлі іф абсолютлі несесері
-I'd rather not speculate about the causes until we've actually seen the full independent audit.|Я б краще не припускав нічого щодо причин, поки ми справді не побачимо повний незалежний аудит.|айд разер нот спекйулейт абаут зе козіз антіл віт ектчуалі сін зе фул індипендент одіт
-I'd be inclined to hold off on hiring until the strategy is actually settled.|Я б схилявся відкласти найм, поки стратегію справді не затверджено.|айд бі інклайнд ту хоулд оф он хайрінґ антіл зе стратеджі із ектчуалі сетлд
-I'd be inclined to read that clause again; its wording is deliberately ambiguous.|Я б схилявся перечитати цей пункт ще раз; його формулювання навмисно двозначне.|айд бі інклайнд ту ред зет клоз егейн іц вордінґ із дилібретлі амбігьюес
-I'd tread carefully here; people are still raw after the last round of cuts.|Я б ступав тут обережно: люди ще дуже вразливі після минулого раунду скорочень.|айд трід кеофулі хір піпл ар стіл ро афтер зе ласт раунд ов катс
-## Група: Менш поширені ідіоми — абстрактні та ділові
-We keep moving the goalposts, so nobody on the team knows what success looks like.|Ми постійно змінюємо правила гри, тому ніхто в команді не знає, як виглядає успіх.|ві кіп мувінґ зе ґоулпоустс соу ноубоді он зе тім ноуз вот саксес луксс лайк
-The new policy is a double-edged sword: it protects workers but discourages hiring.|Нова політика — палиця на двох кінцях: вона захищає працівників, але стримує найм.|зе нйю поласі із е дабл едждд сорд іт протектс веркерз бат дискараджіз хайрінґ
-Her resignation was the straw that broke the camel's back after months of tension.|Її відставка стала останньою краплею після місяців напруги.|хер резигнейшн воз зе стро зет броук зе кемелз бек афтер мансс ов теншн
-He tends to shoot the messenger whenever the news is uncomfortable.|Він схильний звинувачувати того, хто приносить новину, щойно вона неприємна.|хі тендз ту шут зе месінджер веневер зе нюз із анкамфтбл
-The scandal opened a can of worms that the company had hoped to keep sealed.|Скандал розкрив клубок проблем, які компанія сподівалася тримати закритими.|зе скендл оупнд е кен ов вермз зет зе кампані хед хоупт ту кіп сіт
-She has a knack for reading a room and defusing tension before it escalates.|Вона має хист відчувати атмосферу в кімнаті й знімати напругу, поки вона не загострилася.|ші хез е нек фор рідінґ е рум енд дифьюзінґ теншн біфор іт ескалейтс
-The two companies are, for all intents and purposes, a single organisation now.|Ці дві компанії тепер, по суті, єдина організація.|зе ту кампаніз ар фор ол інтентс енд перпосіз е сингл органайзейшн нау
-We're walking a tightrope between full transparency and protecting sensitive information about our clients.|Ми балансуємо на канаті між повною прозорістю й захистом чутливої інформації про наших клієнтів.|віе вокінґ е тайтроуп бітвін фул транспаренсі енд протектінґ сенситів інформейшн абаут ауер клайентс
-That's the thin end of the wedge; once you allow one exception, others will follow.|Це лише початок: щойно ви дозволите один виняток, підуть інші.|зетс зе син енд ов зе вейдж ванс ю алау ван іксепшн азерз віл фолоу
-Her success has been a long time coming, and entirely on merit.|Її успіх довго чекав свого часу, і цілком заслужено.|хер саксес хез бін е лонґ тайм камінґ енд ентайрлі он мерит
-The merger left many employees feeling like pawns in someone else's game.|Злиття залишило багатьох працівників із відчуттям, що вони пішаки в чужій грі.|зе мерджер лефт мені емплойіз філінґ лайк понз ін самван елсіз гейм
-The government is sitting on the fence while the crisis deepens.|Уряд вичікує й не займає позиції, поки криза поглиблюється.|зе гаверменнт із сітінґ он зе фенс вайл зе крайсіс дипінз
-He's been burning the candle at both ends since the launch, and it's showing.|Він працює на знос з моменту запуску, і це помітно.|хіз бін бернінґ зе кендл ет боус ендз сінс зе лонч енд іц шоуїнґ
-Take his promises with a pinch of salt; he has overpromised before.|Ставтеся до його обіцянок із застереженням: він уже й раніше обіцяв забагато.|тейк хіз промісіз віз е пінч ов солт хі хез оуверпромист біфор
-## Група: It is said / believed that… — безособові пасивні конструкції в новинах
-It is widely believed that the outbreak originated in a crowded market.|Широко вважають, що спалах розпочався на переповненому ринку.|іт із вайдлі білівд зет зі аутбрейк оріджінейтід ін е краудід маркіт
-The painting is thought to have been lost for nearly four centuries before resurfacing.|Вважають, що картина була втрачена майже чотири століття, перш ніж знову з'явилася.|зе пейнтінґ із сот ту хев бін лост фор нірлі фор сенчеріз біфор рісерфейсінґ
-The suspect is believed to be hiding somewhere in the northern part of the country.|Вважають, що підозрюваний переховується десь у північній частині країни.|зе саспект із білівд ту бі хайдінґ самвер ін зе нозерн парт ов зе каунтрі
-The deal is understood to be worth more than two billion euros.|Як відомо, угода коштує понад два мільярди євро.|зе діл із андерстуд ту бі верс мор зен ту білйон юроуз
-The ancient manuscript is believed to be the earliest surviving copy of the text.|Вважають, що старовинний рукопис — найдавніша збережена копія тексту.|зі ейншнт манюскрипт із білівд ту бі зі ерліст серваївінґ копі ов зе текст
-He is rumoured to be considering a run for the presidency next year.|Ходять чутки, що він розглядає можливість балотуватися на президента наступного року.|хі із румерд ту бі консідерінґ е ран фор зе президенсі некст іер
-The ruling is expected to have far-reaching consequences for tech companies across Europe.|Очікується, що це рішення матиме далекосяжні наслідки для технологічних компаній по всій Європі.|зе рулінґ із іксспектід ту хев фарричінґ консіквенсіз фор тек кампаніз акрос юроп
-Talks are said to be continuing behind closed doors despite the official denial.|Кажуть, що переговори тривають за зачиненими дверима, незважаючи на офіційне спростування.|токс ар сед ту бі контінюїнґ біхайнд клоузд дорз діспайт зі офішл дінайєл
-It is commonly held that the Dutch are blunt, though many would call it honesty.|Загальноприйнято вважати, що нідерландці прямолінійні, хоча багато хто назвав би це чесністю.|іт із комонлі хелд зет зе дач ар блант зоу мені вуд кол іт онесті
-Dozens of residents are feared to be trapped beneath the collapsed building.|Побоюються, що десятки мешканців опинилися в пастці під зруйнованою будівлею.|дазенз ов резидентс ар фірд ту бі трепт біниз зе колапсд білдінґ
-The measures are intended to ease pressure on the overburdened healthcare system.|Ці заходи покликані послабити тиск на перевантажену систему охорони здоров'я.|зе межерз ар інтендід ту із прешер он зі оувербердд хелс кер систем
-Production is understood to have been halted while the safety review is carried out.|Як відомо, виробництво призупинили на час проведення перевірки безпеки.|продакшн із андерстуд ту хев бін холтід вайл зе сейфті рівйю із керід аут
-Both parties are reported to be close to a compromise, although nothing is signed yet.|Повідомляють, що обидві сторони близькі до компромісу, хоча нічого ще не підписано.|боус партіз ар ріпортід ту бі клоус ту е компромайз олзоу насінґ із сайнд єт
-Her latest novel is said to be her most personal and, many argue, her finest.|Кажуть, що її останній роман — найособистіший і, як багато хто вважає, найкращий.|хер лейтест новл із сед ту бі хер моуст персонл енд мені аргью хер файнест
-## Група: The more… the more… — «чим більше…, тим більше…»
-The longer the housing crisis drags on, the harder it becomes for young people to settle.|Чим довше триває житлова криза, тим важче молодим людям облаштуватися.|зе лонґер зе хаузінґ крайсіс драґз он зе хардер іт бікамз фор янґ піпл ту сетл
-The wealthier a society becomes, the higher its expectations of public services tend to be.|Чим багатшим стає суспільство, тим вищими бувають його очікування від публічних послуг.|зе велсіер е сосайеті бікамз зе хайер іц іксспектейшнз ов паблік сервісіз тенд ту бі
-The sooner we acknowledge the problem, the cheaper and easier it will be to solve.|Чим швидше ми визнаємо проблему, тим дешевше й легше буде її розв'язати.|зе сунер ві акноледж зе проблем зе чіпер енд ізіер іт віл бі ту солв
-The faster technology evolves, the wider the gap grows between innovation and regulation.|Чим швидше розвивається технологія, тим ширшою стає прірва між інноваціями та регулюванням.|зе фастер текнолоджі іволвз зе вайдер зе геп ґроуз бітвін інновейшн енд регйулейшн
-The less time managers spend listening, the more time they spend fixing preventable problems.|Чим менше часу керівники слухають, тим більше часу витрачають на виправлення проблем, яких можна було уникнути.|зе лес тайм менеджерз спенд лісенінґ зе мор тайм зей спенд фіксінґ привентебл проблемз
-The higher the stakes, the more important it is to slow down and think clearly.|Чим вищі ставки, тим важливіше пригальмувати й мислити ясно.|зе хайер зе стейкс зе мор імпортент іт із ту слоу даун енд сінк клірлі
-The harder the government cracks down, the more determined the protesters seem to become.|Чим жорсткіше уряд придушує протести, тим рішучішими, здається, стають протестувальники.|зе хардер зе гаверменнт крекс даун зе мор дитермінд зе протестерз сім ту бікам
-The warmer the planet gets, the more unpredictable our weather becomes.|Чим теплішою стає планета, тим непередбачуванішою стає наша погода.|зе вормер зе планіт ґетс зе мор анпридіктебл ауер везер бікамз
-The deeper the inquiry went, the clearer it became that nobody had been in charge.|Чим глибше заходило розслідування, тим ясніше ставало, що ніхто не відповідав за ситуацію.|зе діпер зі інкваєрі вент зе клірер іт бікейм зет ноубоді хед бін ін чардж
-The more you think about it, the stranger the whole arrangement seems.|Чим більше ви про це думаєте, тим дивнішою здається вся ця домовленість.|зе мор ю сінк абаут іт зе стрейнджер зе хоул арейнджмент сімз
-The better the story, the easier it is to forget to check whether it's true.|Чим кращою є історія, тим легше забути перевірити, чи вона правдива.|зе бетер зе стори зе ізіер іт із ту фоґет ту чек везер іц труу
-The sooner you raise a concern, the more options the team has to respond.|Чим раніше ви озвучите проблему, тим більше варіантів реагування має команда.|зе сунер ю рейз е консерн зе мор опшнз зе тім хез ту риспонд
-The longer I live in the Netherlands, the more I appreciate its straightforward culture.|Чим довше я живу в Нідерландах, тим більше ціную її прямолінійну культуру.|зе лонґер ай лів ін зе незерландз зе мор ай апрішіейт іц стрейтфорвод калчер
-The harder we cling to certainty, the less room we leave for genuine curiosity.|Чим міцніше ми чіпляємося за певність, тим менше місця залишаємо справжній цікавості.|зе хардер ві клінґ ту сертнті зе лес рум ві лів фор джениуін кьюріосіті
-## Група: Whatever / However… — «що б не…», «яким би не…»
-Whatever your personal view, the facts deserve to be reported accurately and fairly.|Яка б не була ваша особиста думка, факти заслуговують бути викладеними точно й чесно.|вотевер йор персонл вью зе фектс дизерв ту бі ріпортід екьюретлі енд ферлі
-Whoever made that decision clearly didn't consult the people who'd have to implement it.|Хто б не ухвалив це рішення, він явно не радився з тими, кому його втілювати.|хуевер мейд зет дисижн клірлі діднт консалт зе піпл ху вуд хев ту імплімент іт
-However small the gesture, kindness has a way of spreading further than we expect.|Яким би малим не був жест, доброта поширюється далі, ніж ми очікуємо.|хауевер смол зе джестчер кайндніс хез е вей ов спредінґ фердер зен ві іксспект
-Whatever the outcome, I'd like to thank everyone for their patience and professionalism.|Яким би не був результат, я хотів би подякувати всім за терпіння й професіоналізм.|вотевер зі аткам айд лайк ту сенк евріван фор зер пейшнс енд профешнелізем
-Whenever I think the debate has finished, someone raises a fresh and fascinating objection.|Щоразу, коли я думаю, що дискусія завершилася, хтось висуває нове й цікаве заперечення.|веневер ай сінк зе дібейт хез фініст самван рейзіз е фреш енд фесінейтінґ обджекшн
-However rigorous the review, it can't guarantee that mistakes will never slip through.|Якою б ретельною не була перевірка, вона не гарантує, що помилки ніколи не проскочать.|хауевер ригорес зе рівйю іт кант ґаранті зет містейкс віл невер сліп сру
-However long the process takes, I'd rather we got it right than got it fast.|Скільки б часу не тривав процес, я б волів, щоб ми зробили це правильно, а не швидко.|хауевер лонґ зе просес тейкс айд разер ві ґот іт райт зен ґот іт фаст
-Whoever you vote for, please make sure you read the manifestos first.|За кого б ви не голосували, будь ласка, спершу прочитайте програми.|хуевер ю воут фор пліз мейк шур ю ред зе манифестоуз ферст
-Whatever approach we choose, it must respect the dignity of everyone involved.|Який би підхід ми не обрали, він має поважати гідність усіх причетних.|вотевер апроуч ві чуз іт маст риспект зе дігніті ов евріван інволвд
-Whichever candidate wins, the underlying economic problems will remain unresolved for years.|Який би кандидат не переміг, основні економічні проблеми залишаться невирішеними роками.|вічевер кендидейт віндз зі андерлайїнґ ікономік проблемз віл рімейн анрізолвд фор іарз
-However reluctant the board may be, change is now simply unavoidable.|Якою б неохочою не була рада, зміни тепер просто неминучі.|хауевер рілактент зе борд мей бі чейндж із нау сімплі анавойдебл
-However you look at it, the system rewards those who already have the most.|Як на це не дивитися, система винагороджує тих, хто вже має найбільше.|хауевер ю лук ет іт зе система рівордз зоуз ху олреді хев зе моуст
-However unfashionable it sounds, I still believe in the value of patience.|Яким би немодним це не звучало, я досі вірю у цінність терпіння.|хауевер анфешенебл іт саундз ай стіл білів ін зе вельє ов пейшнс
-## Група: If only… / I wish… — жаль і гіпотетична ситуація
-If only we had listened to the early warnings, so much suffering could have been avoided.|Якби ж ми прислухалися до перших попереджень, можна було б уникнути стільки страждань.|іф оунлі ві хед лісенд ту зі ерлі вонінґз соу мач сафрінґ куд хев бін авойдід
-If only I had asked more questions before signing that agreement.|Якби ж я поставив більше запитань, перш ніж підписувати ту угоду.|іф оунлі ай хед аскт мор квесченз біфор сайнінґ зет агрімент
-I wish my manager were a little more willing to admit when he doesn't know something.|Хотів би я, щоб мій керівник трохи охочіше визнавав, коли чогось не знає.|ай віш май менеджер вер е літл мор вілінґ ту едміт вен хі дазнт ноу самсінґ
-I wish I'd had the courage to speak up at the time instead of staying silent.|Хотів би я, щоб тоді в мене вистачило сміливості висловитися, а не мовчати.|ай віш айд хед зе карідж ту спік ап ет зе тайм інстед ов стейїнґ сайлент
-I wish we had a more honest conversation about what growth actually costs us.|Хотів би я, щоб у нас була чесніша розмова про те, чого насправді коштує зростання.|ай віш ві хед е мор онест конверсейшн абаут вот ґроус ектчуалі костс ас
-I wish the council would explain its decisions in plain language for once.|Хотів би я, щоб рада хоч раз пояснила свої рішення простою мовою.|ай віш зе каунсл вуд іксплейн іц дисижнз ін плейн лентґвідж фор ванс
-If only the engineers had been allowed to voice their doubts openly.|Якби ж інженерам дозволили відверто висловити свої сумніви.|іф оунлі зі инджиніерз хед бін алауд ту војс зер даутс оупенлі
-If only I'd kept the receipts; the whole dispute would be settled in a minute.|Якби ж я зберіг чеки; усю суперечку було б вирішено за хвилину.|іф оунлі айд кепт зе рісітс зе хоул діспьют вуд бі сетлд ін е мінет
-If only history were a straightforward lesson we could simply learn once and move on.|Якби ж історія була простим уроком, який можна вивчити раз і рухатися далі.|іф оунлі хістрі вер е стрейтфорвод лесн ві куд сімплі лерн ванс енд мув он
-If only people were as eager to read the full article as to share it.|Якби ж люди так само охоче читали статтю повністю, як її поширюють.|іф оунлі піпл вер ез ігер ту рід зе фул артікл ез ту шер іт
-I wish the rules were applied equally to everyone, regardless of status or connections.|Хотів би я, щоб правила застосовували однаково до всіх, незалежно від статусу чи зв'язків.|ай віш зе рулз вер еплайд ікволі ту евріван рігардлес ов стейтус ор конекшнз
-I wish we hadn't taken such a short-term view of the problem from the start.|Хотів би я, щоб ми від самого початку не дивилися на проблему так короткозоро.|ай віш ві хедн тейкн сач е шорттерм вью ов зе проблем фром зе старт
-I wish I knew then what I know now about setting boundaries at work.|Хотів би я знати тоді те, що знаю тепер про встановлення меж на роботі.|ай віш ай нйю зен вот ай ноу нау абаут сетінґ баундаріз ет верк
-I wish more people understood that disagreeing with someone doesn't mean disrespecting them.|Хотів би я, щоб більше людей розуміли, що незгода з кимось не означає неповаги до нього.|ай віш мор піпл андерстуд зет дисагріїнґ віз самван дазнт мін дисріспектінґ зем
-## Група: Having done… — дієприслівникові звороти у формальній і літературній мові
-Having been burnt once, he now reads every contract line by line before signing.|Одного разу обпікшись, він тепер читає кожен контракт рядок за рядком, перш ніж підписати.|хевінґ бін бернт ванс хі нау редз евері контракт лайн бай лайн біфор сайнінґ
-Having grown up between two cultures, she navigates misunderstandings with remarkable ease.|Виросши між двома культурами, вона з дивовижною легкістю долає непорозуміння.|хевінґ ґроун ап бітвін ту калчерз ші невіґейтс місандерстендінґз віз рімаркабл із
-Having been written in haste, the first draft is rough but surprisingly honest.|Написана нашвидкуруч, перша чернетка груба, але напрочуд щира.|хевінґ бін ритн ін хейст зе ферст драфт із раф бат серпрайзінґлі онест
-Having lived abroad for a decade, I now see my own country with different eyes.|Прожив за кордоном десятиліття, я тепер дивлюся на власну країну іншими очима.|хевінґ лівд аброд фор е декейд ай нау сі май оун каунтрі віз діфрент айз
-Having weighed the risks carefully, the board voted to proceed with the acquisition.|Ретельно зваживши ризики, рада проголосувала за продовження придбання.|хевінґ вейд зе рискс кеофулі зе борд воутід ту просід віз зі акуізішн
-Having reached the summit, we found the view obscured by thick, drifting cloud.|Досягши вершини, ми побачили, що краєвид затуляють густі хмари, які пливли.|хевінґ річт зе самит ві фаунд зе вью обскьюрд бай сик дріфтінґ клауд
-Having taken the time to listen, the mediator proposed a solution both sides could accept.|Знайшовши час вислухати, посередник запропонував рішення, яке могли прийняти обидві сторони.|хевінґ тейкн зе тайм ту лісен зе мідіейтер препоузд е солюшн боус сайдз куд ексепт
-Having been raised on classic cinema, she found modern blockbusters strangely hollow.|Зросла на класичному кіно, вона вважала сучасні блокбастери дивно порожніми.|хевінґ бін рейзд он класік сінема ші фаунд модерн блокбастерз стрейнджлі холоу
-Having spoken to dozens of witnesses, the reporter pieced together a very different account.|Поговоривши з десятками свідків, репортер склав зовсім іншу версію подій.|хевінґ споукн ту дазенз ов вітнесіз зе ріпортер пістт тугезер е вері діфрент екаунт
-Having long been dismissed as a fringe idea, the theory is now taken very seriously.|Довго вважавшись маргінальною ідеєю, теорія тепер сприймається дуже серйозно.|хевінґ лонґ бін дисмист ез е фрідж айдіа зе сіері із нау тейкн вері сіріеслі
-Having been taught to value silence, he found the noisy open-plan office almost unbearable.|Вихований цінувати тишу, він вважав галасливий відкритий офіс майже нестерпним.|хевінґ бін тот ту вельє сайленс хі фаунд зе нойзі оупенплен офіс олмоуст анберебл
-Having read countless novels on the subject, I still found her account startlingly original.|Прочитавши безліч романів на цю тему, я все одно знайшов її розповідь вражаюче оригінальною.|хевінґ ред каунтлес новлз он зе сабджект ай стіл фаунд хер екаунт стартлінґлі оріджінл
-Having navigated three rounds of interviews, he was told the position had been frozen.|Пройшовши три раунди співбесід, він почув, що позицію заморозили.|хевінґ невіґейтід срі раундз ов інтервйюз хі воз тоулд зе позишн хед бін фроузн
-Having tried every alternative, we concluded that the original plan was, in fact, the sensible one.|Спробувавши всі альтернативи, ми дійшли висновку, що початковий план, власне, і був розумним.|хевінґ траїд евері олтернатів ві конклюдід зет зі оріджінл плен воз ін фект зе сенсібл ван
-Having considered the matter at length, I have decided to withdraw my candidacy for the role.|Довго обмірковуючи це питання, я вирішив відкликати свою кандидатуру на цю посаду.|хевінґ консідерд зе матер ет ленкс ай хев дисайдід ту віздро май кендидейсі фор зе роул
-Having come this far together, it would be a shame to abandon the project now.|Пройшовши разом такий шлях, було б прикро кинути проєкт зараз.|хевінґ кам зіс фар тугезер іт вуд бі е шейм ту абендон зе проджект нау
-Having established the facts, we can now turn to the far harder question of responsibility.|Встановивши факти, ми можемо тепер перейти до набагато складнішого питання відповідальності.|хевінґ істеблішт зе фектс ві кен нау терн ту зе фар хардер квесчен ов риспонсібіліті
-## Група: I would be grateful if you could… — формальне прохання
-I would be grateful if you could confirm receipt of my application by the end of this week.|Я був би вдячний, якби ви підтвердили отримання моєї заяви до кінця цього тижня.|ай вуд бі ґрейтфул іф ю куд конфьорм рісіт оф май еплікейшн бай ді енд оф зіс вік
-I would be grateful if you could let me know whether the deadline can be extended slightly.|Я був би вдячний, якби ви повідомили, чи можна трохи продовжити кінцевий термін.|ай вуд бі ґрейтфул іф ю куд лет мі ноу везер зе дедлайн кен бі ікстендід слайтлі
-I would appreciate it if you could forward my message to the person who is responsible.|Буду вдячний, якщо ви перешлете моє повідомлення відповідальній особі.|ай вуд епрішіейт іт іф ю куд фовард май месідж ту зе персн ху із риспонсибл
-Could I trouble you to check whether my documents have actually arrived at your office?|Чи можу я потурбувати вас проханням перевірити, чи мої документи справді дійшли до вашого офісу?|куд ай траблю ю ту чек везер май докьюментс хев екчуалі ерайвд ет йо офіс
-It would be extremely helpful if you could provide a written confirmation of what was agreed on the phone.|Було б надзвичайно корисно, якби ви надали письмове підтвердження того, про що ми домовилися по телефону.|іт вуд бі икстрімлі хелпфул іф ю куд провайд а рітн конфемейшн оф вот воз еґрід он зе фоун
-I was hoping you might be able to clarify a few points before we proceed any further.|Я сподівався, що ви зможете уточнити кілька моментів, перш ніж ми підемо далі.|ай воз хоупінг ю майт бі ейбл ту клерифай а фью поінтс біфо ві просід ені фьозер
-Perhaps you could take another look at my file, as I believe an error has been made.|Можливо, ви могли б ще раз глянути на мою справу, бо я вважаю, що сталася помилка.|пехапс ю куд тейк аназер лук ет май файл ез ай білів ен ера хез бін мейд
-Please do not hesitate to contact me should you have any questions regarding this proposal.|Будь ласка, не вагайтеся зв'язатися зі мною, якщо у вас виникнуть запитання щодо цієї пропозиції.|пліз ду нот хезітейт ту контакт мі шуд ю хев ені квесчнз рігаадінг зіс препоузл
-I trust that this arrangement will be acceptable to all the parties involved in the project.|Сподіваюся, що ця домовленість буде прийнятною для всіх сторін, залучених до проєкту.|ай траст зет зіс еренджмент віл бі экцептабл ту ол зе патіз інволвд ін зе проджект
-We would be grateful for your cooperation in ensuring that all reports are submitted on time.|Ми були б вдячні за вашу співпрацю у забезпеченні того, щоб усі звіти подавалися вчасно.|ві вуд бі ґрейтфул фо йо коуоперейшн ін иншуарінг зет ол рипотс а сабмітід он тайм
-I would like to request an extension of the deadline on the grounds of illness.|Я хотів би попросити продовжити термін у зв'язку з хворобою.|ай вуд лайк ту рикуест ен ікстеншн оф зе дедлайн он зе ґраундз оф ілнес
-Would you mind terribly if I recorded the meeting for the purpose of the minutes?|Чи не будете ви дуже проти, якщо я запишу зустріч для складання протоколу?|вуд ю майнд теребли іф ай рикодід зе мітінґ фо зе перпес оф зе мінітс
-I would appreciate it if we could discuss the terms of my contract in more detail.|Буду вдячний, якщо ми зможемо детальніше обговорити умови мого контракту.|ай вуд епрішіейт іт іф ві куд дискас зе тьомз оф май контракт ін мо дітейл
-I would ask that you give this request your earliest possible attention, as time is of the essence.|Прошу якнайшвидше розглянути цей запит, адже час має вирішальне значення.|ай вуд аск зет ю ґів зіс рикуест йор ерліест посибл етеншн ез тайм із оф зі есенс
-## Група: I am writing to… — початок формального листа
-I am writing to enquire about the apartment that you advertised on the website last Friday.|Пишу, щоб поцікавитися квартирою, яку ви рекламували на сайті минулої п'ятниці.|ай ем райтінґ ту інквайр абаут зі апатмент зет ю едвертайзд он зе вебсайт ласт фрайдей
-Further to our telephone conversation this morning, I would like to confirm the main points we discussed.|Відповідно до нашої сьогоднішньої телефонної розмови, хочу підтвердити основні питання, які ми обговорили.|фьозер ту ауер телифоун конвесейшн зіс монінґ ай вуд лайк ту конфьорм зе мейн поінтс ві дискаст
-With reference to your letter of the tenth, I would like to make the following comments.|Щодо вашого листа від десятого числа, хочу зробити такі зауваження.|віз референс ту йо летер оф зе тенс ай вуд лайк ту мейк зе фолоуінґ коментс
-Please find attached the documents you requested, together with a brief cover letter.|У вкладенні ви знайдете документи, які ви просили, разом із коротким супровідним листом.|пліз файнд етачт зе докьюментс ю рикуестід туґезер віз а бріф кавер летер
-Following our meeting last Tuesday, I would like to summarise what we agreed upon.|Після нашої зустрічі минулого вівторка хочу підсумувати, про що ми домовилися.|фолоуінґ ауер мітінґ ласт тьюздей ай вуд лайк ту самерайз вот ві еґрід эпон
-I am contacting you in connection with a parking fine that I believe was issued in error.|Звертаюся до вас у зв'язку зі штрафом за паркування, який, на мою думку, виписали помилково.|ай ем контактінґ ю ін конекшн віз а паркінґ файн зет ай білів воз ишуд ін ера
-I regret to inform you that we are unable to offer you the position at this time.|З жалем повідомляємо, що наразі ми не можемо запропонувати вам цю посаду.|ай ріґрет ту інформ ю зет ві а анейбл ту офер ю зе позішн ет зіс тайм
-In response to your enquiry, I am delighted to confirm that we have rooms available next weekend.|У відповідь на ваш запит із радістю підтверджую, що на наступні вихідні в нас є вільні номери.|ін риспонс ту йо інквайрі ай ем дилайтід ту конфьорм зет ві хев румз евейлебл некст вікенд
-Thank you for your prompt reply, which I received this morning and read with great interest.|Дякую за вашу швидку відповідь, яку я отримав сьогодні вранці й прочитав із великою цікавістю.|сенк ю фо йо промпт риплай віч ай рисівд зіс монінґ енд рід віз ґрейт інтрист
-Please accept my sincere apologies for the delay in responding to your earlier message.|Будь ласка, прийміть мої щирі вибачення за затримку з відповіддю на ваше попереднє повідомлення.|пліз ексепт май синсіа ейпололіз фо зе дилей ін риспондінґ ту йо ерліер месідж
-Having reviewed your proposal carefully, we have decided to proceed on the terms you outlined.|Ретельно розглянувши вашу пропозицію, ми вирішили діяти на запропонованих вами умовах.|хевінґ рівюд йо препоузл кеафулі ві хев дисайдід ту просід он зе тьомз ю аутлайнд
-Unfortunately, I will not be able to attend the hearing, and I would therefore like to request a new date.|На жаль, я не зможу бути присутнім на слуханні, тому хотів би попросити призначити нову дату.|анфочнетлі ай віл нот бі ейбл ту етенд зе хірінґ енд ай вуд зеафо лайк ту рикуест а нью дейт
-We have received your complaint and would like to assure you that it is being investigated.|Ми отримали вашу скаргу й хочемо запевнити вас, що її розслідують.|ві хев рисівд йо комплейнт енд вуд лайк ту ешуа ю зет іт із бііґ інвестіґейтід
-Should you require any further clarification, please feel free to contact me at any time.|Якщо вам потрібні додаткові роз'яснення, будь ласка, зв'язуйтеся зі мною будь-коли.|шуд ю рикваєр ені фьозер клерифікейшн пліз філ фрі ту контакт мі ет ені тайм
-## Група: Оренда житла — lease, landlord, deposit
-My landlord has increased the rent by six percent, which seems to exceed the legal limit.|Мій орендодавець підвищив орендну плату на шість відсотків, що, здається, перевищує законний ліміт.|май лендлод хез інкрист зе рент бай сікс персент віч сімз ту іксід зе лігл лімит
-The tenancy agreement states that subletting is not permitted without the written consent of the owner.|У договорі найму сказано, що піднаймати житло без письмової згоди власника заборонено.|зе тененсі еґрімент стейтс зет саблетінґ із нот пемітід візаут зе рітн консент оф зі оунер
-I'm afraid the landlord is withholding part of my deposit for damage that was already there when I moved in.|Боюся, орендодавець утримує частину моєї застави за пошкодження, які вже були там, коли я заселився.|айм ефрейд зе лендлод із візхоулдінґ пат оф май дипозіт фо демідж зет воз олреді зеа вен ай мувд ін
-Before we hand back the keys, we should go through the apartment together and take photographs.|Перш ніж ми повернемо ключі, нам слід разом оглянути квартиру й зробити фотографії.|біфо ві хенд бек зе кіз ві шуд ґоу сру зі апатмент туґезер енд тейк фоутоґрафс
-The rent committee can assess whether the rent you are paying is actually reasonable.|Комісія з питань оренди може оцінити, чи розумна орендна плата, яку ви сплачуєте.|зе рент коміті кен есес везер зе рент ю а пейінґ із ексчуалі різнабл
-The mould in the bathroom is a defect that the landlord is obliged to repair.|Пліснява у ванній — це дефект, який орендодавець зобов'язаний усунути.|зе моулд ін зе басрум із а дифект зет зе лендлод із облайджд ту ріпеа
-If the heating breaks down in winter, the owner must arrange a repair without undue delay.|Якщо взимку зламається опалення, власник мусить організувати ремонт без зайвих зволікань.|іф зе хітінґ брейкс даун ін вінтер зі оунер маст ереїндж а ріпеа віздаут андью дилей
-My neighbours keep complaining about noise, even though I'm not breaking any of the house rules.|Мої сусіди постійно скаржаться на шум, хоча я не порушую жодного з правил проживання.|май нейбез кіп комплейнінґ абаут нойз івн зоу айм нот брейкінґ ені оф зе хаус рулз
-He signed the contract without reading the small print, which turned out to be a costly mistake.|Він підписав контракт, не прочитавши дрібного шрифту, і це виявилося дорогою помилкою.|хі сайнд зе контракт візаут рідінґ зе смол принт віч тьонд аут ту бі а костлі містейк
-We are looking for a place with a permanent contract, since temporary ones are quite insecure.|Ми шукаємо житло з безстроковим контрактом, адже тимчасові досить ненадійні.|ві а лукінґ фо а плейс віз а пемененнт контракт сінс темперері ванз а квайт інсикьюа
-The agency charged us a fee that is actually prohibited under Dutch rental law.|Агенція стягнула з нас плату, яку насправді забороняє нідерландське законодавство про оренду.|зі ейдженсі чаджд ас а фі зет із ексчуалі прохібітід андер дач рентл ло
-Our lease expires at the end of August, and we haven't heard anything about an extension.|Наш договір оренди спливає наприкінці серпня, а про продовження ми нічого не чули.|ауер лис ікспайез ет зі енд оф огест енд ві хевнт хьод энісінґ абаут ен ікстеншн
-Could you confirm in writing that the deposit is being held in a separate account?|Чи не могли б ви письмово підтвердити, що застава зберігається на окремому рахунку?|куд ю конфьорм ін райтінґ зет зе дипозіт із бііґ хелд ін а сеперет екаунт
-I wasn't aware that I needed the landlord's approval before putting up a satellite dish.|Я не знав, що мені потрібна згода орендодавця, перш ніж встановлювати супутникову антену.|ай вознт евеа зет ай нідід зе лендлодз епрувл біфо путінґ ап а сателайт диш
-## Група: Податкова, страхування — tax office, insurance
-I need to file my tax return before the first of May, or I'll be fined.|Мені потрібно подати податкову декларацію до першого травня, інакше мене оштрафують.|ай нід ту файл май текс ритьон біфо зе фьост оф мей о айл бі файнд
-Could you explain whether my travel expenses are deductible against my income?|Чи не могли б ви пояснити, чи можна відняти мої витрати на проїзд від доходу?|куд ю иксплейн везер май травл икспенсіз а дидактибл егенст май інкам
-The excess on my health insurance is quite high, so I try not to visit the doctor unnecessarily.|Власний ризик за моєю медичною страховкою досить високий, тому я намагаюся без потреби не ходити до лікаря.|зі иксес он май хелс иншуранс із квайт хай соу ай трай нот ту візит зе доктер аннесесерили
-Please note that the claim will only be processed once we have received all supporting documents.|Зверніть увагу, що заяву буде опрацьовано лише після того, як ми отримаємо всі супровідні документи.|пліз ноут зет зе клейм віл оунлі бі просестт ванс ві хев рисівд ол сепотінґ докьюментс
-I'm entitled to a healthcare allowance if my income stays below a certain threshold.|Я маю право на медичну допомогу від держави, якщо мій дохід залишається нижче певного порогу.|айм ентайтлд ту а хелскеа елауанс іф май інкам стейз билоу а сьотн срешоулд
-Could you tell me which deductions I can apply for as a self-employed person?|Чи не могли б ви сказати, які відрахування я можу заявити як самозайнята особа?|куд ю тел мі віч дидакшнз ай кен еплай фо ез а селфемплойд пєрсн
-If you disagree with the decision, you may appeal to the court within the stated period.|Якщо ви не згодні з рішенням, ви можете оскаржити його в суді протягом зазначеного терміну.|іф ю дісегрі віз зе дисіжн ю мей епіл ту зе кот візін зе стейтід піріод
-My accountant says that I can deduct part of my home office costs from my taxable income.|Мій бухгалтер каже, що я можу відняти частину витрат на домашній офіс від оподатковуваного доходу.|май екаунтант сез зет ай кен дидакт пат оф май хоум офіс костс фром май таксабл інкам
-The mortgage interest relief has been reduced in recent years, which affects many homeowners.|Податкова пільга на відсотки за іпотекою в останні роки зменшилася, що зачіпає багатьох власників житла.|зе мөгідж інтрист рилиф хез бін ридьюст ін рисент йірз віч афектс мені хоумоунез
-The assessor came to inspect the damage and will send a report within ten working days.|Оцінювач приходив оглянути шкоду й надішле звіт протягом десяти робочих днів.|зі есесер кейм ту інспект зе демідж енд віл сенд а рипот візін тен воркінґ дейз
-It's advisable to take out legal expenses cover, since disputes can become surprisingly expensive.|Доцільно оформити страхування юридичних витрат, адже спори можуть бути напрочуд дорогими.|іц едвайзабл ту тейк аут лігл икспенсіз кавер сінс диспьютс кен бикам сепрайзінглі икспенсів
-Having moved abroad halfway through the year, I have to file a special form for part-year residents.|Оскільки я переїхав за кордон посеред року, мушу подати особливу форму для тих, хто жив у країні лише частину року.|хевінґ мувд аброд хафвей сру зе йір ай хев ту файл а спешл фом фо пат йір резидентс
-When you receive the final assessment, check carefully that all your deductions have been taken into account.|Коли отримаєте остаточне нарахування, уважно перевірте, чи враховано всі ваші відрахування.|вен ю рисів зе файнл есесмент чек кеафулі зет ол йо дидакшнз хев бін тейкн інту екаунт
-My claim was rejected on a technicality, so I'm considering asking for a second opinion.|Мою заяву відхилили через формальну дрібницю, тож я думаю попросити другу думку.|май клейм воз риджектід он а текнікеліті соу айм консидерінґ аскінґ фо а секнд опіньон
-## Група: I take your point, but… — поступка в дебатах
-That's a fair point, although I think we should look at the bigger picture.|Слушне зауваження, хоча, мабуть, нам слід глянути на ширшу картину.|зетс а феа поінт олзоу ай сінк ві шуд лук ет зе біґер пікчер
-You may well be right, but I'd like to hear the other side before deciding.|Цілком можливо, що ви маєте рацію, але я хотів би почути й іншу сторону, перш ніж вирішувати.|ю мей вел бі райт бат айд лайк ту хіа зі азер сайд біфо дисайдінґ
-With the greatest respect, I think you're overlooking one rather important detail here.|З найбільшою повагою, але, здається, ви тут не помічаєте одну досить важливу деталь.|віз зе ґрейтест риспект ай сінк йо оверлукінґ ван раззер імпотант дітейл хіа
-I understand your concern, but I'm afraid I can't agree with your conclusion.|Я розумію ваше занепокоєння, але, боюся, не можу погодитися з вашим висновком.|ай андерстенд йо консьорн бат айм ефрейд ай кант еґрі віз йо конклюжн
-I'm willing to concede that point, provided you accept that costs are a serious issue.|Я готовий визнати цей аргумент, якщо ви погодитеся, що витрати — серйозна проблема.|айм вілінґ ту консід зет поінт провайдід ю ексепт зет костс а а сіріас ішу
-Fair enough, but surely you'd agree that the burden of proof lies with those proposing the change.|Гаразд, але ви ж погодитеся, що тягар доведення лежить на тих, хто пропонує зміни.|феа інаф бат шуалі юд еґрі зет зе бьодн оф пруф лайз віз зоуз препоузінґ зе чейндж
-Granted, cycling is cheaper, but not everyone lives close enough to make it a realistic option.|Звісно, їздити велосипедом дешевше, але не всі живуть достатньо близько, щоб це було реальним варіантом.|ґрантід сайклінґ із чіпер бат нот евріван лівз клоус інаф ту мейк іт а ріелістик опшн
-I'm not saying you're wrong, merely that the evidence you've presented is far from conclusive.|Я не кажу, що ви неправі, лише що докази, які ви навели, далеко не остаточні.|айм нот сейінґ йо ронґ міалі зет зі евіденс юв призентід із фа фром конклюсів
-Yes, that's one way of looking at it, but it's hardly the only one.|Так, це один зі способів дивитися на це, але навряд чи єдиний.|єс зетс ван вей оф лукінґ ет іт бат іц хадлі зі оунлі ван
-I'd be the first to admit that I might be wrong, but I doubt it.|Я перший визнав би, що можу помилятися, але сумніваюся в цьому.|айд бі зе фьост ту едміт зет ай майт бі ронґ бат ай даут іт
-I don't wish to be difficult, but I think we're getting a little ahead of ourselves.|Не хочу ускладнювати, але, здається, ми трохи забігаємо наперед.|ай доунт віш ту бі дифікалт бат ай сінк віа ґетінґ а літл ехед оф ауселвз
-I'm sympathetic to that view, although I think it underestimates how complicated the situation really is.|Мені близька така позиція, хоча, гадаю, вона недооцінює, наскільки складна ця ситуація насправді.|айм симпасетик ту зет вью олзоу ай сінк іт андеестімейтс хау комплікейтід зе ситьюейшн ріалі із
-I'm afraid I'll have to disagree with you there, though I respect your reasoning.|Боюся, тут я мушу з вами не погодитися, хоча й поважаю вашу логіку.|айм ефрейд айл хев ту дисегрі віз ю зеа зоу ай риспект йо різнінґ
-We'll have to agree to disagree on this one, but I've enjoyed the discussion.|Доведеться залишитися кожен при своїй думці, але мені сподобалася дискусія.|віл хев ту еґрі ту дисегрі он зіс ван бат айв инджойд зе дискашн
-## Група: It could be argued that… — аргументація та докази
-The evidence suggests that most people overestimate how much they would save by working from home.|Докази свідчать, що більшість людей переоцінюють, скільки вони заощадили б, працюючи вдома.|зі евіденс седжестс зет моуст піпл оверестімейт хау мач зей вуд сейв бай воркінґ фром хоум
-It is widely believed that cycling reduces traffic, although the data is somewhat mixed.|Загальноприйнято вважати, що велосипеди зменшують затори, хоча дані дещо суперечливі.|іт із вайдлі билівд зет сайклінґ ридьюсіз трафік олзоу зе дейта із самвот микст
-It would be naive to assume that everyone will simply follow the new rules.|Було б наївно вважати, що всі просто дотримуватимуться нових правил.|іт вуд бі найів ту есьюм зет евріван віл симплі фолоу зе нью рулз
-If anything, the latest figures reinforce the argument that we need a different approach.|Якщо на те пішло, останні цифри лише підсилюють аргумент, що нам потрібен інший підхід.|іф енісінґ зе лейтист фіґез ріинфос зі аґьюмент зет ві нід а діферент епроуч
-Proponents of the plan maintain that it will create jobs, but they rarely say how many.|Прихильники плану наполягають, що він створить робочі місця, але рідко кажуть, скільки саме.|препоунентс оф зе план мейнтейн зет іт віл крієйт джобз бат зей реалі сей хау мені
-To put it another way, we're asking people to pay more and receive less.|Іншими словами, ми просимо людей платити більше, а отримувати менше.|ту пут іт аназер вей віа аскінґ піпл ту пей мо енд рисів лес
-On balance, I'd say the advantages of a four-day week outweigh the disadvantages.|Зваживши все, я б сказав, що переваги чотириденного робочого тижня переважують недоліки.|он беленс айд сей зі едвантіджіз оф а фо дей вік аутвей зе дисадвантіджіз
-The government's argument is superficially attractive, but it collapses under closer scrutiny.|Аргумент уряду на перший погляд привабливий, але руйнується при ближчому розгляді.|зе ґаверментс аґьюмент із сьюпефішлі етрактів бат іт колапсіз андер клоусер скрутіні
-There is no denying that the housing shortage is serious, but blaming newcomers is simplistic.|Не можна заперечувати, що брак житла — серйозна проблема, але звинувачувати новоприбулих надто спрощено.|зеа із ноу дінайінґ зет зе хаузінґ шотідж із сіріас бат блеймінґ ньюкамерз із симплістик
-What matters, ultimately, is not who is right, but what actually works in practice.|Зрештою, важить не те, хто правий, а те, що насправді працює на практиці.|вот матез алтіматлі із нот ху із райт бат вот ексчуалі воркс ін практис
-This begs the question of who gets to decide what counts as reasonable.|Тут постає питання, хто має право вирішувати, що вважати розумним.|зіс беґз зе квесчн оф ху ґетс ту дисайд вот каунтс ез різнабл
-Needless to say, a decision of this magnitude requires broader consultation than we've had so far.|Зайве казати, що рішення такого масштабу потребує ширших консультацій, ніж ті, що ми провели досі.|нідлес ту сей а дисіжн оф зіс меґнитьюд рикваєз бродер консалтейшн зен вів хед соу фа
-Far from solving the problem, the new regulation has arguably made it considerably worse.|Новий регламент не лише не розв'язав проблему, а, можна сказати, значно її погіршив.|фа фром солвінґ зе проблем зе нью реґьюлейшн хез агьюабли мейд іт консідерібли вьос
-## Група: Іронія та применшення — understatement
-Well, that went rather better than expected, considering the whole thing nearly collapsed twice.|Що ж, усе минуло краще, ніж очікувалося, зважаючи на те, що все ледь не розвалилося двічі.|вел зет вент раззер бетер зен икспектід консидерінґ зе хоул сінґ нірлі колапст твайс
-The train was a little late today, by which I mean forty minutes.|Потяг сьогодні трохи запізнився, тобто на сорок хвилин.|зе трейн воз а літл лейт тудей бай віч ай мін фоті мінітс
-Oh, brilliant, another software update right before the presentation; just what I needed.|О, чудово, ще одне оновлення програми прямо перед презентацією — саме те, що мені було потрібно.|оу брильянт аназер софтвеа апдейт райт біфо зе призентейшн джаст вот ай нідід
-He's not exactly the most punctual person I know, as he arrived after the cake was finished.|Він не надто пунктуальна людина: прийшов уже після того, як торт з'їли.|хіз нот иґзактлі зе моуст панктьюел пєрсн ай ноу ез хі ерайвд афтер зе кейк воз фініст
-Thanks for the helpful feedback, which will no doubt be very useful if I ever travel back in time.|Дякую за корисний відгук, який, безперечно, дуже знадобиться, якщо я колись подорожуватиму в часі.|сенкс фо зе хелпфул фідбек віч віл ноу даут бі вері юсфул іф ай евер травл бек ін тайм
-It's a minor inconvenience, really; the whole kitchen is only slightly on fire.|Це справді незначна незручність: уся кухня лише трохи горить.|іц а майнер інконвінієнс ріалі зе хоул кітчин із оунлі слайтлі он файєр
-I'm sure the tax office will reply any day now, probably before the next ice age.|Я певен, що податкова відповість будь-якого дня, ймовірно, ще до наступного льодовикового періоду.|айм шуа зе текс офіс віл риплай ені дей нау пробаблі біфо зе некст айс ейдж
-He described the cycling trip as a bit of a stroll, then needed two days to recover.|Він назвав велопоїздку невеликою прогулянкою, а потім потребував двох днів, щоб оговтатися.|хі дискрайбд зе сайклінґ тріп ез а біт оф а строул зен нідід ту дейз ту рикавер
-What a surprise, the one day I forget my umbrella is the day it pours.|Який сюрприз: єдиний день, коли я забув парасольку, — це день, коли ллє як із відра.|вот а сепрайз зе ван дей ай фоґет май амбрела із зе дей іт позз
-The queue at the town hall was relatively short, if you ignore the part around the corner.|Черга в ратуші була відносно короткою, якщо не рахувати частину за рогом.|зе кью ет зе таун хол воз релативлі шот іф ю іґно зе пат раунд зе кона
-Our flat is cosy, which is the estate agent's polite way of saying it's tiny.|Наша квартира затишна — так ріелтор ввічливо каже, що вона крихітна.|ауер флет із коузі віч із зі истейт ейджентс полайт вей оф сейінґ іц тайні
-Needless to say, the instructions were perfectly clear, provided you could read minds.|Звісно, інструкції були цілком зрозумілими, якщо ви вміли читати думки.|нідлес ту сей зі инстракшнз вер пьофіктлі клір провайдід ю куд рід майндз
-I'm sure it's just a coincidence that the lift breaks down every time I'm carrying shopping.|Я певен, що це випадковість, що ліфт ламається щоразу, коли я несу покупки.|айм шуа іц джаст а коуинсиденс зет зе ліфт брейкс даун еврі тайм айм керіїнґ шопінґ
-Everything's under control, said the man standing next to the burning toaster.|«Усе під контролем», — сказав чоловік, що стояв поруч із палаючим тостером.|еврінґз андер контроул сед зе мен стендінґ некст ту зе бьнінґ тоустер
-## Група: Точні сполучники — notwithstanding, whereas, insofar as
-Whereas the first proposal focuses on cost, the second one concentrates mainly on quality and speed.|Тоді як перша пропозиція зосереджена на вартості, друга здебільшого стосується якості та швидкості.|веараз зе фьост препоузл фоукусіз он кост зе секнд ван консентрейтс мейнлі он кволіті енд спід
-Insofar as I understand the regulations, you don't need a permit for such a small shed.|Наскільки я розумію правила, для такої маленької прибудови дозвіл не потрібен.|інсоуфа ез ай андерстенд зе реґьюлейшнз ю доунт нід а пьміт фо сач а смол шед
-He is highly qualified; nevertheless, he was not shortlisted for the job.|Він дуже кваліфікований, проте його не внесли до короткого списку кандидатів.|хі із хайлі кволіфайд невезелес хі воз нот шотлістід фо зе джоб
-We will proceed as planned unless we receive instructions to the contrary before Friday.|Ми діятимемо за планом, якщо до п'ятниці не отримаємо протилежних вказівок.|ві віл просід ез плеад анлес ві рисів инстракшнз ту зе контрері біфо фрайдей
-Provided that all parties agree, the contract can be amended at any point during its term.|За умови згоди всіх сторін договір можна змінити в будь-який момент протягом його дії.|провайдід зет ол патіз еґрі зе контракт кен бі емендід ет ені поінт дьюрінґ іц тьом
-Despite having been warned repeatedly, the company continued to ignore the safety regulations.|Попри численні попередження, компанія й далі ігнорувала правила безпеки.|диспайт хевінґ бін вонд ріпітідлі зе кампані континьюд ту іґно зе сейфті реґьюлейшнз
-In so far as possible, we try to answer every enquiry within two working days.|Наскільки це можливо, ми намагаємося відповідати на кожен запит протягом двох робочих днів.|ін соу фа ез посибл ві трай ту ансер еврі інквайрі візін ту воркінґ дейз
-Consequently, anyone who fails to register by the end of the month will be fined.|Отже, кожного, хто не зареєструється до кінця місяця, буде оштрафовано.|консиквентлі еніван ху фейлз ту реджистер бай зі енд оф зе манс віл бі файнд
-Whether or not the proposal succeeds, it has at least started a useful debate.|Незалежно від того, чи вдасться пропозиція, вона принаймні розпочала корисну дискусію.|везер о нот зе препоузл сиксідз іт хез ет ліст статід а юсфул дибейт
-Granted that the original plan was flawed, it doesn't follow that the new one is any better.|Припустимо, що початковий план був хибним, але з цього не випливає, що новий кращий.|ґрантід зет зі оріджинл план воз флод іт дазнт фолоу зет зе нью ван із ені бетер
-Whilst I sympathise with your position, my hands are tied by the existing legislation.|Хоча я співчуваю вашому становищу, чинне законодавство зв'язує мені руки.|вайлст ай симпасайз віз йо позішн май хендз а тайд бай зі иґзистінґ леджислейшн
-So long as the rent is paid on time, the landlord has no reason to complain.|Поки оренда сплачується вчасно, у орендодавця немає підстав скаржитися.|соу лонґ ез зе рент із пейд он тайм зе лендлод хез ноу різн ту комплейн
-In view of the circumstances, we have decided to waive the usual administration fee.|З огляду на обставини, ми вирішили не стягувати звичайний адміністративний збір.|ін вью оф зе сьокамстенсіз ві хев дисайдід ту вейв зе южуел адміністрейшн фі
-Not only did he apologise, but he also offered to cover the full cost of the repair.|Він не лише вибачився, а й запропонував покрити всю вартість ремонту.|нот оунлі дид хі епололайз бат хі олзоу офед ту кавер зе фул кост оф зе ріпеа
-## Група: Звернення до муніципалітету та держслужб — formal enquiries
-I would like to make an appointment at the town hall to register my new address.|Я хотів би записатися на прийом у ратуші, щоб зареєструвати свою нову адресу.|ай вуд лайк ту мейк ен епоінтмент ет зе таун хол ту реджистер май нью едрес
-I've been living here for six months, but my residence permit still hasn't been renewed.|Я живу тут уже півроку, але мій дозвіл на проживання досі не продовжили.|айв бін лівінґ хіа фо сікс манс бат май резіденс пьміт стіл хезнт бін рінюд
-Do I need to make an appointment, or can I simply walk in during opening hours?|Чи потрібно записуватися, чи я можу просто зайти в робочий час?|ду ай нід ту мейк ен епоінтмент о кен ай симплі вок ін дьюрінґ оупнінґ ауез
-Could you tell me whether a translated and legalised copy of my birth certificate is required?|Чи не могли б ви сказати, чи потрібна перекладена й легалізована копія мого свідоцтва про народження?|куд ю тел мі везер а транслейтід енд лігелайзд копі оф май бьс сетифікет із рикваєд
-Would it be possible to receive the decision in writing, so that I can appeal if necessary?|Чи можна отримати рішення письмово, щоб я міг оскаржити його в разі потреби?|вуд іт бі посибл ту рисів зе дисіжн ін райтінґ соу зет ай кен епіл іф несесері
-Is there a fee for replacing a lost passport, and how long does the procedure take?|Чи є плата за заміну втраченого паспорта і скільки триває ця процедура?|із зеа а фі фо риплейсінґ а лост паспот енд хау лонґ даз зе просіджер тейк
-Our neighbourhood association would like to organise a street party and needs a permit from the municipality.|Наша асоціація мешканців району хоче організувати вуличне свято й потребує дозволу від муніципалітету.|ауер нейбехуд есоусіейшн вуд лайк ту оґенайз а стріт паті енд нідз а пьміт фром зе мьюнісипаліті
-I'd like to deregister from this address, as I'm leaving the country at the end of the month.|Я хотів би виписатися з цієї адреси, бо наприкінці місяця виїжджаю з країни.|айд лайк ту диререджистер фром зіс едрес ез айм лівінґ зе кантрі ет зі енд оф зе манс
-Could you confirm that my application was received, and tell me the expected processing time?|Чи не могли б ви підтвердити, що мою заяву отримано, і повідомити орієнтовний термін розгляду?|куд ю конфьорм зет май еплікейшн воз рисівд енд тел мі зі икспектід просесінґ тайм
-I would like to object to the decision, since the reasons given are not entirely accurate.|Я хотів би заперечити проти цього рішення, оскільки наведені причини не зовсім точні.|ай вуд лайк ту обджект ту зе дисіжн сінс зе різнз ґівн а нот интайєрлі екьюрит
-What exactly counts as proof of address when I apply for a bank account?|Що саме вважається підтвердженням адреси, коли я відкриваю банківський рахунок?|вот иґзактлі каунтс ез пруф оф едрес вен ай еплай фо а бенк екаунт
-The municipality has informed us that the road will be closed for repairs for the next three months.|Муніципалітет повідомив нас, що дорогу буде закрито на ремонт протягом наступних трьох місяців.|зе мьюнісипаліті хез інфомд ас зет зе роуд віл бі клоузд фо ріпеаз фо зе некст срі мансс
-They've asked me to submit additional evidence, although I'm quite sure I sent everything last month.|Мене попросили подати додаткові докази, хоча я цілком певен, що надіслав усе минулого місяця.|зейв аскт мі ту сабмит адішнл евіденс олзоу айм квайт шуа ай сент еврісінґ ласт манс
-It says here that I am required to register with a GP within four months of arriving.|Тут сказано, що я зобов'язаний зареєструватися в сімейного лікаря протягом чотирьох місяців після приїзду.|іт сез хіа зет ай ем рикваєд ту реджистер віз а джі пі візін фо мансс ов ерайвінґ
-## Група: It has come to my attention that… — офіційні оголошення, пасив
-It has come to my attention that several invoices have not been paid within the agreed period.|Мені стало відомо, що кілька рахунків не було сплачено в узгоджений термін.|іт хез кам ту май етеншн зет севрл інвойсіз хев нот бін пейд візін зі еґрід піріод
-It is hereby confirmed that your request for leave has been approved for the period stated.|Цим підтверджується, що вашу заяву на відпустку схвалено на вказаний період.|іт із хіабай конфьмд зет йо рикуест фо лів хез бін епрувд фо зе піріод стейтід
-You are hereby notified that the contract will be terminated unless payment is received by Friday.|Цим повідомляємо вас, що контракт буде розірвано, якщо оплату не отримають до п'ятниці.|ю а хіабай ноутифайд зет зе контракт віл бі тьмінейтід анлес пеймент із рисівд бай фрайдей
-The tenants are requested to refrain from leaving bicycles in the hallway or the staircase.|Орендарів просять не залишати велосипеди в коридорі чи на сходах.|зе тенантс а рикуестід ту рифрейн фром лівінґ байсиклз ін зе холвей о зе стеакейс
-We were informed that the application had been rejected, although no reason was given at the time.|Нас повідомили, що заяву відхилено, хоча на той момент жодної причини не назвали.|ві вер інфомд зет зі еплікейшн хед бін риджектід олзоу ноу різн воз ґівн ет зе тайм
-It is regrettable that the matter was not brought to our attention at an earlier stage.|Шкода, що нам не повідомили про цю справу на ранішому етапі.|іт із ригретабл зет зе матер воз нот броут ту ауер етеншн ет ен ерліер стейдж
-You are advised to retain a copy of this letter for your own records.|Радимо вам зберегти копію цього листа для власного архіву.|ю а едвайзд ту ритейн а копі оф зіс летер фо йор оун рикодз
-The deadline for submitting the form has been extended until the end of next week.|Крайній термін подання форми продовжено до кінця наступного тижня.|зе дедлайн фо сабмітінґ зе фом хез бін икстендід антіл зі енд оф некст вік
-The board was assured that all necessary measures had been taken to prevent a repetition of the incident.|Раду запевнили, що вжито всіх необхідних заходів, аби запобігти повторенню інциденту.|зе бод воз ешуд зет ол несесері межез хед бін тейкн ту привент а рипетішн оф зі інсидент
-Please be aware that personal data will be processed in accordance with the privacy regulations.|Зверніть увагу, що персональні дані оброблятимуться відповідно до правил про конфіденційність.|пліз бі евеа зет пєрсонл дейта віл бі просестт ін екордінс віз зе прайвесі реґьюлейшнз
-The undersigned hereby declares that the information provided in this form is true and complete.|Той, хто підписався нижче, цим заявляє, що інформація, надана в цій формі, правдива й повна.|зі андесайнд хіабай диклеаз зет зі інфомейшн провайдід ін зіс фом із тру енд комплит
-No further action will be taken, provided that the outstanding amount is settled within fourteen days.|Жодних подальших дій не вживатимуть, за умови що непогашену суму буде сплачено протягом чотирнадцяти днів.|ноу фьозер екшн віл бі тейкн провайдід зет зі аутстендінґ емаунт із сетлд візін фотін дейз
-It is with great regret that we announce the closure of the branch at the end of June.|З великим жалем повідомляємо про закриття відділення наприкінці червня.|іт із віз ґрейт ригрет зет ві анаунс зе клоужер оф зе бранч ет зі енд оф джун
-It was pointed out, quite rightly, that the proposed schedule was hopelessly unrealistic.|Цілком слушно було зазначено, що запропонований графік безнадійно нереалістичний.|іт воз поінтід аут квайт райтлі зет зе препоузд шедьюл воз хоуплеслі анріелістик
+window.RAW_SENT=(window.RAW_SENT||"")+`
+## Група: C2 · 4751–5000
+swamp|болото, трясовина|свомп|The path crosses a swamp.|Стежка проходить через болото.
+swan|лебідь|свон|A swan swam across the lake.|Лебідь пропливла озером.
+synthesis|синтез|сінтесіс|Photosynthesis is a type of synthesis in plants.|Фотосинтез — це різновид синтезу в рослинах.
+tasty|смачний|тейсті|This soup is really tasty.|Цей суп справді смачний.
+teammate|товариш по команді|тімейт|My teammate scored two goals.|Мій товариш по команді забив два голи.
+testify|свідчити, давати показання|тестіфай|She will testify in court tomorrow.|Завтра вона даватиме показання в суді.
+tolerate|терпіти, миритися|толерейт|I can't tolerate loud music at night.|Я не можу терпіти гучну музику вночі.
+treason|державна зрада|трізн|He was accused of treason.|Його звинуватили в державній зраді.
+urine|сеча|юерін|The doctor asked for a urine sample.|Лікар попросив здати аналіз сечі.
+vanilla|ваніль|ванілла|I'd like vanilla ice cream, please.|Я б хотів ванільне морозиво, будь ласка.
+violet|фіалка; фіолетовий|вайолет|She picked a violet from the garden.|Вона зірвала фіалку в саду.
+activation|активація|ектівейшн|You need an activation code to use the card.|Щоб користуватися карткою, потрібен код активації.
+afterward|потім, згодом|афтервед|We had dinner and went for a walk afterward.|Ми повечеряли, а потім пішли гуляти.
+allocated|виділений, розподілений|елокейтід|Each team has an allocated parking space.|Кожна команда має виділене місце для паркування.
+applause|оплески|еплоз|The audience gave her a big round of applause.|Глядачі нагородили її гучними оплесками.
+bald|лисий|болд|My grandfather went bald at forty.|Мій дідусь облисів у сорок років.
+boil|кип'ятити, варити|бойл|Boil the potatoes for fifteen minutes.|Вари картоплю пʼятнадцять хвилин.
+borough|район міста; містечко|бере|He lives in a quiet borough of London.|Він живе в тихому районі Лондона.
+breakthrough|прорив, відкриття|брейкфру|Scientists announced a breakthrough in cancer research.|Науковці оголосили про прорив у дослідженнях раку.
+cone|конус; ріжок|коун|I'd like a cone of strawberry ice cream.|Я б хотів ріжок полуничного морозива.
+convey|передавати, доносити|конвей|It's hard to convey how happy I am.|Важко передати, наскільки я щасливий.
+critique|критичний аналіз, рецензія|кританік|The teacher gave a detailed critique of my essay.|Вчитель дав детальний розбір мого есе.
+decay|гниття, розпад; гнити|дікей|Sugar causes tooth decay.|Цукор спричиняє руйнування зубів.
+depressing|гнітючий, пригнічуючий|діпресінг|The weather in November is really depressing.|Погода в листопаді справді гнітюча.
+dessert|десерт|дізерт|What would you like for dessert?|Що ви бажаєте на десерт?
+diagnostic|діагностичний|дайаґностік|The mechanic ran a diagnostic test on my car.|Механік провів діагностику моєї машини.
+differential|різниця; диференціальний|діференшл|There is a price differential between the two shops.|Між цими двома магазинами є різниця в цінах.
+discourse|дискусія, розмова|діскорс|The politician changed the tone of public discourse.|Політик змінив тон публічної дискусії.
+dominance|домінування, перевага|домінанс|The team's dominance continued all season.|Домінування команди тривало весь сезон.
+economically|економічно, ощадливо|ікономікелі|The company is doing well economically.|Компанія почувається добре в економічному плані.
+entertain|розважати; приймати гостей|ентертейн|We like to entertain friends at home.|Ми любимо приймати друзів удома.
+exploit|експлуатувати, використовувати|експлойт|Some companies exploit cheap labor.|Деякі компанії експлуатують дешеву робочу силу.
+fireworks|феєрверк|файєрверкс|We watched the fireworks on New Year's Eve.|Ми дивилися феєрверк у новорічну ніч.
+gateway|вхід, ворота|ґейтвей|Rotterdam is a gateway to Europe.|Роттердам — це ворота до Європи.
+humidity|вологість|хʼюмідіті|The humidity is high today.|Сьогодні висока вологість.
+humour|гумор|хʼюмер|He has a great sense of humour.|У нього чудове почуття гумору.
+imagery|образи, образність|імеджері|The poem is full of beautiful imagery.|Вірш сповнений гарних образів.
+imply|натякати, означати|імплай|Are you implying that I made a mistake?|Ти натякаєш, що я зробив помилку?
+inherent|притаманний, невід'ємний|інхірент|Some risk is inherent in any investment.|Певний ризик притаманний будь-якій інвестиції.
+inland|у глибині країни|інленд|The village is further inland.|Село розташоване далі вглиб країни.
+innocence|невинність|інесенс|He proved his innocence in court.|Він довів свою невинність у суді.
+investigator|слідчий, детектив|інвестіґейтер|A private investigator found the missing dog.|Приватний детектив знайшов зниклого собаку.
+isle|острів|айл|They live on a small isle off the coast.|Вони живуть на маленькому острові біля узбережжя.
+ivy|плющ|айві|Ivy covers the old wall of our house.|Плющ вкриває стару стіну нашого будинку.
+justification|обґрунтування, виправдання|джастіфікейшн|There is no justification for such rudeness.|Для такої грубості немає виправдання.
+lego|конструктор Лего|леґоу|My son builds castles with Lego.|Мій син будує замки з Лего.
+livestock|худоба|лайвсток|Farmers moved the livestock to the barn.|Фермери перегнали худобу до хліва.
+mafia|мафія|мафія|The movie is about the Italian mafia.|Фільм про італійську мафію.
+manners|манери, ввічливість|менерз|Good manners are important in every country.|Гарні манери важливі в кожній країні.
+merry|веселий, радісний|мері|Merry Christmas to you and your family!|Веселого Різдва вам і вашій родині!
+missionary|місіонер|мішенері|The missionary spent years teaching in Africa.|Місіонер роками викладав в Африці.
+nationalism|націоналізм|нешенелізм|Nationalism is growing in some countries.|Націоналізм зростає в деяких країнах.
+naughty|неслухняний|ноті|The naughty puppy chewed my shoes.|Неслухняне цуценя погризло мої черевики.
+notorious|сумнозвісний|ноуторіес|The street is notorious for pickpockets.|Ця вулиця сумнозвісна кишеньковими злодіями.
+obey|слухатися, підкорятися|обей|Children should obey their parents.|Діти повинні слухатися батьків.
+organizational|організаційний|організейшенал|We need better organizational skills.|Нам потрібні кращі організаційні навички.
+outright|повністю, відверто|аутрайт|He refused outright to pay the fine.|Він категорично відмовився платити штраф.
+overly|надмірно|оверлі|The test wasn't overly difficult.|Тест був не надто складним.
+oversight|недогляд; нагляд|оуверсайт|The mistake was caused by an oversight.|Помилка сталася через недогляд.
+prototype|прототип|праутотайп|The engineers built a prototype of the new phone.|Інженери створили прототип нового телефону.
+pumpkin|гарбуз|пампкін|We made pumpkin soup for dinner.|Ми приготували гарбузовий суп на вечерю.
+ramp|пандус, рампа|рамп|There is a ramp at the entrance for wheelchairs.|На вході є пандус для інвалідних візків.
+reactor|реактор|ріектер|The nuclear reactor was shut down for repairs.|Ядерний реактор зупинили на ремонт.
+reef|риф|ріф|We went snorkeling at the coral reef.|Ми пірнали з маскою біля коралового рифу.
+refined|очищений; вишуканий|ріфайнд|She has a refined taste in music.|Вона має вишуканий смак у музиці.
+refusal|відмова|ріф'юзл|His refusal to help surprised everyone.|Його відмова допомогти здивувала всіх.
+reset|скидати налаштування; перезавантажити|рісет|Try to reset your password.|Спробуй скинути свій пароль.
+sage|шавлія; мудрець|сейдж|Add some sage to the sauce.|Додай трохи шавлії до соусу.
+shave|голитися|шейв|I shave every morning before work.|Я голюся щоранку перед роботою.
+sickness|хвороба; нудота|сікнес|Travel sickness ruined the boat trip.|Заколисування зіпсувало поїздку на човні.
+startup|стартап|стартап|She works at a small tech startup.|Вона працює в маленькому технологічному стартапі.
+statute|закон, статут|статʼют|The statute was passed in 1998.|Цей закон ухвалили 1998 року.
+straightforward|простий, прямолінійний|стрейтфорвед|The instructions are straightforward.|Інструкції доволі прості.
+superstar|суперзірка|суперстар|He became a superstar after the film.|Після фільму він став суперзіркою.
+telecommunications|телекомунікації|телікомʼюнікейшнз|She works in telecommunications.|Вона працює в телекомунікаціях.
+thoughtful|уважний, задумливий|тотфул|It was very thoughtful of you to call.|Було дуже уважно з твого боку зателефонувати.
+toddler|малюк (який вчиться ходити)|тодлер|My toddler is learning to walk.|Мій малюк вчиться ходити.
+vicious|жорстокий, злий|вішес|The dog looked vicious, so we stayed away.|Собака виглядав злим, тож ми трималися подалі.
+vodka|горілка|водка|He ordered vodka with orange juice.|Він замовив горілку з апельсиновим соком.
+wholly|цілком, повністю|хоулі|I wholly agree with you.|Я цілком з тобою згоден.
+zoom|швидко рухатися; наближати|зум|Zoom in to see the details.|Наблизь зображення, щоб побачити деталі.
+accidental|випадковий|ексідентал|The fire was accidental.|Пожежа сталася випадково.
+archbishop|архієпископ|арчбішеп|The archbishop spoke to the crowd.|Архієпископ звернувся до натовпу.
+assassination|вбивство (політичне)|есесінейшн|The assassination changed the course of history.|Це вбивство змінило хід історії.
+athletics|легка атлетика|ейслетікс|She competes in athletics.|Вона займається легкою атлетикою.
+basics|основи|бейсікс|Let's start with the basics of grammar.|Почнімо з основ граматики.
+belgian|бельгійський; бельгієць|белджен|I love Belgian chocolate.|Я обожнюю бельгійський шоколад.
+bibliography|бібліографія, список літератури|бібліоґрефі|Add a bibliography at the end of your essay.|Додай список літератури наприкінці есе.
+bot|бот|бот|A bot answered my question in the chat.|Бот відповів на моє запитання в чаті.
+broadly|загалом, широко|бродлі|Broadly speaking, I agree with the plan.|Загалом, я погоджуюся з планом.
+calcium|кальцій|кельсіем|Milk is rich in calcium.|Молоко багате на кальцій.
+certainty|упевненість, певність|сертенті|I can't say with certainty when he'll arrive.|Я не можу напевно сказати, коли він прибуде.
+citation|цитата, посилання; штраф|сайтейшн|Every quote needs a citation.|Кожна цитата потребує посилання.
+collectively|спільно, колективно|колективлі|We collectively decided to move the meeting.|Ми спільно вирішили перенести нараду.
+compression|стиснення|компрешн|Compression makes the file much smaller.|Стиснення значно зменшує файл.
+confess|зізнаватися|конфес|I must confess that I forgot your birthday.|Мушу зізнатися, що я забув про твій день народження.
+confined|обмежений, замкнений|конфайнд|The animals were confined to a small cage.|Тварин тримали в маленькій клітці.
+congregation|громада, парафіяни|конґреґейшн|The congregation sang together in the church.|Парафіяни разом співали в церкві.
+coordinate|координувати|коордінейт|Who will coordinate the project?|Хто координуватиме проєкт?
+cube|куб|кʼюб|Add one cube of ice to the glass.|Додай у склянку один кубик льоду.
+decoration|прикраса, декор|декорейшн|We put up Christmas decorations yesterday.|Вчора ми розвісили різдвяні прикраси.
+decree|указ, декрет|дікрі|The president signed a new decree.|Президент підписав новий указ.
+deliberate|навмисний; обмірковувати|делібарет|It was a deliberate mistake.|Це була навмисна помилка.
+despair|відчай|діспер|She cried in despair when she lost her keys.|Вона плакала від розпачу, коли загубила ключі.
+dividend|дивіденд|дівіденд|The company pays a dividend every year.|Компанія щороку виплачує дивіденди.
+drift|дрейфувати, зноситися|дріфт|The boat began to drift away from the shore.|Човен почало зносити від берега.
+dye|фарбувати; фарба|дай|She decided to dye her hair red.|Вона вирішила пофарбувати волосся в червоний колір.
+electron|електрон|ілектрон|An electron is smaller than an atom.|Електрон менший за атом.
+endure|витримувати, терпіти|індʼюр|I can't endure this heat any longer.|Я більше не витримую цієї спеки.
+enzyme|фермент|ензайм|Enzymes help digest food.|Ферменти допомагають перетравлювати їжу.
+evolutionary|еволюційний|еволюшенері|He explained the evolutionary history of birds.|Він розповів про еволюційну історію птахів.
+geological|геологічний|джіолоджікал|They did a geological survey of the area.|Вони провели геологічне дослідження місцевості.
+globally|у світі, глобально|ґлоубелі|The company operates globally.|Компанія працює по всьому світу.
+guru|гуру, знавець|ґуру|He is a guru of personal finance.|Він гуру особистих фінансів.
+hatch|люк; вилуплюватися|хеч|The chicks will hatch next week.|Курчата вилупляться наступного тижня.
+hindi|гінді|хінді|She speaks Hindi and English.|Вона розмовляє гінді та англійською.
+hormone|гормон|хормоун|Stress increases the level of this hormone.|Стрес підвищує рівень цього гормону.
+inadequate|недостатній, неадекватний|інедікует|The heating in this flat is inadequate.|Опалення в цій квартирі недостатнє.
+infinity|нескінченність|інфініті|The universe seems to stretch to infinity.|Всесвіт, здається, тягнеться до нескінченності.
+intentionally|навмисно|інтеншенелі|I didn't do it intentionally.|Я зробив це не навмисно.
+kilometers|кілометри|кіломітерз|The station is two kilometers from here.|Станція за два кілометри звідси.
+lace|шнурівка; мереживо|лейс|Your shoe lace is untied.|У тебе розв'язалася шнурівка на черевику.
+maiden|дівчина; перший (у назвах)|мейден|The ship made its maiden voyage in May.|Корабель здійснив свій перший рейс у травні.
+marketplace|ринок, торговий майданчик|маркетплейс|You can sell old furniture on the online marketplace.|Ти можеш продати старі меблі на онлайн-майданчику.
+membrane|мембрана, оболонка|мембрейн|The cell is covered by a thin membrane.|Клітина вкрита тонкою мембраною.
+metallic|металевий, металічний|метелік|The drink had a metallic taste.|Напій мав металевий присмак.
+methodology|методологія|меседолоджі|The study used a new methodology.|У дослідженні застосували нову методологію.
+murderer|вбивця|мердерер|The police finally caught the murderer.|Поліція нарешті спіймала вбивцю.
+nap|короткий сон; дрімати|неп|I take a short nap after lunch.|Я трохи дрімаю після обіду.
+nickel|нікель; п'ять центів|нікл|The coin is made of nickel.|Ця монета виготовлена з нікелю.
+niece|племінниця|ніс|My niece is learning to ride a bike.|Моя племінниця вчиться їздити на велосипеді.
+pardon|вибачення; пробачати|пардн|I beg your pardon, could you repeat that?|Перепрошую, ви можете повторити?
+persuade|переконувати|персвейд|I couldn't persuade him to come with us.|Я не зміг переконати його піти з нами.
+pier|пірс, причал|пір|We walked along the pier at sunset.|Ми гуляли пірсом на заході сонця.
+predecessor|попередник|предесесер|My predecessor left detailed notes.|Мій попередник залишив докладні нотатки.
+premise|передумова, засновок|премес|The whole plan is based on a false premise.|Увесь план ґрунтується на хибній передумові.
+quiz|вікторина, тест|квіз|We have a quiz at the pub on Thursday.|У четвер у нас вікторина в пабі.
+rainfall|кількість опадів|рейнфол|Rainfall was high this autumn.|Цієї осені було багато опадів.
+reckless|безрозсудний, нерозважливий|рекліс|Reckless driving can cost you your licence.|Нерозважлива їзда може коштувати тобі прав.
+redemption|викуплення, спокута|рідемпшн|He found redemption through hard work.|Він знайшов спокуту в наполегливій праці.
+remedy|ліки, засіб; виправляти|ремеді|Honey and lemon is a good remedy for a cold.|Мед із лимоном — добрий засіб від застуди.
+replay|повтор; переграти|ріплей|Let's watch the replay of the goal.|Давай подивимось повтор голу.
+revision|повторення; перегляд|рівіжн|I'm doing revision for my exam.|Я повторюю матеріал до іспиту.
+scent|запах, аромат|сент|I love the scent of fresh bread.|Я люблю запах свіжого хліба.
+slate|шифер; сланець|слейт|The roof is made of grey slate.|Дах покритий сірим шифером.
+stimulus|стимул, поштовх|стімʼюлес|Money is not the only stimulus for work.|Гроші — не єдиний стимул до роботи.
+sunrise|схід сонця|санрайз|We woke up early to see the sunrise.|Ми прокинулися рано, щоб побачити схід сонця.
+surge|стрибок, сплеск|сердж|There was a surge in demand for bikes.|Попит на велосипеди різко зріс.
+token|жетон; символ|токен|You need a token to use the shopping cart.|Для візка в магазині потрібен жетон.
+tornado|торнадо|торнейдоу|A tornado destroyed several houses.|Торнадо зруйнувало кілька будинків.
+twilight|сутінки|твайлайт|We sat outside in the twilight.|Ми сиділи надворі в сутінках.
+unprecedented|безпрецедентний|анпресідентід|The prices reached an unprecedented level.|Ціни досягли безпрецедентного рівня.
+vocabulary|словниковий запас, лексика|вокебʼюлері|I learn ten new words to build my vocabulary.|Я вчу десять нових слів, щоб розширити словниковий запас.
+willingness|готовність|віллінгнес|I appreciate your willingness to help.|Я ціную вашу готовність допомогти.
+worthless|нікчемний, безцінний (без вартості)|вертлес|The old coins turned out to be worthless.|Старі монети виявилися нічого не вартими.
+yacht|яхта|йот|They sailed their yacht around the islands.|Вони плавали на своїй яхті між островами.
+absorb|вбирати, поглинати|абзорб|The towel absorbs water very well.|Рушник чудово вбирає воду.
+accompany|супроводжувати|екампані|Can I accompany you to the station?|Можна мені провести тебе до станції?
+accord|згода; відповідність|екорд|The two countries signed a peace accord.|Дві країни підписали мирну угоду.
+advancement|просування, прогрес|едвенсмент|There are good chances of career advancement here.|Тут є добрі шанси на кар'єрне зростання.
+alternatively|як варіант, або ж|олтернетівлі|You can take the bus. Alternatively, we can walk.|Можна поїхати автобусом. Або ж можемо піти пішки.
+archer|лучник|арчер|The archer hit the target.|Лучник влучив у ціль.
+asap|якнайшвидше|ейесейпі|Please reply to me asap.|Будь ласка, дайте мені відповідь якнайшвидше.
+assurance|запевнення, гарантія|ешуренс|She gave me her assurance that it was safe.|Вона запевнила мене, що це безпечно.
+barber|перукар (чоловічий)|барбер|I need to visit the barber this week.|Мені треба цього тижня зайти до перукаря.
+bash|вечірка; сильно вдарити|беш|We're having a birthday bash on Saturday.|У суботу ми влаштовуємо вечірку на день народження.
+battalion|батальйон|бетеліен|The battalion marched through the town.|Батальйон марширував містом.
+boycott|бойкот; бойкотувати|бойкот|People decided to boycott the shop.|Люди вирішили бойкотувати магазин.
+carpenter|тесля, столяр|карпентер|A carpenter built our kitchen table.|Столяр зробив наш кухонний стіл.
+competitor|конкурент, суперник|компетітер|Our main competitor lowered its prices.|Наш головний конкурент знизив ціни.
+cuisine|кухня (страви)|квізін|I love Italian cuisine.|Я люблю італійську кухню.
+detained|затриманий|дітейнд|He was detained at the airport for questioning.|Його затримали в аеропорту для допиту.
+dioxide|діоксид|дайоксайд|Plants absorb carbon dioxide.|Рослини поглинають вуглекислий газ.
+doom|загибель, фатум|дум|He felt a sense of doom before the exam.|Перед іспитом його охопило відчуття приреченості.
+eclipse|затемнення|іклінс|We watched the solar eclipse through special glasses.|Ми дивилися на сонячне затемнення крізь спеціальні окуляри.
+eighteen|вісімнадцять|ейтін|You must be eighteen to enter.|Вам має бути вісімнадцять, щоб увійти.
+enjoyment|задоволення, насолода|інджоймент|Reading gives me great enjoyment.|Читання дає мені велике задоволення.
+exhaust|виснажувати; вихлопні гази|іґзо́ст|The long drive completely exhausted me.|Довга поїздка повністю виснажила мене.
+flee|тікати, рятуватися втечею|флі|Many families had to flee the flood.|Багатьом сім'ям довелося тікати від повені.
+fundraising|збір коштів|фандрейзінґ|The school is busy with fundraising for a new gym.|Школа займається збором коштів на новий спортзал.
+glimpse|мигцем побачити; швидкий погляд|ґлімпс|I caught a glimpse of the sea from the train.|Я мигцем побачив море з поїзда.
+hawk|яструб|хок|A hawk was circling above the field.|Яструб кружляв над полем.
+homemade|домашнього приготування, саморобний|хоумме́йд|She brought homemade cookies to the office.|Вона принесла в офіс домашнє печиво.
+infectious|заразний, інфекційний|інфе́кшес|Flu is highly infectious in winter.|Грип дуже заразний взимку.
+inferior|нижчий; гірший за якістю|інфі́ріер|This cheap copy is inferior to the original.|Ця дешева копія гірша за оригінал.
+injustice|несправедливість|інджа́стіс|Everyone should speak up against injustice.|Кожен має виступати проти несправедливості.
+insulin|інсулін|ін́сьюлін|He takes insulin twice a day.|Він приймає інсулін двічі на день.
+interpret|тлумачити; усно перекладати|інте́рпріт|How do you interpret this graph?|Як ви тлумачите цей графік?
+lid|кришка|лід|Put the lid back on the pot.|Накрий каструлю кришкою.
+masterpiece|шедевр|ма́стерпіс|The museum is famous for its masterpiece by Rembrandt.|Музей відомий шедевром Рембрандта.
+melody|мелодія|ме́лоді|I can't get this melody out of my head.|Я не можу викинути цю мелодію з голови.
+memo|службова записка|ме́моу|The manager sent a memo about the new rules.|Керівник надіслав записку про нові правила.
+narrator|оповідач, диктор|нере́йтер|The narrator of the film has a calm voice.|Оповідач у фільмі має спокійний голос.
+obesity|ожиріння|оубі́сіті|Obesity can cause serious health problems.|Ожиріння може спричинити серйозні проблеми зі здоров'ям.
+pony|поні|по́уні|My daughter rides a pony on Sundays.|Моя донька катається на поні по неділях.
+pupil|учень, школяр|п'ю́пл|Each pupil gets a free lunch.|Кожен учень отримує безкоштовний обід.
+reliance|залежність, покладання|ріла́йенс|Our reliance on cars is a problem in the city.|Наша залежність від автомобілів є проблемою в місті.
+reluctant|неохочий, вайлуватий|рілакте́нт|He was reluctant to sign the contract.|Він не хотів підписувати контракт.
+respiratory|дихальний|рéспіретрі|She has a respiratory infection.|У неї інфекція дихальних шляхів.
+retention|утримання, збереження|ріте́ншн|The company works on employee retention.|Компанія працює над утриманням працівників.
+## Група: C2 · 5001–5250
+ribbon|стрічка|рі́бен|She tied a red ribbon around the gift.|Вона зав'язала червону стрічку на подарунку.
+roommate|сусід по кімнаті|ру́мейт|My roommate is always cooking late at night.|Мій сусід по кімнаті завжди готує пізно ввечері.
+rotten|гнилий, зіпсований|ро́тн|These apples are rotten.|Ці яблука гнилі.
+shotgun|рушниця, дробовик|шо́тґан|The farmer keeps a shotgun in the barn.|Фермер тримає рушницю в стодолі.
+sofa|диван|со́уфа|We bought a new sofa for the living room.|Ми купили новий диван до вітальні.
+spoil|псувати; розбещувати|спойл|Don't spoil the surprise!|Не псуй сюрприз!
+submarine|підводний човен|сабмері́н|The submarine stayed underwater for weeks.|Підводний човен залишався під водою тижнями.
+suburb|передмістя|са́бербь|We live in a quiet suburb of Utrecht.|Ми живемо в тихому передмісті Утрехта.
+sympathetic|співчутливий|сімпе́тік|The nurse was kind and sympathetic.|Медсестра була доброю та співчутливою.
+taxation|оподаткування|тексе́йшн|High taxation affects small businesses.|Високе оподаткування впливає на малий бізнес.
+temper|норов, запальність|те́мпер|He has a bad temper in the morning.|Вранці в нього поганий норов.
+undergo|зазнавати, проходити (лікування)|андерґо́у|She will undergo surgery next week.|Наступного тижня вона піде на операцію.
+altar|вівтар|о́лтер|Flowers stood in front of the altar.|Квіти стояли перед вівтарем.
+atlas|атлас|е́тлес|We looked for Spain in the atlas.|Ми шукали Іспанію в атласі.
+automation|автоматизація|отоме́йшн|Automation saves a lot of time at the factory.|Автоматизація економить багато часу на фабриці.
+awe|благоговіння, трепет|о|The kids watched the fireworks in awe.|Діти дивилися на феєрверк із трепетом.
+cavalry|кіннота|ке́влрі|The cavalry charged across the field.|Кіннота атакувала через поле.
+coffin|труна|ко́фін|The coffin was carried into the church.|Труну внесли до церкви.
+colorful|барвистий, яскравий|ка́лерфул|The market was full of colorful flowers.|Ринок був повний барвистих квітів.
+combo|комбінація; комбо-набір|ко́мбоу|I'll take the burger combo, please.|Мені комбо з бургером, будь ласка.
+communism|комунізм|ко́м'юнізм|Communism was the system in many countries in the past.|Комунізм колись був системою в багатьох країнах.
+conductor|диригент; провідник (у поїзді)|кондакт́ер|The conductor checked our tickets on the train.|Провідник перевірив наші квитки в поїзді.
+confront|протистояти; відкрито зіткнутися|конфра́нт|You need to confront the problem, not avoid it.|Треба зіткнутися з проблемою, а не уникати її.
+crow|ворона|кроу|A crow sat on the roof.|Ворона сиділа на даху.
+decisive|рішучий, вирішальний|дісайсів|She made a decisive move in the meeting.|На зустрічі вона зробила рішучий крок.
+decorative|декоративний|де́коретів|We bought some decorative pillows.|Ми купили декоративні подушки.
+definitive|остаточний, остаточно визначений|дифініти́в|We still don't have a definitive answer.|У нас досі немає остаточної відповіді.
+epidemic|епідемія|епіде́мік|The flu epidemic closed several schools.|Епідемія грипу закрила кілька шкіл.
+eternity|вічність|іте́рніті|The wait felt like an eternity.|Очікування здалося вічністю.
+evolve|розвиватися, еволюціонувати|іво́лв|Our plans evolve as we learn more.|Наші плани розвиваються, коли ми дізнаємося більше.
+explode|вибухати|іксплоу́д|The old gas tank might explode.|Старий газовий балон може вибухнути.
+extraction|вилучення, видобування|іксткре́кшн|The dentist did a tooth extraction.|Стоматолог видалив зуб.
+filthy|брудний, огидно брудний|фі́лсі|Your shoes are filthy!|Твоє взуття страшенно брудне!
+flush|змивати (унітаз); почервоніти|фляш|Please flush the toilet after use.|Будь ласка, змивайте унітаз після користування.
+font|шрифт|фонт|Can you make the font bigger?|Чи можете ви збільшити шрифт?
+freestyle|вільний стиль|фрі́стайл|He swims freestyle in the pool.|Він плаває вільним стилем у басейні.
+glue|клей; клеїти|ґлу|I need glue to fix this broken cup.|Мені потрібен клей, щоб полагодити цю чашку.
+grandpa|дідусь|ґре́ндпа|My grandpa tells great stories.|Мій дідусь розповідає чудові історії.
+hairy|волохатий, кудлатий|хе́рі|The spider was big and hairy.|Павук був великий і волохатий.
+homicide|вбивство|хо́місайд|The police are investigating a homicide.|Поліція розслідує вбивство.
+inheritance|спадщина|інхе́рітенс|She spent her inheritance on a house.|Вона витратила спадщину на будинок.
+ironic|іронічний|айро́нік|It's ironic that the fire station burned down.|Іронічно, що пожежна станція згоріла.
+luggage|багаж|ла́ґідж|Where can I leave my luggage at the airport?|Де я можу залишити багаж в аеропорту?
+microwave|мікрохвильова піч|ма́йкровейв|Heat the soup in the microwave for two minutes.|Розігрій суп у мікрохвильовці дві хвилини.
+minimize|зводити до мінімуму|мі́німайз|We want to minimize the costs.|Ми хочемо звести витрати до мінімуму.
+ounce|унція|а́унс|The recipe needs one ounce of butter.|Рецепт потребує одну унцію масла.
+peel|чистити (шкірку); шкірка|піл|Can you peel the potatoes for dinner?|Можеш почистити картоплю на вечерю?
+performer|виконавець, артист|перфо́рмер|The street performer played the violin.|Вуличний артист грав на скрипці.
+picnic|пікнік|пі́кнік|Let's have a picnic in the park.|Давай влаштуємо пікнік у парку.
+predominantly|переважно|прідо́мінантлі|The neighborhood is predominantly residential.|Цей район переважно житловий.
+primitive|примітивний, первісний|пріміти́в|They lived in a primitive hut.|Вони жили в примітивній хатині.
+psychic|екстрасенс; екстрасенсорний|са́йкік|The psychic claimed she could read minds.|Екстрасенс стверджувала, що читає думки.
+psychologist|психолог|сайко́лоджист|My sister works as a child psychologist.|Моя сестра працює дитячим психологом.
+puppet|лялька (маріонетка)|па́піт|The children laughed at the puppet show.|Діти сміялися на ляльковій виставі.
+reproductive|репродуктивний|ріпрода́ктів|The clinic offers reproductive health services.|Клініка надає послуги репродуктивного здоров'я.
+restrict|обмежувати|рістри́кт|The city will restrict parking downtown.|Місто обмежить паркування в центрі.
+righteous|праведний|ра́йчес|He felt righteous anger about the unfair rule.|Він відчув праведний гнів через несправедливе правило.
+rivalry|суперництво|ра́йвелрі|There is a friendly rivalry between the two teams.|Між двома командами існує дружнє суперництво.
+royalty|королівська родина; роялті|ро́йелті|The royalty arrived in a golden carriage.|Королівська родина прибула в золотій кареті.
+sausage|ковбаса, сосиска|со́сідж|I had a sausage and eggs for breakfast.|Я з'їв на сніданок сосиску з яйцями.
+seize|схопити; захопити|сіз|The police seized the stolen goods.|Поліція конфіскувала вкрадені речі.
+skeleton|скелет|ске́літн|The museum has a dinosaur skeleton.|У музеї є скелет динозавра.
+spicy|гострий (про їжу)|спа́йсі|I can't eat very spicy food.|Я не можу їсти дуже гостру їжу.
+sticky|липкий|сті́кі|The table is sticky from the juice.|Стіл липкий від соку.
+sting|жалити; укус, жало|стін|A bee can sting you if you scare it.|Бджола може вжалити, якщо її налякати.
+sufficiently|достатньо|сафі́шентлі|The room is sufficiently warm now.|Тепер у кімнаті достатньо тепло.
+thankfully|на щастя; з вдячністю|се́нкфулі|Thankfully, nobody was hurt in the accident.|На щастя, у аварії ніхто не постраждав.
+tick|галочка; цокати; кліщ|тік|Please put a tick next to your name.|Будь ласка, поставте галочку біля свого імені.
+tutorial|навчальний посібник, урок|тьюто́ріел|I watched a tutorial on how to fix my bike.|Я переглянув урок про те, як полагодити велосипед.
+twentieth|двадцятий|тве́нтіет|Today is the twentieth of March.|Сьогодні двадцяте березня.
+unpleasant|неприємний|анпле́зент|There was an unpleasant smell in the kitchen.|На кухні був неприємний запах.
+unrelated|непов'язаний|анріле́йтід|That question is unrelated to our topic.|Те запитання не стосується нашої теми.
+vacant|вільний, порожній|ве́йкент|Is this seat vacant?|Це місце вільне?
+vent|вентиляційний отвір|вент|Warm air comes out of the vent.|Тепле повітря виходить із вентиляційного отвору.
+vicinity|околиці, сусідство|віси́ніті|Is there a pharmacy in the vicinity?|Чи є поблизу аптека?
+wardrobe|шафа для одягу; гардероб|во́ордроуб|I need a bigger wardrobe for my clothes.|Мені потрібна більша шафа для одягу.
+warmth|тепло|вормс|I enjoyed the warmth of the fireplace.|Мені подобалося тепло каміна.
+axe|сокира|екс|He split the wood with an axe.|Він розколов дрова сокирою.
+bulletin|бюлетень, оголошення|бу́летін|Read the bulletin board for news.|Прочитайте дошку оголошень, щоб дізнатися новини.
+capitalist|капіталіст|ке́пітелист|The capitalist invested in new factories.|Капіталіст інвестував у нові фабрики.
+cautious|обережний|ко́шес|Be cautious when you cross the road.|Будь обережним, коли переходиш дорогу.
+cooperate|співпрацювати|коуо́перейт|The two companies agreed to cooperate.|Дві компанії погодилися співпрацювати.
+counselor|радник, консультант|ка́унселер|The school counselor helped me choose a course.|Шкільний консультант допоміг мені обрати курс.
+curb|бордюр; стримувати|керб|Don't park next to the curb here.|Не паркуйся тут біля бордюру.
+detached|окремий, відокремлений; відсторонений|діте́чт|They live in a detached house.|Вони живуть в окремому будинку.
+distribute|розподіляти, розповсюджувати|дістрі́б'ют|They distribute free food every Friday.|Вони роздають безкоштовну їжу щоп'ятниці.
+efficiently|ефективно|іфі́шентлі|She works efficiently and finishes early.|Вона працює ефективно й закінчує рано.
+encouragement|підтримка, заохочення|інка́ріджмент|Thanks for your encouragement.|Дякую за твою підтримку.
+gamble|грати в азартні ігри; ризикувати|ґе́мбл|It's a gamble to open a shop here.|Відкрити тут магазин — це ризик.
+goalkeeper|воротар|ґо́улкіпер|The goalkeeper saved the penalty.|Воротар відбив пенальті.
+grandchildren|онуки|ґре́ндчілдрен|They have five grandchildren.|У них п'ятеро онуків.
+harmless|безпечний, нешкідливий|ха́рмлес|Don't worry, the dog is harmless.|Не хвилюйся, собака безпечна.
+hesitate|вагатися|ге́зітейт|Don't hesitate to call me.|Не вагайся телефонувати мені.
+hopeful|сповнений надії|хо́упфул|I'm hopeful about the job interview.|Я з надією ставлюся до співбесіди.
+hygiene|гігієна|ха́йджін|Good hygiene prevents many diseases.|Гарна гігієна запобігає багатьом хворобам.
+imaginary|уявний, вигаданий|іме́джінері|Her son has an imaginary friend.|У її сина є уявний друг.
+inconsistent|непослідовний, суперечливий|інконсі́стент|His results are inconsistent from week to week.|Його результати непослідовні від тижня до тижня.
+kindergarten|дитячий садок|кі́ндергартн|Our son starts kindergarten in September.|Наш син іде в дитячий садок у вересні.
+loudly|голосно|ла́удлі|Please don't talk so loudly on the train.|Будь ласка, не розмовляйте так голосно в поїзді.
+mechanic|механік|мікє́нік|The mechanic fixed my car in an hour.|Механік полагодив мою машину за годину.
+modify|змінювати, модифікувати|мо́дифай|Can we modify the plan a little?|Чи можемо ми трохи змінити план?
+neglect|нехтувати; недбалість|нігле́кт|Don't neglect your health.|Не нехтуй своїм здоров'ям.
+oppression|гноблення|опре́шн|People fought against oppression.|Люди боролися проти гноблення.
+patriotic|патріотичний|петріо́тік|The song is very patriotic.|Ця пісня дуже патріотична.
+pitcher|глечик; пітчер (у бейсболі)|пі́чер|Fill the pitcher with cold water.|Наповни глечик холодною водою.
+playground|дитячий майданчик|плейґра́унд|The kids are at the playground.|Діти на дитячому майданчику.
+prejudice|упередження|пре́джудіс|We should fight prejudice at work.|Ми повинні боротися з упередженнями на роботі.
+probable|імовірний|про́бабл|Rain is probable this afternoon.|Дощ імовірний сьогодні вдень.
+probation|випробувальний термін; умовне звільнення|проубе́йшн|I'm still on probation at my new job.|Я ще на випробувальному терміні на новій роботі.
+remake|рімейк; переробляти|ри́мейк|They made a remake of my favorite movie.|Вони зняли рімейк мого улюбленого фільму.
+reproduction|відтворення, копія; розмноження|ріпродакшн|This painting is a reproduction.|Ця картина — копія.
+shrimp|креветка|шрімп|We ordered grilled shrimp for dinner.|Ми замовили на вечерю креветки на грилі.
+spokesman|речник|спо́уксмен|The spokesman answered journalists' questions.|Речник відповів на запитання журналістів.
+stall|ятка, кіоск; глухнути (про двигун)|стол|She sells cheese at a market stall.|Вона продає сир на ринковій ятці.
+strap|ремінець, лямка|стреп|The strap on my bag broke.|Ремінець на моїй сумці порвався.
+subjective|суб'єктивний|сабдже́ктів|Taste in music is subjective.|Смак у музиці суб'єктивний.
+surround|оточувати|сера́унд|Trees surround our little house.|Дерева оточують наш маленький будинок.
+surroundings|оточення, околиці|сера́ундінґз|I like the quiet surroundings here.|Мені подобається тихе оточення тут.
+traumatic|травматичний|траума́тік|The accident was a traumatic experience.|Аварія була травматичним досвідом.
+trillion|трильйон|трі́ліен|The economy is worth trillions of dollars.|Економіка коштує трильйони доларів.
+vendor|продавець, торговець|ве́ндер|A vendor sells ice cream on the beach.|На пляжі продавець продає морозиво.
+allergic|алергічний|алє́рджик|I'm allergic to peanuts.|У мене алергія на арахіс.
+apparatus|апарат, пристрій|еперейтес|The firefighters carry breathing apparatus.|Пожежники носять дихальні апарати.
+backpack|рюкзак|бе́кпек|I packed a sandwich in my backpack.|Я поклав бутерброд у рюкзак.
+balcony|балкон|бе́лкені|We have breakfast on the balcony.|Ми снідаємо на балконі.
+banker|банкір|бе́нкер|My uncle is a banker in Amsterdam.|Мій дядько — банкір в Амстердамі.
+bliss|блаженство|блис|A warm bath is pure bliss.|Тепла ванна — це чисте блаженство.
+collaborative|спільний, колективний|келе́бореітів|It was a collaborative project.|Це був спільний проєкт.
+compensate|компенсувати|ко́мпенсейт|The airline will compensate passengers for the delay.|Авіакомпанія компенсує пасажирам затримку.
+constructive|конструктивний|констра́ктів|Thank you for your constructive feedback.|Дякую за конструктивні відгуки.
+cosmic|космічний|ко́змік|Scientists study cosmic rays.|Науковці вивчають космічні промені.
+daisy|ромашка|де́йзі|She picked a daisy from the lawn.|Вона зірвала ромашку з газону.
+definite|певний, чіткий|де́фінет|We need a definite answer by Friday.|Нам потрібна чітка відповідь до п'ятниці.
+disco|дискотека|ді́скоу|They went to a disco on Saturday night.|У суботу ввечері вони пішли на дискотеку.
+distraction|відволікання|дістре́кшн|My phone is a big distraction.|Мій телефон дуже відволікає.
+drawer|шухляда|дро́ор|The keys are in the top drawer.|Ключі у верхній шухляді.
+ecological|екологічний|екело́джикл|We care about ecological problems.|Нас турбують екологічні проблеми.
+ecosystem|екосистема|і́коусистем|The lake is a fragile ecosystem.|Озеро — це крихка екосистема.
+exclude|виключати, не включати|іксклу́д|Prices exclude delivery.|Ціни не включають доставку.
+exempt|звільнений (від чогось)|іґзе́мпт|Students are exempt from this fee.|Студенти звільнені від цього збору.
+faint|слабкий; знепритомніти|фейнт|I heard a faint sound outside.|Я почув слабкий звук надворі.
+fertility|родючість; фертильність|фертіліті|The soil's fertility is very high here.|Родючість ґрунту тут дуже висока.
+foam|піна|фоум|There's too much foam on my coffee.|На моїй каві забагато піни.
+forge|кувати; підробляти|форж|The blacksmith will forge a new horseshoe.|Коваль скуватиме нову підкову.
+greenhouse|теплиця|ґрі́нхаус|We grow tomatoes in our greenhouse.|Ми вирощуємо помідори в теплиці.
+hierarchy|ієрархія|ха́йєрарки|The company has a strict hierarchy.|У компанії сувора ієрархія.
+invalid|недійсний|інве́лід|Your ticket is invalid.|Ваш квиток недійсний.
+jointly|спільно|джо́йнтлі|They jointly own the shop.|Вони спільно володіють магазином.
+lightweight|легкий, легковаговий|ла́йтвейт|I bought a lightweight jacket for summer.|Я купив легку куртку на літо.
+metabolism|обмін речовин|мета́болізм|Exercise speeds up your metabolism.|Тренування прискорюють обмін речовин.
+negotiation|переговори|ніґоуші́ейшн|The negotiation took three hours.|Переговори тривали три години.
+newborn|новонароджений|н'ю́борн|They are caring for a newborn baby.|Вони доглядають за новонародженою дитиною.
+notch|виїмка, зарубка; ступінь|ноч|Cut a small notch in the wood.|Зроби невелику виїмку в дереві.
+omega|омега|оуме́ґа|Fish is rich in omega three.|Риба багата на омега-три.
+parental|батьківський|пере́нтл|Parental leave in the Netherlands is generous.|Батьківська відпустка в Нідерландах щедра.
+parody|пародія|пе́ероді|The show is a parody of old movies.|Це шоу — пародія на старі фільми.
+parole|дострокове звільнення під чесне слово|пероул|He was released on parole.|Його звільнили достроково.
+participant|учасник|парти́сіпент|Each participant gets a certificate.|Кожен учасник отримує сертифікат.
+penguin|пінгвін|пе́нґвін|The penguin slid across the ice.|Пінгвін ковзнув по льоду.
+phantom|привид, фантом|фе́нтем|The legend tells of a phantom in the old house.|Легенда розповідає про привида в старому будинку.
+precedent|прецедент|пре́седент|This decision sets a precedent.|Це рішення створює прецедент.
+prevalent|поширений|пре́веленнт|Cycling is prevalent in Dutch cities.|Їзда на велосипеді поширена в голландських містах.
+prom|випускний бал|пром|She wore a blue dress to the prom.|Вона вдягла синю сукню на випускний.
+python|пітон (змія)|па́йсон|A python was sleeping in the zoo.|У зоопарку спав пітон.
+questionable|сумнівний|кве́счінебл|The quality of this meat is questionable.|Якість цього м'яса сумнівна.
+queue|черга; стояти в черзі|к'ю|There was a long queue at the bakery.|У пекарні була довга черга.
+render|робити; надавати; відтворювати|ре́ндер|The shock rendered him speechless.|Шок позбавив його мови.
+sailor|моряк|се́йлер|My grandfather was a sailor.|Мій дідусь був моряком.
+seventy|сімдесят|се́венті|My neighbor is seventy years old.|Моєму сусідові сімдесят років.
+sociology|соціологія|соусіо́лоджі|She studies sociology at the university.|Вона вивчає соціологію в університеті.
+specify|уточнювати, вказувати|спе́сифай|Please specify your delivery address.|Будь ласка, вкажіть адресу доставки.
+stab|колоти, вдарити ножем|стеб|He was stabbed in the arm.|Його вдарили ножем у руку.
+supermarket|супермаркет|су́пермаркіт|I buy groceries at the supermarket on Saturdays.|Я купую продукти в супермаркеті по суботах.
+sweater|светр|све́тер|Put on a sweater, it's cold.|Одягни светр, на вулиці холодно.
+tenant|орендар, квартирант|те́нент|The tenant pays rent on the first of the month.|Орендар платить за житло першого числа кожного місяця.
+traction|зчеплення; тяга|тре́кшн|Winter tires give better traction on ice.|Зимові шини краще зчіплюються з льодом.
+tractor|трактор|тре́ктер|The farmer drove his tractor into the field.|Фермер виїхав на тракторі в поле.
+trout|форель|траут|We caught a trout in the river.|Ми впіймали форель у річці.
+turnover|товарообіг; оборот|те́рноувер|The shop's turnover grew this year.|Оборот магазину цього року зріс.
+unwanted|небажаний|анво́нтід|Delete unwanted emails regularly.|Регулярно видаляйте небажані листи.
+variant|варіант, різновид|ве́ріент|This is a new variant of the virus.|Це новий різновид вірусу.
+vegetarian|вегетаріанець; вегетаріанський|веджіте́ріен|Do you have a vegetarian option?|У вас є вегетаріанський варіант?
+visibility|видимість|візибі́літі|Fog reduced visibility on the road.|Туман погіршив видимість на дорозі.
+whiskey|віскі|ві́скі|He ordered a glass of whiskey.|Він замовив склянку віскі.
+abundant|рясний, багатий|абандант|The region has abundant water.|У цьому регіоні багато води.
+algebra|алгебра|е́лджибра|I'm studying algebra for the exam.|Я вчу алгебру до іспиту.
+antenna|антена|анте́на|Move the antenna to get a better signal.|Перемісти антену, щоб сигнал був кращий.
+attribute|приписувати; властивість|атри́б'ют|She attributes her success to hard work.|Вона приписує свій успіх наполегливій праці.
+audition|проби, прослуховування|одішн|She has an audition for the play tomorrow.|У неї завтра проби до вистави.
+bravo|браво|бра́во|The crowd shouted bravo after the song.|Натовп вигукнув «браво» після пісні.
+chop|рубати, нарізати|чоп|Chop the onions finely.|Дрібно наріж цибулю.
+comparative|порівняльний; відносний|компе́ретів|We did a comparative study of two cities.|Ми зробили порівняльне дослідження двох міст.
+complement|доповнювати; доповнення|ко́мплімент|The wine complements the meal well.|Вино добре доповнює страву.
+conquer|завойовувати, перемагати|ко́нкер|She wants to conquer her fear of flying.|Вона хоче подолати страх польотів.
+continuity|безперервність|контін'ю́іті|We need continuity in customer service.|Нам потрібна безперервність в обслуговуванні клієнтів.
+crawl|повзти|кролл|The baby began to crawl at seven months.|Малюк почав повзати у сім місяців.
+credible|правдоподібний, надійний|кре́дибл|Is this a credible source of news?|Це надійне джерело новин?
+delightful|чудовий, чарівний|ділайтфул|We had a delightful evening.|Ми провели чарівний вечір.
+digit|цифра; палець|ді́джит|My phone number has ten digits.|У моєму номері телефону десять цифр.
+dinosaur|динозавр|дайносор|The boy loves dinosaur toys.|Хлопчик любить іграшки-динозаври.
+drainage|дренаж, стік води|дре́йнідж|The street has poor drainage after rain.|Після дощу на вулиці поганий стік води.
+embarrassment|ніяковість, збентеження|імбе́расмент|He blushed in embarrassment.|Він почервонів від збентеження.
+fairness|справедливість|фе́рнес|Everyone wants fairness at work.|Усі хочуть справедливості на роботі.
+felony|тяжкий злочин|фе́лоні|Theft of this size is a felony.|Крадіжка такого розміру — тяжкий злочин.
+floral|квітковий|фло́рел|She wore a floral dress.|Вона була в квітковій сукні.
+fortress|фортеця|фо́ртрес|We visited an old fortress on the hill.|Ми відвідали стару фортецю на пагорбі.
+fundamentally|докорінно, по суті|фандаме́нтелі|The two plans are fundamentally different.|Ці два плани докорінно різні.
+herb|трава, пряна зелень|херб|I add fresh herbs to the soup.|Я додаю свіжу зелень до супу.
+herd|стадо|херд|A herd of cows crossed the road.|Стадо корів перейшло дорогу.
+immortal|безсмертний|імо́ртл|In the story, the hero is immortal.|У казці герой безсмертний.
+insider|свій, обізнана людина|інса́йдер|An insider told us about the plan.|Обізнана людина розповіла нам про план.
+insufficient|недостатній|інсафі́шент|The evidence was insufficient.|Доказів було недостатньо.
+interval|інтервал, перерва|і́нтервел|There is a short interval after the first act.|Після першої дії є коротка перерва.
+jelly|желе|дже́лі|We had strawberry jelly for dessert.|На десерт ми їли полуничне желе.
+literal|буквальний|лі́терел|That's not the literal meaning of the word.|Це не буквальне значення слова.
+lunar|місячний|лу́нер|A lunar eclipse will happen tonight.|Сьогодні вночі буде місячне затемнення.
+maternal|материнський|мате́рнл|She has a strong maternal instinct.|У неї сильний материнський інстинкт.
+memoir|мемуари, спогади|ме́мвар|He wrote a memoir about his childhood.|Він написав спогади про своє дитинство.
+modification|зміна, модифікація|модифіке́йшн|The design needs one small modification.|Дизайн потребує однієї невеликої зміни.
+mold|цвіль; форма (для відливання)|моулд|There is mold on the bread.|На хлібі пліснява.
+objection|заперечення|обджекшн|Does anyone have an objection?|Чи є в когось заперечення?
+occurrence|випадок, явище|оке́ренс|Earthquakes are a rare occurrence here.|Землетруси тут — рідкісне явище.
+offspring|потомство|о́фспрінг|The animal protects its offspring.|Тварина захищає своє потомство.
+outrageous|обурливий, нечуваний|аутрейджес|The price of this coffee is outrageous.|Ціна цієї кави просто обурлива.
+packet|пакет, пачка|пе́кіт|I bought a packet of biscuits.|Я купив пачку печива.
+pathway|стежка, шлях|па́свей|A narrow pathway leads to the beach.|Вузька стежка веде до пляжу.
+peach|персик|піч|The peach was sweet and juicy.|Персик був солодкий і соковитий.
+polo|поло|по́уло|He wore a white polo shirt.|Він був у білій сорочці поло.
+presenter|ведучий|презе́нтер|The TV presenter greeted the guests.|Телеведучий привітав гостей.
+prohibition|заборона|проуібі́шн|There is a prohibition on smoking here.|Тут діє заборона на куріння.
+prop|підпирати; реквізит|проп|Prop the door open with a chair.|Підпри двері стільцем.
+relieve|полегшувати|рілі́в|This medicine will relieve the pain.|Ці ліки полегшать біль.
+remarkably|напрочуд|рімаркаблі|The kids behaved remarkably well.|Діти поводилися напрочуд добре.
+scar|шрам|скар|He has a scar on his knee.|У нього на коліні шрам.
+seminar|семінар|се́мінар|I attended a seminar about time management.|Я відвідав семінар про управління часом.
+simplicity|простота|сімпліситі|I like the simplicity of this design.|Мені подобається простота цього дизайну.
+softly|тихо, м'яко|со́фтлі|She spoke softly to the baby.|Вона тихо говорила до малюка.
+stereo|стереосистема|сте́ріоу|Turn off the stereo, please.|Вимкни стереосистему, будь ласка.
+sustainability|стале використання, сталість|састейнабі́літі|Our company cares about sustainability.|Наша компанія дбає про сталий розвиток.
+symphony|симфонія|сі́мфоні|We went to hear the symphony orchestra.|Ми пішли послухати симфонічний оркестр.
+textbook|підручник|те́кстбук|I left my math textbook at home.|Я забув удома підручник з математики.
+trader|торговець, трейдер|трейдер|The trader sells spices at the market.|Торговець продає спеції на ринку.
+undercover|таємний, під прикриттям|андерка́вер|An undercover officer caught the thief.|Поліцейський під прикриттям упіймав злодія.
+valentine|валентинка|ве́лентайн|She sent him a valentine.|Вона надіслала йому валентинку.
+vegetation|рослинність|веджите́йшн|The island has lush vegetation.|На острові пишна рослинність.
+vein|вена|вейн|The nurse found a vein in my arm.|Медсестра знайшла вену в моїй руці.
+velvet|оксамит|ве́лвіт|The sofa is covered in blue velvet.|Диван оббитий синім оксамитом.
+viewer|глядач|в'ю́ер|The show has millions of viewers.|У шоу мільйони глядачів.
+worm|черв'як|ворм|A worm crawled across the path.|Черв'як переповз стежку.
+accountant|бухгалтер|акаунтент|My accountant prepares my tax return.|Мій бухгалтер готує мою податкову декларацію.
+## Група: C2 · 5251–5500
+activate|активувати|е́ктівейт|You must activate your card first.|Спершу потрібно активувати картку.
+amusing|кумедний|ам'ю́зін|He told an amusing story about his trip.|Він розповів кумедну історію про свою подорож.
+billionaire|мільярдер|білье́нер|The billionaire gave money to hospitals.|Мільярдер віддав гроші лікарням.
+bypass|об'їзд; обходити|ба́йпас|Take the bypass to avoid the city center.|Їдь об'їздом, щоб уникнути центру міста.
+calculation|розрахунок|келькьюле́йшн|My calculation shows we need more time.|Мій розрахунок показує, що нам потрібно більше часу.
+cancellation|скасування|кенселе́йшн|The cancellation of the flight upset us.|Скасування рейсу засмутило нас.
+cane|тростина|кейн|Grandma walks with a cane.|Бабуся ходить із тростиною.
+catalyst|каталізатор|ке́телист|The crisis was a catalyst for change.|Криза стала каталізатором змін.
+cedar|кедр|сі́дер|The chest is made of cedar wood.|Скриня зроблена з кедрового дерева.
+corpse|труп|корпс|Police found a corpse in the forest.|Поліція знайшла труп у лісі.
+crab|краб|креб|We ate crab at the seaside restaurant.|Ми їли краба в ресторані на узбережжі.
+cruelty|жорстокість|кру́елті|Cruelty to animals is a crime.|Жорстоке поводження з тваринами — злочин.
+dementia|деменція|діме́ншія|My grandmother has dementia.|Моя бабуся хворіє на деменцію.
+dice|гральні кості; нарізати кубиками|дайс|Roll the dice and move your piece.|Кинь кості й походи фігурою.
+diploma|диплом|діпло́уме|She received her diploma last June.|Минулого червня вона отримала диплом.
+dispatch|відправляти; відправлення|діспе́ч|We dispatch all orders within a day.|Ми відправляємо всі замовлення протягом дня.
+duchess|герцогиня|да́чес|The duchess visited the hospital.|Герцогиня відвідала лікарню.
+extinction|вимирання|іксті́нкшн|Many species face extinction.|Багатьом видам загрожує вимирання.
+foil|фольга|фойл|Wrap the fish in foil.|Загорни рибу у фольгу.
+geology|геологія|джіо́лоджі|He teaches geology at the university.|Він викладає геологію в університеті.
+gram|грам|ґрем|Add two hundred grams of flour.|Додайте двісті грамів борошна.
+horrific|жахливий|хори́фік|We saw a horrific accident on the highway.|Ми бачили жахливу аварію на автостраді.
+insect|комаха|і́нсект|An insect landed on my arm.|Комаха сіла мені на руку.
+mentality|менталітет|менте́літі|Dutch mentality is very direct.|Голландський менталітет дуже прямолінійний.
+metre|метр|мі́тер|The table is two metres long.|Стіл завдовжки два метри.
+neural|нервовий, нейронний|нью́рел|The brain has many neural connections.|У мозку багато нервових зв'язків.
+newsletter|інформаційна розсилка|н'ю́злетер|I get a weekly newsletter by email.|Я отримую щотижневу розсилку на пошту.
+nineteenth|дев'ятнадцятий|найнті́нс|The museum is from the nineteenth century.|Музей належить до дев'ятнадцятого століття.
+nitrogen|азот|на́йтроджен|Air contains mostly nitrogen.|Повітря здебільшого складається з азоту.
+payroll|відомість зарплат|пе́йроул|The payroll is done at the end of the month.|Відомість зарплат складають наприкінці місяця.
+phenomenal|феноменальний, дивовижний|фіно́мінл|Her performance was phenomenal.|Її виступ був феноменальним.
+pinch|щипати; дрібка|пінч|Add a pinch of salt.|Додайте дрібку солі.
+ping|пінг; сигнал|пінг|My phone pinged with a new message.|Мій телефон просигналив про нове повідомлення.
+predictable|передбачуваний|прідіктебл|The ending of the movie was predictable.|Кінцівка фільму була передбачуваною.
+professionally|професійно|профе́шенелі|The photos were taken professionally.|Фото зроблено професійно.
+reckon|гадати, думати|ре́кн|I reckon it will rain later.|Гадаю, пізніше піде дощ.
+recycling|переробка відходів|рісайклін|Recycling bins are on every street.|Контейнери для переробки відходів є на кожній вулиці.
+restriction|обмеження|рістрікшн|There are no age restrictions for this course.|Для цього курсу немає вікових обмежень.
+resurrection|воскресіння|резере́кшн|Easter celebrates the resurrection of Jesus.|Великдень святкує воскресіння Ісуса.
+shipment|партія вантажу, відправлення|ші́пмент|The shipment arrived two days late.|Партія товару прибула на два дні пізніше.
+spatial|просторовий|спе́йшл|Architects need good spatial thinking.|Архітекторам потрібне добре просторове мислення.
+stainless|нержавіючий|стейнлес|I bought a stainless steel water bottle.|Я купив пляшку для води з нержавіючої сталі.
+stellar|зірковий; видатний|сте́лер|She gave a stellar performance.|Вона показала видатний виступ.
+stubborn|упертий|ста́берн|My son is very stubborn.|Мій син дуже впертий.
+syrup|сироп|си́руп|I like maple syrup on pancakes.|Я люблю кленовий сироп на млинцях.
+tightly|щільно, міцно|тайтлі|Close the jar tightly.|Щільно закрий банку.
+transplant|трансплантація; пересаджувати|тре́нсплант|He needs a kidney transplant.|Йому потрібна пересадка нирки.
+turf|дерен, газон|терф|The football pitch has artificial turf.|На футбольному полі штучний газон.
+twitch|сіпатися; сіпання|твіч|My eye keeps twitching.|Моє око постійно сіпається.
+unusually|незвично|анью́жуелі|It is unusually warm for November.|Для листопада незвично тепло.
+volcano|вулкан|волке́йноу|We climbed a volcano in Italy.|Ми піднялися на вулкан в Італії.
+ark|ковчег|арк|Noah built an ark.|Ной збудував ковчег.
+armour|обладунок, броня|а́рмер|The knight wore heavy armour.|Лицар носив важкі обладунки.
+attach|прикріплювати; додавати (файл)|атеч|Please attach your CV to the email.|Будь ласка, прикріпіть резюме до листа.
+bind|зв'язувати; переплітати|байнд|Bind the papers with a clip.|Скріпи папери затискачем.
+butcher|м'ясник|бу́чер|The butcher cut the meat for us.|М'ясник нарізав нам м'ясо.
+conception|зачаття; уявлення|консе́пшн|His conception of success is different.|Його уявлення про успіх інше.
+cue|сигнал, репліка; кий|к'ю|That was my cue to leave.|Це був мій сигнал іти.
+deed|вчинок; акт (документ)|дід|A kind deed costs nothing.|Добрий вчинок нічого не коштує.
+disciplinary|дисциплінарний|дисипліне́рі|The company took disciplinary action.|Компанія вжила дисциплінарних заходів.
+dwarf|карлик, гном|двоорф|The story has seven dwarfs.|У казці сім гномів.
+eighty|вісімдесят|е́йті|My grandfather is eighty years old.|Моєму дідові вісімдесят років.
+eligibility|право на участь, відповідність вимогам|еліджибі́літі|Check your eligibility for the discount.|Перевірте, чи маєте ви право на знижку.
+endorsement|схвалення, підтримка|індо́рсмент|The product got a celebrity endorsement.|Продукт отримав схвалення відомої людини.
+finite|скінченний, обмежений|файнайт|Our time is finite, so we must use it well.|Наш час обмежений, тож треба використовувати його добре.
+flagship|флагманський; флагман|флеґшіп|The flagship store in Amsterdam is huge.|Флагманський магазин в Амстердамі величезний.
+forensic|судовий, криміналістичний|форензік|The police asked for a forensic report.|Поліція замовила криміналістичний звіт.
+forthcoming|майбутній, той, що наближається|фортком інґ|Details will be sent in the forthcoming email.|Подробиці будуть у наступному листі.
+gallon|галон|ґелен|We bought a gallon of paint for the fence.|Ми купили галон фарби для паркану.
+glucose|глюкоза|ґлюкоуз|Your doctor will check your glucose level.|Лікар перевірить рівень глюкози.
+gore|кров, кривава жорстокість|ґор|I don't like movies with a lot of gore.|Я не люблю фільми з великою кількістю крові.
+gown|плаття; мантія|ґаун|She wore a long evening gown to the party.|Вона одягла на вечірку довге вечірнє плаття.
+greedy|жадібний|ґріді|Don't be greedy and share the cake.|Не будь жадібним, поділися тортом.
+halo|німб, ореол|гейлоу|The angel in the painting has a golden halo.|Ангел на картині має золотий німб.
+ideally|в ідеалі, ідеально|айдіелі|Ideally, we should leave before eight.|В ідеалі нам треба вирушити до восьмої.
+infamous|сумнозвісний|інфемес|The road is infamous for heavy traffic.|Ця дорога сумнозвісна через сильні затори.
+inspirational|надихаючий|інспірейшенел|Her speech was really inspirational.|Її промова була дуже надихаючою.
+internally|всередині, внутрішньо|інтернелі|The company solved the problem internally.|Компанія вирішила проблему внутрішньо.
+lateral|бічний, боковий|лейтерел|He made a lateral move to another department.|Він перейшов на рівнозначну посаду в іншому відділі.
+lifelong|довічний, на все життя|лайфлонґ|They have been lifelong friends.|Вони друзі на все життя.
+limestone|вапняк|лаймстоун|The old church is built of limestone.|Стара церква збудована з вапняку.
+liner|лайнер; підкладка|лайнер|We took a cruise on a big ocean liner.|Ми здійснили круїз на великому океанському лайнері.
+maths|математика|мес|I have maths homework for tomorrow.|У мене домашнє завдання з математики на завтра.
+merge|об'єднувати, зливатися|мерж|The two roads merge near the bridge.|Дві дороги зливаються біля мосту.
+mesh|сітка; сітчастий матеріал|меш|The window has a fine mesh against insects.|На вікні дрібна сітка від комах.
+migrant|мігрант|майґрент|Many migrant workers pick fruit here.|Багато робітників-мігрантів збирають тут фрукти.
+moron|йолоп, дурень|мороун|I felt like a moron when I forgot my keys.|Я почувався дурнем, коли забув ключі.
+mortar|будівельний розчин; ступка|мортер|The builder mixed the mortar for the wall.|Будівельник замішав розчин для стіни.
+naive|наївний|найів|It was naive to trust a stranger online.|Було наївно довіряти незнайомцю в інтернеті.
+noticeable|помітний|ноутісабел|There is a noticeable difference in price.|Різниця в ціні помітна.
+perfume|парфуми, духи|перф'юм|She bought a bottle of perfume at the airport.|Вона купила флакон парфумів в аеропорту.
+prestige|престиж|престіж|The job brings a lot of prestige.|Ця робота дає багато престижу.
+pyramid|піраміда|пірамід|We saw the great pyramid in Egypt.|Ми бачили велику піраміду в Єгипті.
+relevance|доречність, актуальність|релевенс|I don't see the relevance of this question.|Я не бачу доречності цього питання.
+remotely|віддалено; хоч трохи|рімоутлі|I work remotely two days a week.|Я працюю віддалено два дні на тиждень.
+retailer|роздрібний продавець|рітейлер|That retailer has shops all over Europe.|Цей роздрібний продавець має магазини по всій Європі.
+rigid|жорсткий, негнучкий|рідʼжід|The box is made of rigid plastic.|Коробка зроблена з жорсткого пластику.
+settlers|поселенці|сетлерз|The first settlers built small wooden houses.|Перші поселенці будували маленькі дерев'яні будинки.
+shattered|розбитий вщент; шокований|шеттерд|The glass fell and shattered on the floor.|Склянка впала й розбилася на підлозі.
+spacecraft|космічний корабель|спейскрафт|The spacecraft landed safely on Earth.|Космічний корабель безпечно приземлився на Землі.
+specification|специфікація, технічні вимоги|спесіфікейшен|Please check the product specification first.|Спершу перевірте специфікацію продукту.
+splendid|чудовий, розкішний|сплендід|We had a splendid dinner by the canal.|Ми чудово повечеряли біля каналу.
+telescope|телескоп|телескоуп|He watched the stars through a telescope.|Він дивився на зорі в телескоп.
+temp|тимчасовий працівник|темп|She works as a temp at a bank.|Вона працює тимчасовою працівницею в банку.
+textile|тканина, текстиль|текстайл|The textile factory makes cotton fabric.|Текстильна фабрика виготовляє бавовняну тканину.
+thickness|товщина|тікнес|Measure the thickness of the board.|Виміряйте товщину дошки.
+tray|піднос; лоток|трей|She carried a tray with coffee and cookies.|Вона несла піднос з кавою та печивом.
+unreasonable|нерозумний, необґрунтований|анрізенабел|The price is completely unreasonable.|Ціна абсолютно необґрунтована.
+unsure|невпевнений|аншор|I'm unsure which train to take.|Я не впевнений, яким поїздом їхати.
+upwards|вгору|апвердз|The path leads steeply upwards.|Стежка круто веде вгору.
+utilize|використовувати|юталайз|We utilize solar panels to save energy.|Ми використовуємо сонячні панелі, щоб економити енергію.
+valuation|оцінка вартості|вел'юейшен|The bank ordered a valuation of the house.|Банк замовив оцінку вартості будинку.
+veterinary|ветеринарний|ветеринері|The veterinary clinic is open on Saturdays.|Ветеринарна клініка відчинена в суботу.
+villagers|селяни, мешканці села|віліджерз|The villagers gathered in the square.|Мешканці села зібралися на площі.
+violate|порушувати|вайолейт|Drivers who violate the rules pay a fine.|Водії, які порушують правила, платять штраф.
+vivid|яскравий, живий|вівід|She has vivid memories of that summer.|У неї яскраві спогади про те літо.
+allocation|розподіл, виділення|елокейшен|The allocation of seats starts at noon.|Розподіл місць починається опівдні.
+amusement|розвага, веселощі|емʼюзмент|The kids screamed with amusement on the ride.|Діти верещали від веселощів на атракціоні.
+anticipation|очікування, передчуття|ентісіпейшен|The children waited with great anticipation.|Діти чекали з великим передчуттям.
+appropriately|належним чином|епроуприєтлі|Please dress appropriately for the interview.|Будь ласка, одягніться належним чином на співбесіду.
+arrogant|зарозумілий|еротент|He is smart but a bit arrogant.|Він розумний, але трохи зарозумілий.
+authorization|дозвіл, авторизація|осорайзейшен|You need authorization to enter this area.|Вам потрібен дозвіл, щоб увійти в цю зону.
+auxiliary|допоміжний|огзіліері|The ship has an auxiliary engine.|На кораблі є допоміжний двигун.
+baggage|багаж|беґіж|Your baggage is on belt number three.|Ваш багаж на стрічці номер три.
+beacon|маяк, сигнальний вогонь|бікен|A beacon on the hill warned the ships.|Маяк на пагорбі попереджав кораблі.
+bounty|винагорода; щедрість|баунті|There is a bounty for finding the lost dog.|За знайдення загубленого собаки є винагорода.
+boxer|боксер|боксер|The boxer trained every morning.|Боксер тренувався щоранку.
+brook|струмок|брук|We sat next to a small brook.|Ми сиділи біля невеликого струмка.
+ceramic|керамічний|серемік|I bought a ceramic bowl at the market.|Я купив керамічну миску на ринку.
+cereal|пластівці; зернові|сіріел|I eat cereal with milk for breakfast.|Я їм на сніданок пластівці з молоком.
+challenger|суперник, претендент|челінджер|The challenger beat the champion in the final.|Претендент переміг чемпіона у фіналі.
+clergy|духовенство|клерджі|The local clergy opened the new church.|Місцеве духовенство відкрило нову церкву.
+cola|кола|коула|Can I have a cola, please?|Можна мені колу, будь ласка?
+coma|кома|коума|He was in a coma for two weeks.|Він був у комі два тижні.
+comfortably|зручно, комфортно|комфортебелі|Are you sitting comfortably?|Вам зручно сидіти?
+compass|компас|компес|We used a compass to find north.|Ми використали компас, щоб знайти північ.
+contempt|зневага|контемпт|She looked at him with contempt.|Вона дивилася на нього зі зневагою.
+credentials|кваліфікація; облікові дані|кріденшелз|Enter your login credentials to continue.|Введіть облікові дані, щоб продовжити.
+disappearance|зникнення|дисепіренс|The disappearance of the cat worried us.|Зникнення кота нас занепокоїло.
+ecology|екологія|іколеджі|She studies ecology at the university.|Вона вивчає екологію в університеті.
+emergence|поява|імерджнс|The emergence of new apps changed banking.|Поява нових застосунків змінила банківську справу.
+enclosed|доданий; закритий|інклоузд|Please see the enclosed invoice.|Дивіться доданий рахунок.
+endurance|витривалість|індюренс|Running a marathon needs great endurance.|Біг марафону потребує великої витривалості.
+evacuation|евакуація|івекьюейшен|The evacuation of the building took ten minutes.|Евакуація будівлі тривала десять хвилин.
+exceptionally|надзвичайно|іксепшенелі|The weather was exceptionally warm today.|Погода сьогодні була надзвичайно теплою.
+expenditure|витрати|ікспендічер|Government expenditure on schools has grown.|Державні витрати на школи зросли.
+falcon|сокіл|фолкен|A falcon circled above the field.|Сокіл кружляв над полем.
+folder|папка|фоулдер|Save the file in the blue folder.|Збережіть файл у синій папці.
+frightened|наляканий|фрайтнд|The loud noise left the child frightened.|Гучний шум налякав дитину.
+groove|канавка, паз|ґрув|The wheel fits into the groove.|Колесо входить у паз.
+hedge|живопліт|хедж|He trims the hedge every month.|Він підстригає живопліт щомісяця.
+ingredient|інгредієнт|інґрідієнт|Fresh basil is the key ingredient.|Свіжий базилік — ключовий інгредієнт.
+initiate|розпочинати, ініціювати|інішіейт|She wants to initiate a new project.|Вона хоче розпочати новий проєкт.
+ironically|іронічно, як не дивно|айронікелі|Ironically, the fire station burned down.|Як не дивно, пожежна станція згоріла.
+jealousy|ревнощі, заздрість|джеласі|His jealousy ruined the friendship.|Його ревнощі зруйнували дружбу.
+jewellery|коштовності, прикраси|джуелері|She keeps her jewellery in a small box.|Вона тримає свої прикраси в маленькій скриньці.
+joker|жартівник; джокер|джоукер|Our colleague is a real joker.|Наш колега — справжній жартівник.
+laden|навантажений|лейден|The trucks were laden with vegetables.|Вантажівки були навантажені овочами.
+nod|кивати|нод|He gave a nod to say yes.|Він кивнув на знак згоди.
+notebook|блокнот, зошит; ноутбук|ноутбук|I wrote the address in my notebook.|Я записав адресу у свій блокнот.
+overweight|із зайвою вагою|оувервейт|The doctor said I am slightly overweight.|Лікар сказав, що в мене трохи зайва вага.
+palette|палітра|палет|The painter mixed colours on his palette.|Художник змішував фарби на палітрі.
+pneumonia|пневмонія, запалення легенів|ньюмоуніа|He was in hospital with pneumonia.|Він лежав у лікарні із запаленням легенів.
+policeman|поліцейський|поліцмен|A policeman showed us the way.|Поліцейський показав нам дорогу.
+potent|потужний, сильний|поутент|This is a very potent medicine.|Це дуже сильний препарат.
+preceding|попередній|прісідінґ|Please read the preceding chapter first.|Будь ласка, спершу прочитайте попередній розділ.
+rainy|дощовий|рейні|It is a rainy day in Utrecht.|В Утрехті дощовий день.
+renovation|ремонт, реновація|ренвейшен|The renovation of our kitchen took a month.|Ремонт нашої кухні тривав місяць.
+reverend|пастор, преподобний|реверенд|The reverend gave a short sermon.|Пастор виголосив коротку проповідь.
+rust|іржа|раст|There is rust on my old bike.|На моєму старому велосипеді є іржа.
+salty|солоний|солті|This soup is too salty.|Цей суп занадто солоний.
+scrutiny|ретельна перевірка, прискіпливий огляд|скрютіні|The plan came under close scrutiny.|План піддали ретельній перевірці.
+seizure|напад; конфіскація|сіжер|The police announced the seizure of drugs.|Поліція оголосила про вилучення наркотиків.
+serum|сироватка|сірем|The nurse gave him a serum injection.|Медсестра зробила йому укол сироватки.
+singular|однина; незвичайний|сінґ'юлер|The word "child" is singular.|Слово "child" — в однині.
+skate|кататися на ковзанах|скейт|We skate on the frozen canal in winter.|Взимку ми катаємося на ковзанах по замерзлому каналу.
+storyline|сюжет|сторілайн|The film has a very simple storyline.|У фільму дуже простий сюжет.
+stray|бездомний; заблукалий|стрей|A stray dog followed us home.|Бездомний пес пішов за нами додому.
+stud|цвях; сережка-гвоздик|стад|She wore a small silver stud in her ear.|Вона носила маленьку срібну сережку-гвоздик.
+supper|вечеря|сапер|What's for supper tonight?|Що сьогодні на вечерю?
+sweetheart|кохана людина, мила|світхарт|Good night, sweetheart.|Надобраніч, мила.
+systemic|системний|системік|The report found a systemic problem.|Звіт виявив системну проблему.
+tempo|темп|темпоу|The music changes tempo in the middle.|Посередині музика змінює темп.
+thereof|з цього, його|дерзов|Please pay the fee or any part thereof.|Будь ласка, сплатіть внесок або його частину.
+thirsty|спраглий|сьорсті|I'm really thirsty after the walk.|Я дуже хочу пити після прогулянки.
+torch|ліхтарик; смолоскип|торч|Take a torch, it's dark outside.|Візьми ліхтарик, надворі темно.
+unchanged|незмінний|анчейнджд|The schedule stays unchanged this week.|Розклад цього тижня залишається незмінним.
+understandable|зрозумілий, природний|андерстендебел|It's understandable that you are tired.|Зрозуміло, що ви втомилися.
+upright|прямий, вертикальний|апрайт|Please keep your seat upright.|Будь ласка, тримайте спинку крісла прямо.
+uprising|повстання|апрайзінґ|The uprising started in the capital.|Повстання почалося в столиці.
+vain|марний; пихатий|вейн|We made a vain attempt to fix it.|Ми зробили марну спробу це полагодити.
+vanity|марнославство|венеті|Vanity made him buy expensive clothes.|Марнославство змусило його купувати дорогий одяг.
+violin|скрипка|вайолін|She plays the violin in an orchestra.|Вона грає на скрипці в оркестрі.
+whisper|шепотіти; шепіт|віспер|Please whisper, the baby is sleeping.|Шепочіть, будь ласка, дитина спить.
+worthwhile|вартий зусиль|вьорсвайл|The trip was long but worthwhile.|Подорож була довгою, але того варта.
+acceleration|прискорення|екселерейшен|The car has very fast acceleration.|Ця машина дуже швидко прискорюється.
+aerospace|аерокосмічна галузь|ероуспейс|He works in the aerospace industry.|Він працює в аерокосмічній галузі.
+aluminium|алюміній|елюмініем|The window frames are made of aluminium.|Віконні рами зроблені з алюмінію.
+analog|аналоговий|енелоґ|I still use an analog watch.|Я досі користуюся аналоговим годинником.
+analytical|аналітичний|енелітікел|She has a strong analytical mind.|У неї сильний аналітичний розум.
+anticipate|очікувати, передбачати|ентісіпейт|We anticipate heavy traffic on Friday.|Ми очікуємо великий рух у п'ятницю.
+arcade|ігровий зал; аркада|аркейд|The kids played games in the arcade.|Діти грали в ігровому залі.
+asthma|астма|езма|My son has asthma and uses an inhaler.|У мого сина астма, і він користується інгалятором.
+aurora|полярне сяйво|орора|We hoped to see the aurora in Norway.|Ми сподівалися побачити полярне сяйво в Норвегії.
+bacterial|бактеріальний|бактіріел|It's a bacterial infection, not a virus.|Це бактеріальна інфекція, а не вірус.
+bankrupt|банкрут, збанкрутілий|бенкрапт|The shop went bankrupt last year.|Минулого року магазин збанкрутував.
+blink|кліпати, моргати|блінк|Try not to blink in the photo.|Намагайся не кліпати на фото.
+childish|дитячий, по-дитячому|чайлдіш|Stop being so childish!|Перестань поводитися по-дитячому!
+chili|перець чилі|чілі|Add some chili to make it spicy.|Додай трохи чилі, щоб було гостро.
+coil|котушка, виток|койл|The cable lay in a coil on the floor.|Кабель лежав на підлозі мотком.
+contention|суперечка; твердження|контеншен|The budget is a point of contention.|Бюджет — предмет суперечки.
+covenant|угода, заповіт|каванант|The two groups signed a covenant.|Дві групи підписали угоду.
+devotion|відданість|дівоушен|Her devotion to her family is clear.|Її відданість родині очевидна.
+dilemma|дилема|дилема|I have a dilemma about which job to take.|У мене дилема, яку роботу обрати.
+disgrace|ганьба|дисґрейс|Losing the match was a disgrace.|Програти матч було ганьбою.
+ethnicity|етнічна приналежність|ефнісіті|The form asks about your ethnicity.|У формі питають про вашу етнічну приналежність.
+eventual|кінцевий, підсумковий|івенчуел|The eventual winner was a young Dutch player.|Кінцевим переможцем став молодий нідерландський гравець.
+excel|досягати успіхів, відзначатися|ексел|She continues to excel at maths.|Вона й далі досягає успіхів у математиці.
+firstly|по-перше|ферстлі|Firstly, let me thank everyone for coming.|По-перше, дозвольте подякувати всім, що прийшли.
+flavour|смак, присмак|флейвер|I like the strawberry flavour best.|Мені найбільше подобається полуничний смак.
+flex|згинати|флекс|Flex your knees before you jump.|Зігни коліна перед стрибком.
+genus|рід (у біології)|джінес|This plant belongs to a different genus.|Ця рослина належить до іншого роду.
+glove|рукавичка|ґлав|I lost my left glove on the train.|Я загубив ліву рукавичку в поїзді.
+greed|жадібність|ґрід|Greed destroyed the family business.|Жадібність зруйнувала сімейний бізнес.
+greet|вітати|ґріт|Please greet the guests at the door.|Будь ласка, привітайте гостей біля дверей.
+hose|шланг|хоуз|Use the hose to water the garden.|Скористайся шлангом, щоб полити город.
+inflammation|запалення|інфламейшен|The cream reduces inflammation in the knee.|Цей крем зменшує запалення коліна.
+lava|лава|лява|Hot lava flowed down the volcano.|Гаряча лава стікала вулканом.
+longtime|давній, багаторічний|лонґтайм|He is a longtime friend of my father.|Він давній друг мого батька.
+magnet|магніт|мегнет|There is a magnet on the fridge door.|На дверцятах холодильника висить магніт.
+metaphor|метафора|метафор|"Time is money" is a common metaphor.|"Час — гроші" — поширена метафора.
+millionaire|мільйонер|мільйонер|He became a millionaire at thirty.|Він став мільйонером у тридцять років.
+notify|повідомляти|ноутіфай|Please notify us if your address changes.|Будь ласка, повідомте нас, якщо ваша адреса зміниться.
+null|нульовий, недійсний|нал|The contract is now null and void.|Тепер договір недійсний.
+pact|пакт, угода|пект|The friends made a pact to meet yearly.|Друзі домовилися зустрічатися щороку.
+paranoid|параноїдальний, підозріливий|перенойд|Don't be paranoid, nobody is following you.|Не будь параноїком, ніхто за тобою не стежить.
+patriot|патріот|пейтріет|He is a proud patriot of his country.|Він гордий патріот своєї країни.
+patron|покровитель; постійний клієнт|пейтрен|The café's patrons love the apple pie.|Постійні клієнти кав'ярні люблять яблучний пиріг.
+popcorn|попкорн|попкорн|Let's buy popcorn before the movie.|Купімо попкорн перед фільмом.
+proxy|проксі; довірена особа|проксі|He voted by proxy for his mother.|Він проголосував за матір як довірена особа.
+quantitative|кількісний|квонтітейтів|They did a quantitative analysis of sales.|Вони провели кількісний аналіз продажів.
+regain|повертати, відновлювати|ріґейн|It took months to regain my strength.|Мені знадобилися місяці, щоб відновити сили.
+renew|продовжувати, поновлювати|рінью|I need to renew my passport.|Мені треба поновити паспорт.
+resemble|бути схожим на|різембел|You resemble your mother a lot.|Ти дуже схожий на свою маму.
+retro|ретро, у стилі минулого|ретроу|They opened a retro café in the old town.|Вони відкрили ретро-кафе у старому місті.
+revolt|повстання; бунтувати|рівоулт|The people rose in revolt against the king.|Народ повстав проти короля.
+rightly|слушно, справедливо|райтлі|You rightly pointed out the mistake.|Ви слушно вказали на помилку.
+rumor|чутка|румор|There is a rumor that the shop will close.|Ходить чутка, що магазин закриють.
+saddle|сідло|седел|He put the saddle on the horse.|Він наклав сідло на коня.
+shrine|святиня|шрайн|Many pilgrims visit the shrine every year.|Багато паломників щороку відвідують святиню.
+## Група: C2 · 5501–5750
+shrink|зменшуватися, сідати|шрінк|My sweater will shrink in hot water.|Мій светр сяде в гарячій воді.
+sniper|снайпер|снайпер|A sniper was hiding on the roof.|На даху ховався снайпер.
+solitary|самотній, одинокий|солітері|He enjoys a solitary walk in the woods.|Він любить самотню прогулянку лісом.
+sorrow|смуток, горе|сороу|She felt deep sorrow at the news.|Вона відчула глибокий смуток від новини.
+termination|припинення, закінчення|термінейшен|The termination of the contract is next month.|Припинення договору наступного місяця.
+thigh|стегно|сай|I hurt my thigh while running.|Я забив стегно під час бігу.
+thrive|процвітати|сграйв|Tomatoes thrive in warm weather.|Помідори добре ростуть у теплу погоду.
+troll|тролль|троул|Don't feed the troll in the comments.|Не годуй тролля в коментарях.
+undertake|братися за, зобов'язуватися|андертейк|We will undertake the repairs next week.|Ми візьмемося за ремонт наступного тижня.
+unpaid|неоплачений|анпейд|I have an unpaid bill from the dentist.|У мене є неоплачений рахунок від стоматолога.
+unsuccessful|невдалий, безуспішний|ансекссфул|My first job application was unsuccessful.|Моя перша заявка на роботу була невдалою.
+vest|жилет; майка|вест|The cyclist wore a bright safety vest.|Велосипедист був у яскравому захисному жилеті.
+vine|виноградна лоза; ліана|вайн|Grapes grow on a vine.|Виноград росте на лозі.
+warranty|гарантія|воренті|The laptop has a two-year warranty.|На ноутбук є дворічна гарантія.
+yen|єна|єн|How many yen is one euro?|Скільки єн коштує один євро?
+airways|авіалінії; дихальні шляхи|ервейз|We flew with a European airways company.|Ми летіли європейською авіакомпанією.
+aisle|прохід (між рядами)|айл|I prefer an aisle seat on the plane.|Я віддаю перевагу місцю біля проходу в літаку.
+almighty|всемогутній|олмайті|They prayed to the almighty God.|Вони молилися всемогутньому Богові.
+apparel|одяг|епарел|The store sells sports apparel.|У магазині продають спортивний одяг.
+arbitration|арбітраж|арбітрейшен|The two companies went to arbitration.|Дві компанії звернулися до арбітражу.
+artifacts|артефакти|артіфектс|The museum displays ancient artifacts.|У музеї виставлені давні артефакти.
+atom|атом|етем|An atom is incredibly small.|Атом неймовірно малий.
+awakening|пробудження|евейкенінґ|It was a rude awakening for everyone.|Це було неприємне відкриття для всіх.
+bilateral|двосторонній|байлетерел|The two countries signed a bilateral trade deal.|Дві країни підписали двосторонню торгову угоду.
+bleed|стікати кров'ю, кровоточити|блід|My finger started to bleed.|З мого пальця пішла кров.
+brace|скоба; фіксатор|брейс|He wears a brace on his knee.|Він носить фіксатор на коліні.
+caption|підпис (до фото)|кепшен|Write a caption under the picture.|Напиши підпис під зображенням.
+choke|давитися, душити|чоук|Don't talk while eating or you'll choke.|Не розмовляй під час їжі, бо вдавишся.
+cholesterol|холестерин|холестерол|My doctor wants me to lower my cholesterol.|Лікар хоче, щоб я знизив холестерин.
+classy|стильний, елегантний|класі|It's a classy restaurant in the centre.|Це елегантний ресторан у центрі.
+compelled|змушений|компелд|I felt compelled to help him.|Я відчув, що мушу йому допомогти.
+condemn|засуджувати|кондем|Leaders condemn violence in all forms.|Лідери засуджують насильство в усіх формах.
+confrontation|конфронтація, сутичка|конфронтейшен|I wanted to avoid a confrontation.|Я хотів уникнути сутички.
+contributor|учасник, той хто робить внесок|контрібʼютер|She is a regular contributor to the magazine.|Вона постійний автор журналу.
+deluxe|люкс, розкішний|делакс|We booked a deluxe room with a view.|Ми забронювали номер люкс з видом.
+devastated|спустошений, зруйнований|девестейтід|She was devastated by the bad news.|Вона була зруйнована поганою новиною.
+disguise|маскування; маскувати|дисґайз|He wore a disguise to the party.|Він прийшов на вечірку в маскуванні.
+dismissal|звільнення|дисмісел|His dismissal came as a shock.|Його звільнення стало шоком.
+downstairs|унизу, вниз по сходах|даунстерз|The kitchen is downstairs.|Кухня внизу.
+empathy|емпатія, співчуття|емпесі|A good nurse shows empathy.|Хороша медсестра виявляє емпатію.
+ensemble|ансамбль|онсомбл|The ensemble played at the festival.|Ансамбль виступив на фестивалі.
+feasible|здійсненний, можливий|фізебел|Is this plan really feasible?|Чи цей план справді здійсненний?
+grease|жир, мастило|ґріс|There is grease on the kitchen wall.|На стіні кухні жирна пляма.
+hallway|коридор, передпокій|холвей|Leave your shoes in the hallway.|Залиште взуття в передпокої.
+heavens|небеса|хевенз|The heavens opened and it poured.|Небеса розверзлися, і линув дощ.
+homosexual|гомосексуальний|хоумосексшуел|The law protects homosexual couples.|Закон захищає гомосексуальні пари.
+hydraulic|гідравлічний|хайдролік|The truck has a hydraulic lift.|У вантажівки є гідравлічний підйомник.
+impulse|імпульс, поштовх|імпалс|I bought the shoes on impulse.|Я купив взуття під впливом імпульсу.
+incapable|нездатний|інкейпебел|He is incapable of telling a lie.|Він нездатний збрехати.
+inflammatory|запальний; провокаційний|інфламеторі|The article had inflammatory language.|У статті була провокаційна мова.
+insanity|божевілля|інсенеті|Driving here at rush hour is insanity.|Їздити тут у годину пік — божевілля.
+insecure|невпевнений; незахищений|інсекьюр|She feels insecure about her English.|Вона почувається невпевнено щодо своєї англійської.
+integrate|інтегрувати, вливатися|інтеґрейт|It takes time to integrate into a new country.|Потрібен час, щоб інтегруватися в нову країну.
+intentional|навмисний|інтеншенел|The damage was not intentional.|Пошкодження було ненавмисним.
+jeep|джип|джіп|We rented a jeep for the trip.|Ми орендували джип для поїздки.
+knot|вузол|нот|I can't untie this knot.|Я не можу розв'язати цей вузол.
+lecturer|лектор, викладач|лекчерер|The lecturer spoke for an hour.|Лектор говорив цілу годину.
+lust|хіть, жага|ласт|He has a lust for adventure.|У нього жага пригод.
+mayo|майонез|мейоу|Do you want mayo on your sandwich?|Хочеш майонез на свій бутерброд?
+microphone|мікрофон|майкрофоун|Please speak into the microphone.|Будь ласка, говоріть у мікрофон.
+miniature|мініатюрний; мініатюра|мінічер|She collects miniature houses.|Вона збирає мініатюрні будиночки.
+motto|девіз|мотоу|Our family motto is "never give up".|Наш родинний девіз — "ніколи не здавайся".
+nationality|національність, громадянство|нешенеліті|What is your nationality?|Яке у вас громадянство?
+obstacle|перешкода|обстекел|Language is the biggest obstacle for me.|Мова для мене найбільша перешкода.
+occupational|професійний|окьюпейшенел|Back pain is a common occupational problem.|Біль у спині — поширена професійна проблема.
+onset|початок|онсет|The onset of winter was sudden.|Початок зими був раптовим.
+perceive|сприймати, помічати|персів|How do people perceive this brand?|Як люди сприймають цей бренд?
+persecution|переслідування|персекьюшен|Many fled the country to escape persecution.|Багато людей втекли з країни від переслідувань.
+petrol|бензин|петрол|Petrol is expensive in the Netherlands.|Бензин у Нідерландах дорогий.
+philosopher|філософ|філософер|The philosopher wrote many books.|Філософ написав багато книжок.
+pixel|піксель|піксел|The photo is only a few pixels wide.|Фото лише кілька пікселів завширшки.
+plantation|плантація|плентейшен|They work on a tea plantation.|Вони працюють на чайній плантації.
+presently|наразі; незабаром|презентлі|He is presently out of the office.|Наразі його немає в офісі.
+prose|проза|проуз|She writes both poetry and prose.|Вона пише і поезію, і прозу.
+radioactive|радіоактивний|рейдіоуективив|The waste is radioactive and dangerous.|Ці відходи радіоактивні й небезпечні.
+razor|бритва|рейзер|I bought a new razor and foam.|Я купив нову бритву й піну.
+realization|усвідомлення|ріелайзейшен|It was a sudden realization.|Це було раптове усвідомлення.
+reconciliation|примирення|реконсіліейшен|The family hoped for reconciliation.|Родина сподівалася на примирення.
+reunited|возз'єднаний|ріюнайтід|The dog was reunited with its owner.|Пса возз'єднали з власником.
+rug|килимок|раґ|We put a rug under the table.|Ми поклали килимок під стіл.
+slogan|слоган, гасло|слоуґен|The company has a catchy slogan.|У компанії влучний слоган.
+specimen|зразок, екземпляр|спесімен|The lab tested a blood specimen.|Лабораторія дослідила зразок крові.
+sponsorship|спонсорство|спонсершип|The festival needs sponsorship from local firms.|Фестивалю потрібне спонсорство від місцевих фірм.
+steer|керувати, кермувати|стір|Use both hands to steer the bike.|Керуй велосипедом обома руками.
+strawberry|полуниця|строубері|I love strawberry jam on toast.|Я люблю полуничний джем на тості.
+strive|прагнути, намагатися|страйв|We strive to give the best service.|Ми прагнемо надавати найкращий сервіс.
+sunglasses|сонцезахисні окуляри|санґласіз|Don't forget your sunglasses, it's sunny.|Не забудь сонцезахисні окуляри, сонячно.
+temptation|спокуса|темптейшен|I couldn't resist the temptation of chocolate.|Я не міг встояти перед спокусою шоколаду.
+thrill|хвилювання, гострі відчуття|срілл|Riding the rollercoaster was a real thrill.|Покататися на американських гірках було справжнім хвилюванням.
+tile|плитка|тайл|We chose white tile for the bathroom.|Ми обрали білу плитку для ванної.
+tonnes|тонни|танз|The ship carries thousands of tonnes of grain.|Корабель перевозить тисячі тонн зерна.
+tow|буксирувати|тоу|They had to tow our car to the garage.|Нашу машину довелося буксирувати до гаража.
+unarmed|беззбройний|анармд|The guard was unarmed.|Охоронець був беззбройний.
+unfinished|незакінчений|анфінішт|I have some unfinished work to do.|У мене є трохи незавершеної роботи.
+unhealthy|нездоровий|анхелсі|Eating too much sugar is unhealthy.|Їсти забагато цукру нездорово.
+unlawful|незаконний|анлофул|Parking here is unlawful.|Паркуватися тут незаконно.
+unpopular|непопулярний|анпопьюлер|The new rule is very unpopular.|Нове правило дуже непопулярне.
+verb|дієслово|верб|"Run" is a verb.|"Run" — це дієслово.
+volatile|нестабільний, мінливий|волетайл|The oil price is very volatile.|Ціна на нафту дуже нестабільна.
+voluntarily|добровільно|волентерелі|She voluntarily joined the team.|Вона добровільно приєдналася до команди.
 `;
